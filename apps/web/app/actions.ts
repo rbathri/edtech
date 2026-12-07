@@ -9,6 +9,8 @@ import { saveProfile, ValidationError, type ProfileInput } from '@/lib/students'
 import { nextQuestion, answerQuestion, finishAssessment, type Review } from '@/lib/assessment';
 import { lockSwotAndPlan } from '@/lib/planning';
 import { nextStep } from '@/lib/nav';
+import { startSession, answerInSession, finishSession, sessionView, markLearned, type Purpose } from '@/lib/progress';
+import { saveReport, whatsappLink } from '@/lib/reports';
 
 export type FormState = { error?: string; errors?: Record<string, string> } | undefined;
 const flash = { httpOnly: true, sameSite: 'lax' as const, secure: process.env.NODE_ENV === 'production', path: '/', maxAge: 600 };
@@ -87,4 +89,46 @@ export async function submitReviewAction(_: FormState, fd: FormData): Promise<Fo
 export async function logoutAction() {
   await clearSession();
   redirect('/');
+}
+
+// ---------- daily loop, mocks, reports (week 4) ----------
+
+const PURPOSES: Purpose[] = ['practice', 'revise', 'step_test', 'topic_mock', 'gate_mock', 'full_mock'];
+
+export async function startSessionAction(fd: FormData) {
+  const userId = await requireUserId();
+  const purpose = String(fd.get('purpose')) as Purpose;
+  if (!PURPOSES.includes(purpose)) throw new Error('bad request');
+  const id = await startSession(db(), userId, purpose, { subTopicId: fd.get('sub') ? String(fd.get('sub')) : undefined });
+  redirect(`/quiz/${id}`);
+}
+
+export async function learnedAction() {
+  const userId = await requireUserId();
+  await markLearned(db(), userId);
+  redirect('/today');
+}
+
+export async function sessionStateAction(id: string) {
+  const userId = await requireUserId();
+  return sessionView(db(), userId, id);
+}
+
+export async function sessionAnswerAction(id: string, itemId: string, choice: number, confidence: Confidence, seconds: number) {
+  const userId = await requireUserId();
+  return answerInSession(db(), userId, id, itemId, choice, confidence, seconds);
+}
+
+export async function finishSessionAction(id: string) {
+  const userId = await requireUserId();
+  await finishSession(db(), userId, id);
+  redirect(`/quiz/${id}`);
+}
+
+/** Saves the report as sent and returns the WhatsApp link; the page copies the text too. */
+export async function shareReportAction(periodDays: number) {
+  const userId = await requireUserId();
+  const p = [1, 7, 30, 91].includes(periodDays) ? periodDays : 7;
+  const r = await saveReport(db(), userId, p);
+  return { text: r.text, link: whatsappLink(r.whatsappOptIn ? r.parentPhone : null, r.text) };
 }

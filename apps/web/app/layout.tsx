@@ -13,7 +13,12 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       <body>
         <header className="top">
           <a href="/">Sets Ladder</a>
-          {signedIn && <form action={logoutAction}><button type="submit">Log out</button></form>}
+          {signedIn && (
+            <nav>
+              <a href="/today">Today</a><a href="/plan">Plan</a><a href="/mocks">Mocks</a><a href="/report">Report</a>
+              <form action={logoutAction}><button type="submit">Log out</button></form>
+            </nav>
+          )}
         </header>
         <main>{children}</main>
       </body>

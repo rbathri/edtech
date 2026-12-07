@@ -75,3 +75,47 @@ test('gate and LLM guard', () => {
   assert.ok(onlyKnownNumbers('Riya studied 380 minutes, 90% of plan.', d));
   assert.ok(!onlyKnownNumbers('Riya will score 99 in JEE.', d));
 });
+
+test('daily loop: focus step, plan status, revision and step test picks', async () => {
+  const { focusRung, planStatus, revisionPick, stepTestWants, pickItems, rungKey, dailyMinutes, gateMockWants, fullMockWants } = await import('../src/index.js');
+  const subs = subsForExam(pack, 's8'), exam = examOf(pack, 's8');
+  const base = Object.fromEntries(subs.map(s => [s.id, 1.2]));
+  const rows = swot(subs, Object.fromEntries(subs.map(s => [s.id, { theta: 1.2, sd: 0.4, n: 4 }])), exam);
+  const plan = buildPlan(subs, exam, { className: 'Class 8', examId: 's8', examDate: '2027-12-01', weekdayHours: 1, weekendHours: 2 }, base, rows, '2026-12-07', pack.levels);
+  const f0 = focusRung(plan, {}, base)!;
+  assert.equal(f0, plan.rungs[0]);
+  const done = { [rungKey(f0.subTopicId, f0.level)]: '2026-12-08' };
+  const f1 = focusRung(plan, done, base)!;
+  assert.equal(f1, plan.rungs[1]);
+  assert.equal(planStatus(plan, '2026-12-07', '2026-12-09', f1).stepsAhead >= 0, true);
+  assert.deepEqual(revisionPick(done, '2026-12-09', f1, subs), { subTopicId: f0.subTopicId, level: f0.level, why: 'learned 1 day ago' });
+  const s = subs.find(x => x.id === f1.subTopicId)!;
+  const wants = stepTestWants(s, f1.level);
+  assert.equal(wants.length, 8);
+  assert.ok(wants.every(w => w.level >= s.minLevel && w.level <= (s.maxLevel ?? 9)));
+  const picked = pickItems(bank, wants, new Set(), 'seed');
+  assert.equal(new Set(picked.map(i => i.id)).size, picked.length);
+  assert.deepEqual(pickItems(bank, wants, new Set(), 'seed').map(i => i.id), picked.map(i => i.id), 'same seed, same picks');
+  assert.equal(dailyMinutes('2026-12-12', 1, 2), 102); // Saturday: 2 h less 15%
+  assert.equal(dailyMinutes('2026-12-08', 1, 2), 51);
+  assert.equal(gateMockWants(subs, 3).length, subs.length * 2);
+  assert.ok(fullMockWants(subs, exam).every(w => w.level <= exam.targetLevel));
+});
+
+test('report: numbers, status and parent text', async () => {
+  const { buildReport, parentReportText } = await import('../src/index.js');
+  const r = buildReport({ periodDays: 7, plannedMinutes: 400, studiedMinutes: 340, tests: [{ score: 80 }, { score: 70 }], stepsCleared: 2,
+    levelFrom: 5.31, levelNow: 5.78, targetLevel: 8, gains: [{ name: 'Relations', gain: 0.6 }, { name: 'Functions', gain: 0.2 }],
+    weakest: { name: 'Functions', mastery: 55 }, daysSinceStudy: 0, stepsBehind: 0 });
+  assert.equal(r.adherencePct, 85);
+  assert.equal(r.avgScorePct, 75);
+  assert.equal(r.rag, 'green');
+  assert.equal(r.highlight, 'Relations improved by 0.6 levels.');
+  const text = parentReportText('Asha', 'Sets, Relations and Functions', 'JEE Main', '7 Dec 2026', r);
+  assert.match(text, /studied 5 h 40 min of 6 h 40 min planned \(85%\)/);
+  assert.match(text, /level 5.3 → 5.8 of the 8 needed/);
+  const lazy = buildReport({ periodDays: 7, plannedMinutes: 400, studiedMinutes: 100, tests: [], stepsCleared: 0, levelFrom: 5, levelNow: 5,
+    targetLevel: 8, gains: [], weakest: null, daysSinceStudy: 4, stepsBehind: 3 });
+  assert.equal(lazy.rag, 'red');
+  assert.equal(lazy.concern, 'No study logged for 4 days.');
+});
