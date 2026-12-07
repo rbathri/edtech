@@ -113,6 +113,6 @@ for (const [cls, exam, sure] of [['Class 11', 'jm', 6], ['Class 6', 's6', 1.5], 
     assert.ok(locked?.lockedAt);
     const plan = await activePlan(db(), u.userId);
     assert.ok(plan && plan.plan.weeks.length > 0);
-    assert.equal(await nextStep(db(), u.userId), '/plan');
+    assert.equal(await nextStep(db(), u.userId), '/today');
   });
 }

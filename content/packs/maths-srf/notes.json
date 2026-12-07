@@ -1,6 +1,85 @@
 [
   {
-    "subTopicId": "numsets", "level": 1, "title": "Natural numbers, whole numbers and integers",
+    "subTopicId": "comp",
+    "level": 6,
+    "title": "Composition",
+    "points": [
+      "(f ∘ g)(x) = f(g(x)): work out g first, then put the result into f.",
+      "In general f ∘ g ≠ g ∘ f, so keep the order.",
+      "For a value, compute the inside number first rather than the general formula."
+    ],
+    "example": "f(x) = −3x + 1, g(x) = 3x + 6: g(0) = 6, so (f ∘ g)(0) = f(6) = −17."
+  },
+  {
+    "subTopicId": "comp",
+    "level": 7,
+    "title": "Inverse functions",
+    "points": [
+      "Only a one-one, onto function has an inverse f⁻¹, which undoes f.",
+      "f⁻¹(k) is the x with f(x) = k, so solve f(x) = k.",
+      "For y = ax + b: f⁻¹(y) = (y − b)/a."
+    ],
+    "example": "f(x) = −5x − 1. f⁻¹(9): −5x − 1 = 9 gives x = −2."
+  },
+  {
+    "subTopicId": "comp",
+    "level": 8,
+    "title": "Repeated composition",
+    "points": [
+      "Compose step by step: f(f(f(x))) means apply f three times.",
+      "For f(x) = ax + b: f(f(f(x))) = a³x + b(a² + a + 1).",
+      "Mixed questions like f(g(2)) − g(f(2)) need each side worked out separately."
+    ],
+    "example": "f(x) = 2x + 4: f(−2) = 0, f(0) = 4, f(4) = 12. The rule gives 8(−2) + 4·7 = 12 too."
+  },
+  {
+    "subTopicId": "fun",
+    "level": 5,
+    "title": "Functions and linear rules",
+    "points": [
+      "A function from A to B gives every element of A exactly one image in B.",
+      "A linear function f(x) = ax + b is fixed by two values: a = [f(x₂) − f(x₁)]/(x₂ − x₁), then b = f(x₁) − a·x₁.",
+      "Once a and b are known, substitute to find any other value."
+    ],
+    "example": "f(1) = 7, f(2) = 13: a = 6, b = 1, so f(3) = 19."
+  },
+  {
+    "subTopicId": "fun",
+    "level": 6,
+    "title": "Domain of square-root functions",
+    "points": [
+      "The domain is every real x where the formula gives a real number.",
+      "Inside a square root the expression must be ≥ 0. A denominator must not be 0.",
+      "√(c − x²) needs x² ≤ c, so −√c ≤ x ≤ √c."
+    ],
+    "example": "f(x) = √(23 − x²) needs x² ≤ 23, so x is an integer from −4 to 4: 9 integers."
+  },
+  {
+    "subTopicId": "fun",
+    "level": 7,
+    "title": "Domains from products and quotients",
+    "points": [
+      "(x − p)(q − x) ≥ 0 holds exactly when p ≤ x ≤ q (with p < q).",
+      "For a fraction under a root, the denominator also must not be zero, so its root drops out of the domain.",
+      "Sketch a sign chart: mark the roots on a line and test one point in each part."
+    ],
+    "example": "f(x) = √((x + 3)(6 − x)) needs −3 ≤ x ≤ 6: 10 integers."
+  },
+  {
+    "subTopicId": "fun",
+    "level": 8,
+    "title": "Functional equations",
+    "points": [
+      "When f(x) and f(1 − x) appear together, replace x by 1 − x to get a second equation.",
+      "Treat f(x) and f(1 − x) as two unknowns and solve the pair.",
+      "Always check the answer in the original equation."
+    ],
+    "example": "f(x) + 2f(1 − x) = 4x − 2. With x → 1 − x: f(1 − x) + 2f(x) = 2 − 4x. Solving gives f(x) = −4x + 2, so f(−3) = 14."
+  },
+  {
+    "subTopicId": "numsets",
+    "level": 1,
+    "title": "Natural numbers, whole numbers and integers",
     "points": [
       "Natural numbers N = {1, 2, 3, …} are the counting numbers.",
       "Whole numbers W = {0, 1, 2, 3, …} are the natural numbers plus 0.",
@@ -10,7 +89,175 @@
     "example": "Integers strictly between −3 and 4: −2, −1, 0, 1, 2, 3, so there are 6."
   },
   {
-    "subTopicId": "setbasic", "level": 1, "title": "What a set is",
+    "subTopicId": "numsets",
+    "level": 2,
+    "title": "Integers and rational numbers",
+    "points": [
+      "Counting integers in a range: from −a to b, including both ends, there are a + b + 1 integers (a negatives, zero, b positives).",
+      "A rational number can be written as p/q, where p and q are integers and q ≠ 0. So Q contains every integer (5 = 5/1).",
+      "Numbers like √2 and π cannot be written as p/q. They are irrational, and you will meet them properly in Class 9."
+    ],
+    "example": "−7/3, 0.25 = 1/4 and −6 are all rational."
+  },
+  {
+    "subTopicId": "numsets",
+    "level": 3,
+    "title": "Numbers on the number line",
+    "points": [
+      "Every integer and every rational number has a point on the number line. Between any two rational numbers there is always another one, for example their average.",
+      "Order: a number to the right is greater. −2 > −5 because −2 is to the right of −5."
+    ],
+    "example": "A rational number between 1/3 and 1/2 is (1/3 + 1/2) ÷ 2 = 5/12."
+  },
+  {
+    "subTopicId": "numsets",
+    "level": 4,
+    "title": "Real numbers and intervals",
+    "points": [
+      "Real numbers are the rationals (p/q, q ≠ 0) together with the irrationals such as √2 and π, which cannot be written as a fraction.",
+      "An interval is a stretch of the number line. A square bracket includes the end point, a round bracket leaves it out: [2, 5) means 2 ≤ x < 5.",
+      "Integers in [a, b] = b − a + 1. In (a, b] or [a, b) = b − a. In (a, b) = b − a − 1 (a, b integers)."
+    ],
+    "example": "Integers in (−2, 6]: −1, 0, 1, …, 6. By the rule, 6 − (−2) = 8."
+  },
+  {
+    "subTopicId": "onto",
+    "level": 6,
+    "title": "Counting functions",
+    "points": [
+      "Each of the m inputs picks one of the n outputs, independently of the others.",
+      "So there are nᵐ functions from an m-set to an n-set.",
+      "Watch the direction: from A to B means inputs from A, so n(B) is raised to the power n(A)."
+    ],
+    "example": "From a 4-element set to a 3-element set: 3⁴ = 81 functions."
+  },
+  {
+    "subTopicId": "onto",
+    "level": 7,
+    "title": "One-one functions",
+    "points": [
+      "One-one (injective): different inputs give different outputs.",
+      "The first input has n choices, the next n − 1, and so on: ⁿPₘ = n!/(n − m)!.",
+      "If m > n there are none, by the pigeonhole principle."
+    ],
+    "example": "From a 3-element set to a 5-element set: 5 · 4 · 3 = 60 one-one functions."
+  },
+  {
+    "subTopicId": "onto",
+    "level": 8,
+    "title": "Onto functions",
+    "points": [
+      "Onto (surjective): every output is used at least once.",
+      "Count all functions, then remove those that miss an output (inclusion and exclusion).",
+      "Onto an m-set → 2-set: 2ᵐ − 2. Onto → 3-set: 3ᵐ − 3·2ᵐ + 3. From an n-set onto an n-set: n! (these are the bijections)."
+    ],
+    "example": "From a 5-element set onto a 3-element set: 243 − 96 + 3 = 150."
+  },
+  {
+    "subTopicId": "pairs",
+    "level": 3,
+    "title": "Ordered pairs and coordinates",
+    "points": [
+      "An ordered pair (a, b) has a first and a second part, and order matters: (2, 3) ≠ (3, 2).",
+      "Two ordered pairs are equal only when both parts match: (a, b) = (c, d) means a = c and b = d.",
+      "A point on a graph is an ordered pair (x, y). Quadrants: I (+, +), II (−, +), III (−, −), IV (+, −).",
+      "Distance of (x, y) from the x-axis is |y|, and from the y-axis is |x|.",
+      "Why this matters: in Class 11, the Cartesian product A × B is the set of all ordered pairs (a, b), and relations and functions are built from it."
+    ],
+    "example": "(x + 2, y − 1) = (5, 4) gives x = 3 and y = 5."
+  },
+  {
+    "subTopicId": "power",
+    "level": 5,
+    "title": "Power set",
+    "points": [
+      "The power set P(A) is the set of all subsets of A, including ∅ and A itself.",
+      "Each element is either in a subset or not, so n(A) = k gives n(P(A)) = 2ᵏ.",
+      "Proper subsets leave out A itself (2ᵏ − 1). Proper, non-empty subsets also leave out ∅ (2ᵏ − 2)."
+    ],
+    "example": "A = {a, b, c}: P(A) has 2³ = 8 subsets, and 8 − 2 = 6 of them are proper and non-empty."
+  },
+  {
+    "subTopicId": "power",
+    "level": 6,
+    "title": "Cartesian product",
+    "points": [
+      "A × B is the set of ordered pairs (a, b) with a ∈ A and b ∈ B.",
+      "n(A × B) = n(A) · n(B). Order matters, so A × B ≠ B × A unless A = B (or one is empty).",
+      "A × B is itself a set, so it has 2^(n(A)·n(B)) subsets."
+    ],
+    "example": "n(A) = 4, n(B) = 2: A × B has 8 pairs and 2⁸ = 256 subsets."
+  },
+  {
+    "subTopicId": "power",
+    "level": 7,
+    "title": "Products of overlapping sets",
+    "points": [
+      "A pair (x, y) is in both A × B and B × A only when x and y are both in A ∩ B.",
+      "So (A × B) ∩ (B × A) = (A ∩ B) × (A ∩ B), and its size is n(A ∩ B)².",
+      "Similar rules: A × (B ∪ C) = (A × B) ∪ (A × C) and A × (B ∩ C) = (A × B) ∩ (A × C)."
+    ],
+    "example": "n(A ∩ B) = 6, so n[(A × B) ∩ (B × A)] = 6² = 36, whatever n(A) and n(B) are."
+  },
+  {
+    "subTopicId": "power",
+    "level": 8,
+    "title": "Counting special subsets",
+    "points": [
+      "Fix what must be in or out, then let the other elements choose freely.",
+      "Subsets of an n-set avoiding r given elements: 2ⁿ⁻ʳ. Containing r given elements: also 2ⁿ⁻ʳ.",
+      "Subsets with at least 2 elements: 2ⁿ − n − 1 (remove ∅ and the n singletons)."
+    ],
+    "example": "A set with 8 elements has 2⁸ − 8 − 1 = 247 subsets with at least 2 elements."
+  },
+  {
+    "subTopicId": "rel",
+    "level": 5,
+    "title": "What a relation is",
+    "points": [
+      "A relation R from A to B is any subset of A × B. We write a R b when (a, b) ∈ R.",
+      "The domain of R is the set of first entries; the range is the set of second entries; B is the co-domain.",
+      "To list R from a rule, take each a in A in turn and find every b that fits."
+    ],
+    "example": "A = {1, 2, 3, 4, 5}, R = {(a, b) : b = a + 2}: R = {(1, 3), (2, 4), (3, 5)}, domain {1, 2, 3}, range {3, 4, 5}."
+  },
+  {
+    "subTopicId": "rel",
+    "level": 6,
+    "title": "Counting pairs in a rule",
+    "points": [
+      "Fix the first entry a, count the b that work, then add over all a.",
+      "For a + b = s on {1, …, n}: a runs over the values that keep b = s − a between 1 and n.",
+      "Write the extreme pairs first, such as (1, 6) and (6, 1), then count the steps between them."
+    ],
+    "example": "On {1, …, 12}, a + b = 14: a goes from 2 (b = 12) to 12 (b = 2), so 11 pairs."
+  },
+  {
+    "subTopicId": "rel",
+    "level": 7,
+    "title": "Divisibility relations and number of relations",
+    "points": [
+      "For R = {(a, b) : a divides b} on {1, …, n}, each a has ⌊n/a⌋ multiples, so |R| = Σ ⌊n/a⌋.",
+      "A relation on A is any subset of A × A, which has n² pairs.",
+      "So there are 2^(n²) relations on an n-element set, and 2^(mn) relations from an m-set to an n-set."
+    ],
+    "example": "On {1, …, 6}: 6 + 3 + 2 + 1 + 1 + 1 = 14 pairs with a dividing b. On a 3-element set there are 2⁹ = 512 relations."
+  },
+  {
+    "subTopicId": "rel",
+    "level": 8,
+    "title": "Relations with a fixed number of pairs, and inverses",
+    "points": [
+      "A × B has mn pairs. A relation with exactly k pairs chooses k of them: C(mn, k).",
+      "The inverse relation R⁻¹ swaps each pair: (b, a) ∈ R⁻¹ when (a, b) ∈ R. Domain and range swap too.",
+      "Watch the wording: “at most k pairs” means add C(mn, 0) + … + C(mn, k)."
+    ],
+    "example": "n(A) = 3, n(B) = 2: A × B has 6 pairs, so C(6, 2) = 15 relations have exactly 2 pairs."
+  },
+  {
+    "subTopicId": "setbasic",
+    "level": 1,
+    "title": "What a set is",
     "points": [
       "A set is a well-defined collection of objects: for any object, you can say for sure whether it belongs. “Vowels in English” is a set; “tall students” is not.",
       "The objects are called elements. We write 3 ∈ A for “3 belongs to A” and 7 ∉ A for “7 does not belong to A”.",
@@ -21,16 +268,31 @@
     "example": "Letters of the word BANANA: {B, A, N}. It has 3 elements, not 6, because repeated letters are written once."
   },
   {
-    "subTopicId": "numsets", "level": 2, "title": "Integers and rational numbers",
+    "subTopicId": "setbasic",
+    "level": 2,
+    "title": "Counting with set-builder form",
     "points": [
-      "Counting integers in a range: from −a to b, including both ends, there are a + b + 1 integers (a negatives, zero, b positives).",
-      "A rational number can be written as p/q, where p and q are integers and q ≠ 0. So Q contains every integer (5 = 5/1).",
-      "Numbers like √2 and π cannot be written as p/q. They are irrational, and you will meet them properly in Class 9."
+      "Set-builder form describes a set by a rule: {x : x is a multiple of 3 and 10 ≤ x ≤ 40}.",
+      "To count multiples of k from a to b, count the multiples up to b, then subtract those below a: ⌊b/k⌋ − ⌊(a − 1)/k⌋.",
+      "Always check the ends: “less than” leaves the end out, “at most” keeps it."
     ],
-    "example": "−7/3, 0.25 = 1/4 and −6 are all rational."
+    "example": "{x : x is a multiple of 3, 10 ≤ x ≤ 40}: ⌊40/3⌋ − ⌊9/3⌋ = 13 − 3 = 10 elements (12, 15, …, 39)."
   },
   {
-    "subTopicId": "setop", "level": 2, "title": "Subsets, union and intersection",
+    "subTopicId": "setbasic",
+    "level": 3,
+    "title": "Types of sets, equal and equivalent sets",
+    "points": [
+      "The empty set ∅ = { } has no elements. {0} is not empty: it has one element, 0.",
+      "Finite sets can be counted to an end; infinite sets, such as the natural numbers, cannot.",
+      "Equal sets have exactly the same elements. Equivalent sets only have the same number of elements: {1, 2, 3} and {a, b, c} are equivalent but not equal."
+    ],
+    "example": "{x : x is real and x² = −1} = ∅, because no real number squares to a negative number."
+  },
+  {
+    "subTopicId": "setop",
+    "level": 2,
+    "title": "Subsets, union and intersection",
     "points": [
       "A is a subset of B (A ⊂ B) when every element of A is also in B. The empty set is a subset of every set, and every set is a subset of itself.",
       "The universal set U holds everything being talked about in a problem.",
@@ -41,15 +303,64 @@
     "example": "A = {1, 2, 3, 4}, B = {3, 4, 5}: A ∪ B = {1, 2, 3, 4, 5} and A ∩ B = {3, 4}."
   },
   {
-    "subTopicId": "numsets", "level": 3, "title": "Numbers on the number line",
+    "subTopicId": "setop",
+    "level": 3,
+    "title": "Subsets and counting common multiples",
     "points": [
-      "Every integer and every rational number has a point on the number line. Between any two rational numbers there is always another one, for example their average.",
-      "Order: a number to the right is greater. −2 > −5 because −2 is to the right of −5."
+      "A ⊂ B means every element of A is in B. ∅ is a subset of every set, and every set is a subset of itself.",
+      "If A ⊂ B, then A ∩ B = A and A ∪ B = B.",
+      "Numbers that are multiples of both p and q are exactly the multiples of lcm(p, q)."
     ],
-    "example": "A rational number between 1/3 and 1/2 is (1/3 + 1/2) ÷ 2 = 5/12."
+    "example": "Up to 100, multiples of both 4 and 6 are multiples of 12: ⌊100/12⌋ = 8 of them."
   },
   {
-    "subTopicId": "venn", "level": 3, "title": "Complement, difference and counting with Venn diagrams",
+    "subTopicId": "types",
+    "level": 6,
+    "title": "Reflexive, symmetric and transitive",
+    "points": [
+      "Reflexive: (a, a) ∈ R for every a in A.",
+      "Symmetric: whenever (a, b) ∈ R, (b, a) ∈ R too. Transitive: (a, b) and (b, c) in R force (a, c) into R.",
+      "Reflexive relations: the n diagonal pairs are forced in and the other n² − n pairs are free, so there are 2^(n² − n)."
+    ],
+    "example": "On a 3-element set: 2^(9 − 3) = 64 reflexive relations."
+  },
+  {
+    "subTopicId": "types",
+    "level": 7,
+    "title": "Counting symmetric relations",
+    "points": [
+      "A symmetric relation decides each diagonal pair (n choices) and each unordered pair {a, b} once (n(n − 1)/2 choices).",
+      "Symmetric relations: 2^(n(n + 1)/2).",
+      "Reflexive and symmetric: the diagonal is forced, so 2^(n(n − 1)/2)."
+    ],
+    "example": "On {1, 2}: 2³ = 8 symmetric relations, and 2¹ = 2 that are reflexive and symmetric."
+  },
+  {
+    "subTopicId": "types",
+    "level": 8,
+    "title": "Equivalence relations and classes",
+    "points": [
+      "An equivalence relation is reflexive, symmetric and transitive. It splits A into equivalence classes that do not overlap.",
+      "Every split of A into groups gives exactly one equivalence relation, so counting equivalence relations means counting the ways to split A.",
+      "Splits of 1, 2, 3, 4, 5 elements: 1, 2, 5, 15, 52 (the Bell numbers)."
+    ],
+    "example": "On {1, 2, 3}: {123}, {12}{3}, {13}{2}, {23}{1}, {1}{2}{3}, so 5 equivalence relations."
+  },
+  {
+    "subTopicId": "types",
+    "level": 9,
+    "title": "The smallest equivalence relation",
+    "points": [
+      "To find the smallest equivalence relation containing some pairs, join the elements those pairs link into classes; every other element is a class on its own.",
+      "A class with k elements contributes k² ordered pairs (all pairs inside it, including (a, a)).",
+      "Total pairs = Σ (class size)². Remember that transitivity can join chains: (1, 2) and (2, 3) put 1, 2, 3 in one class."
+    ],
+    "example": "A = {1, 2, 3, 4} with (1, 2) and (2, 3): classes {1, 2, 3} and {4}, so 3² + 1² = 10 pairs."
+  },
+  {
+    "subTopicId": "venn",
+    "level": 3,
+    "title": "Complement, difference and counting with Venn diagrams",
     "points": [
       "Complement A′: the elements of U that are not in A. So n(A′) = n(U) − n(A), A ∪ A′ = U and A ∩ A′ = ∅.",
       "Difference A − B: the elements of A that are not in B. A − B and B − A are usually different.",
@@ -60,14 +371,47 @@
     "example": "40 students: 25 like cricket, 18 like football, 10 like both. At least one: 25 + 18 − 10 = 33. Neither: 40 − 33 = 7. Only cricket: 25 − 10 = 15."
   },
   {
-    "subTopicId": "pairs", "level": 3, "title": "Ordered pairs and coordinates",
+    "subTopicId": "venn",
+    "level": 4,
+    "title": "The union formula",
     "points": [
-      "An ordered pair (a, b) has a first and a second part, and order matters: (2, 3) ≠ (3, 2).",
-      "Two ordered pairs are equal only when both parts match: (a, b) = (c, d) means a = c and b = d.",
-      "A point on a graph is an ordered pair (x, y). Quadrants: I (+, +), II (−, +), III (−, −), IV (+, −).",
-      "Distance of (x, y) from the x-axis is |y|, and from the y-axis is |x|.",
-      "Why this matters: in Class 11, the Cartesian product A × B is the set of all ordered pairs (a, b), and relations and functions are built from it."
+      "Adding n(A) and n(B) counts the overlap twice, so subtract it once.",
+      "n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+      "Rearrange it to find any one missing number: n(A ∩ B) = n(A) + n(B) − n(A ∪ B)."
     ],
-    "example": "(x + 2, y − 1) = (5, 4) gives x = 3 and y = 5."
+    "example": "n(A) = 26, n(B) = 16, n(A ∩ B) = 9. n(A ∪ B) = 26 + 16 − 9 = 33."
+  },
+  {
+    "subTopicId": "venn",
+    "level": 5,
+    "title": "Complements, differences and De Morgan’s laws",
+    "points": [
+      "A′ is everything in U that is not in A, so n(A′) = n(U) − n(A).",
+      "A − B holds what is in A but not in B: n(A − B) = n(A) − n(A ∩ B).",
+      "De Morgan: (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′. So “in neither set” = n(U) − n(A ∪ B)."
+    ],
+    "example": "n(U) = 89, n(A) = 48, n(B) = 33, n(A ∩ B) = 15. n(A ∪ B) = 66, so n(A′ ∩ B′) = 89 − 66 = 23."
+  },
+  {
+    "subTopicId": "venn",
+    "level": 7,
+    "title": "Three sets",
+    "points": [
+      "Add the three sets, subtract each pairwise overlap, then add back the triple overlap.",
+      "n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A ∩ B) − n(B ∩ C) − n(C ∩ A) + n(A ∩ B ∩ C).",
+      "Why add back? The centre was counted 3 times, then removed 3 times, so it must go in once more."
+    ],
+    "example": "n(A) = 20, n(B) = 18, n(C) = 15, pairwise overlaps 7, 6, 5, all three 3. Union = 53 − 18 + 3 = 38."
+  },
+  {
+    "subTopicId": "venn",
+    "level": 8,
+    "title": "Survey problems: exactly one, exactly two",
+    "points": [
+      "Exactly two of the sets = Σ n(A ∩ B) − 3·n(A ∩ B ∩ C).",
+      "Exactly one of the sets = Σ n(A) − 2·Σ n(A ∩ B) + 3·n(A ∩ B ∩ C).",
+      "Check: exactly one + exactly two + all three = n(A ∪ B ∪ C). Drawing the 7 regions, centre first, avoids most mistakes."
+    ],
+    "example": "With the numbers above: exactly two = 18 − 9 = 9, exactly one = 53 − 36 + 9 = 26, and 26 + 9 + 3 = 38 matches the union."
   }
 ]

@@ -250,3 +250,15 @@ alter table student_profile
   add column consent_by  text check (consent_by in ('self_adult', 'parent')),
   add column consent_at  timestamptz,
   add column pack_id     text references curriculum_pack(id);
+
+-- ---------- daily loop and mocks (week 4) ----------
+-- A test session holds its question list up front, so a reload shows the same questions.
+-- purpose: practice | revise | step_test | topic_mock | gate_mock | full_mock (diagnostic sessions leave it null)
+alter table test_session
+  add column purpose      text,
+  add column item_ids     text[],
+  add column feedback     boolean not null default false,  -- show the answer after each question
+  add column time_limit_s int;
+create index test_session_student on test_session (student_id, started_at desc);
+create index study_log_student on study_log (student_id, day);
+alter table response add column choice smallint;   -- option picked, for the answer review

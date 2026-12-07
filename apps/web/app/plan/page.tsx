@@ -40,7 +40,7 @@ export default async function PlanPage() {
           </div>
         ))}
       </div>
-      <p className="small mute">Daily practice, mock tests and reports come next.</p>
+      <p><a className="pri" href="/today">Start today’s tasks</a></p>
     </>
   );
 }

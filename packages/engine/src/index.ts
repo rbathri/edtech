@@ -5,3 +5,4 @@ export * from './cat.js';
 export * from './swot.js';
 export * from './planner.js';
 export * from './reports.js';
+export * from './daily.js';

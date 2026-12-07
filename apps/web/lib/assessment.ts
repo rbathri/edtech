@@ -57,8 +57,8 @@ export async function answerQuestion(q: Db, userId: string, itemId: string, choi
   if (dup.rowCount) throw new Error('already answered');
   if (!['sure', 'unsure', 'guess'].includes(confidence) || !(choice >= 0 && choice < 4)) throw new Error('bad answer');
   const correct = choice === it.rows[0].answer_index;
-  await q.query(`insert into response (student_id, session_id, item_id, correct, confidence, seconds) values ($1, $2, $3, $4, $5, $6)`,
-    [userId, sessionId, itemId, correct, confidence, Math.max(0, Math.min(3600, Math.round(seconds)))]);
+  await q.query(`insert into response (student_id, session_id, item_id, correct, confidence, seconds, choice) values ($1, $2, $3, $4, $5, $6, $7)`,
+    [userId, sessionId, itemId, correct, confidence, Math.max(0, Math.min(3600, Math.round(seconds))), choice]);
   return { correct, answerIndex: it.rows[0].answer_index, solution: it.rows[0].solution };
 }
 
