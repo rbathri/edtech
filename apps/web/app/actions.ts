@@ -11,8 +11,11 @@ import { lockSwotAndPlan } from '@/lib/planning';
 import { nextStep } from '@/lib/nav';
 import { startSession, answerInSession, finishSession, sessionView, markLearned, type Purpose } from '@/lib/progress';
 import { saveReport, whatsappLink } from '@/lib/reports';
+import { rateSwot, rateStep, flagItem, type FlagReason } from '@/lib/feedback';
+import { isAdmin, reviewItem } from '@/lib/admin';
+import { replan } from '@/lib/planning';
 
-export type FormState = { error?: string; errors?: Record<string, string> } | undefined;
+export type FormState = { error?: string; errors?: Record<string, string>; ok?: string } | undefined;
 const flash = { httpOnly: true, sameSite: 'lax' as const, secure: process.env.NODE_ENV === 'production', path: '/', maxAge: 600 };
 
 export async function sendCodeAction(_: FormState, fd: FormData): Promise<FormState> {
@@ -83,6 +86,7 @@ export async function submitReviewAction(_: FormState, fd: FormData): Promise<Fo
     agree: fd.get(`agree:${id}`) !== 'no', rating: Number(fd.get(`rating:${id}`) || 3), covered: fd.get(`covered:${id}`) === 'on',
   }]));
   await lockSwotAndPlan(db(), userId, review);
+  if (fd.get('accuracy')) await rateSwot(db(), userId, Number(fd.get('accuracy')));
   redirect('/plan');
 }
 
@@ -93,7 +97,7 @@ export async function logoutAction() {
 
 // ---------- daily loop, mocks, reports (week 4) ----------
 
-const PURPOSES: Purpose[] = ['practice', 'revise', 'step_test', 'topic_mock', 'gate_mock', 'full_mock'];
+const PURPOSES: Purpose[] = ['practice', 'revise', 'step_test', 'topic_mock', 'gate_mock', 'full_mock', 'final_mock'];
 
 export async function startSessionAction(fd: FormData) {
   const userId = await requireUserId();
@@ -131,4 +135,37 @@ export async function shareReportAction(periodDays: number) {
   const p = [1, 7, 30, 91].includes(periodDays) ? periodDays : 7;
   const r = await saveReport(db(), userId, p);
   return { text: r.text, link: whatsappLink(r.whatsappOptIn ? r.parentPhone : null, r.text) };
+}
+
+// ---------- pilot feedback, replanning, team view (week 8) ----------
+export async function rateSwotAction(fd: FormData) {
+  const userId = await requireUserId();
+  await rateSwot(db(), userId, Number(fd.get('accuracy')));
+  redirect('/swot');
+}
+
+export async function rateStepAction(fd: FormData) {
+  const userId = await requireUserId();
+  await rateStep(db(), userId, String(fd.get('sub')), Number(fd.get('level')), Number(fd.get('rating')), String(fd.get('comment') ?? ''));
+  redirect('/today');
+}
+
+export async function flagItemAction(_: FormState, fd: FormData): Promise<FormState> {
+  const userId = await requireUserId();
+  try { await flagItem(db(), userId, String(fd.get('item')), String(fd.get('reason')) as FlagReason, String(fd.get('note') ?? '')); }
+  catch { return { error: 'Could not send the report. Try again.' }; }
+  return { ok: 'Thanks. The team will check this question.' };
+}
+
+export async function replanAction() {
+  const userId = await requireUserId();
+  await replan(db(), userId);
+  redirect('/plan?rebuilt=1');
+}
+
+export async function reviewItemAction(fd: FormData) {
+  const userId = await requireUserId();
+  if (!(await isAdmin(db(), userId))) throw new Error('not allowed');
+  await reviewItem(db(), userId, String(fd.get('item')), String(fd.get('verdict')) as 'approve' | 'fix' | 'reject', String(fd.get('notes') ?? ''));
+  redirect(String(fd.get('back') || '/admin/questions'));
 }

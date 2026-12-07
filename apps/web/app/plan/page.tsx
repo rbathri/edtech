@@ -4,12 +4,14 @@ import { requireUserId } from '@/lib/session';
 import { activePlan } from '@/lib/planning';
 import { getStudent } from '@/lib/students';
 import { loadPack } from '@/lib/curriculum';
+import { replanAction } from '../actions';
 
 export const dynamic = 'force-dynamic';
 const fmt = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const h = (x: number) => (Math.round(x * 10) / 10).toLocaleString('en-IN');
 
-export default async function PlanPage() {
+export default async function PlanPage({ searchParams }: { searchParams: Promise<{ rebuilt?: string }> }) {
+  const { rebuilt } = await searchParams;
   const userId = await requireUserId();
   const ap = await activePlan(db(), userId);
   if (!ap) redirect('/swot');
@@ -21,6 +23,7 @@ export default async function PlanPage() {
   const reach = p.gates.filter(g => g.fits).at(-1)?.level;
   return (
     <>
+      {rebuilt && <p className="note" role="status">Your plan was rebuilt from your latest levels, starting today.</p>}
       <h1>{p.fits ? `On ${h(p.weeklyHours)} h a week you reach ${exam.name} depth in time` : `On ${h(p.weeklyHours)} h a week you reach level ${reach ?? '–'}; level ${exam.targetLevel} needs about ${h(p.neededWeeklyHours)} h a week`}</h1>
       <p className="mute">{p.learnWeeks} weeks of level climbing, then {p.revisionWeeks} weeks of revision and full mocks before {fmt(s.examDate)}. 15% of each week is kept free for missed days.</p>
       <h2>Level gates</h2>
@@ -41,6 +44,10 @@ export default async function PlanPage() {
         ))}
       </div>
       <p><a className="pri" href="/today">Start today’s tasks</a></p>
+      <form action={replanAction} id="rebuild" className="panel" style={{ marginTop: 20 }}>
+        <p style={{ marginTop: 0 }}><b>Far ahead or behind?</b> Rebuild the plan from your latest levels, starting today. Steps you cleared stay cleared.</p>
+        <button className="ghost">Rebuild my plan</button>
+      </form>
     </>
   );
 }

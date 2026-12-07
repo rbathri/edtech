@@ -9,10 +9,10 @@ import { loadPack, type Note } from './curriculum';
 import { getStudent } from './students';
 import { activePlan } from './planning';
 
-export type Purpose = 'practice' | 'revise' | 'step_test' | 'topic_mock' | 'gate_mock' | 'full_mock';
-const KIND: Record<Purpose, string> = { practice: 'practice', revise: 'practice', step_test: 'topic_mock', topic_mock: 'topic_mock', gate_mock: 'gate_mock', full_mock: 'full_mock' };
+export type Purpose = 'practice' | 'revise' | 'step_test' | 'topic_mock' | 'gate_mock' | 'full_mock' | 'final_mock';
+const KIND: Record<Purpose, string> = { practice: 'practice', revise: 'practice', step_test: 'topic_mock', topic_mock: 'topic_mock', gate_mock: 'gate_mock', full_mock: 'full_mock', final_mock: 'full_mock' };
 export const PURPOSE_NAME: Record<Purpose, string> = {
-  practice: 'Practice', revise: 'Revision', step_test: 'Step test', topic_mock: 'Topic mock', gate_mock: 'Gate mock', full_mock: 'Full mock',
+  practice: 'Practice', revise: 'Revision', step_test: 'Step test', topic_mock: 'Topic mock', gate_mock: 'Gate mock', full_mock: 'Full mock', final_mock: 'Final mock',
 };
 const TASK_OF: Partial<Record<Purpose, TaskKind>> = { practice: 'practice', revise: 'revise', step_test: 'test' };
 
@@ -151,6 +151,11 @@ export async function startSession(q: Db, userId: string, purpose: Purpose, opts
   } else if (purpose === 'gate_mock') {
     level = focus ? focus.level : c.exam.targetLevel;
     wants = gateMockWants(c.subs, level); limit = wants.length * 90;
+  } else if (purpose === 'final_mock') {
+    if (!(await finalMockUnlocked(q, userId, c.exam.targetLevel))) throw new Error('final mock is locked');
+    level = c.exam.targetLevel;
+    wants = c.subs.flatMap(s => [level!, level!, level! - 1].map(x => ({ subTopicId: s.id, level: Math.max(s.minLevel, Math.min(x, s.maxLevel ?? x)) })));
+    limit = wants.length * 90;
   } else {
     level = c.exam.targetLevel; wants = fullMockWants(c.subs, c.exam); limit = wants.length * 90;
   }
@@ -185,6 +190,7 @@ export async function sessionView(q: Db, userId: string, id: string): Promise<Se
   const item = !s.finished_at && answered < total ? c.items.find(i => i.id === s.item_ids[answered]) : null;
   const name = (sid: string) => c.subs.find(x => x.id === sid)?.name ?? '';
   const title = s.purpose === 'gate_mock' ? `Level ${s.level} gate mock` : s.purpose === 'full_mock' ? `Full mock at ${c.exam.name} depth`
+    : s.purpose === 'final_mock' ? `Final ${c.exam.name} mock`
     : `${PURPOSE_NAME[s.purpose as Purpose]}: ${name(s.sub_topic_id)}, level ${s.level}`;
   return {
     id, purpose: s.purpose, title, feedback: s.feedback, total, answered,
@@ -210,7 +216,7 @@ export async function answerInSession(q: Db, userId: string, id: string, itemId:
 
 export interface SessionResult {
   title: string; purpose: Purpose; score: number; answered: number; total: number; passed: boolean | null; message: string;
-  review: { stem: string; options: string[]; picked: number | null; answerIndex: number; solution: string; correct: boolean }[];
+  review: { id: string; stem: string; options: string[]; picked: number | null; answerIndex: number; solution: string; correct: boolean }[];
 }
 
 /** Ends a session: scores it, clears a step or a gate, logs study time and updates the ability estimates. */
@@ -245,6 +251,9 @@ export async function sessionResult(q: Db, userId: string, id: string): Promise<
   const r = await q.query(`select item_id, correct, choice from response where session_id = $1 order by id`, [id]);
   const got = new Map(r.rows.map(x => [x.item_id as string, x as { correct: boolean; choice: number | null }]));
   const score = s.score_pct as number;
+  // read the items directly: a question retired after review still shows in an old result
+  const its = await q.query(`select id, stem, options, answer_index, solution from item where id = any($1::text[])`, [s.item_ids]);
+  const byId = new Map(its.rows.map(x => [x.id as string, { id: x.id as string, stem: x.stem as string, options: x.options as string[], answerIndex: x.answer_index as number, solution: x.solution as string }]));
   let passed: boolean | null = null, message = '';
   if (s.purpose === 'step_test') {
     passed = stepPassed(score);
@@ -256,13 +265,17 @@ export async function sessionResult(q: Db, userId: string, id: string): Promise<
   } else if (s.purpose === 'full_mock') {
     const th = await latestTheta(q, userId);
     message = `Readiness for ${c.exam.name} today: overall level ${overallLevel(c.subs, c.exam, th).toFixed(1)} of ${c.exam.targetLevel}.`;
+  } else if (s.purpose === 'final_mock') {
+    passed = score >= GATE_PASS_PCT;
+    message = passed ? `Ready: ${score}% on the final ${c.exam.name} mock for this unit. Keep it sharp with full mocks until the exam.`
+      : `${score}% on the final ${c.exam.name} mock. Review the solutions below, then use topic mocks on the weak sub-topics and try again.`;
   } else message = 'Your level estimates are updated.';
   return {
     title: v.title, purpose: s.purpose, score, answered: r.rows.length, total: s.item_ids.length, passed, message,
-    review: s.item_ids.map((iid: string) => {
-      const it = c.items.find(i => i.id === iid)!;
+    review: s.item_ids.filter((iid: string) => byId.has(iid)).map((iid: string) => {
+      const it = byId.get(iid)!;
       const g = got.get(iid);
-      return { stem: it.stem, options: it.options, picked: g?.choice ?? null, answerIndex: it.answerIndex, solution: it.solution, correct: g?.correct ?? false };
+      return { id: it.id, stem: it.stem, options: it.options, picked: g?.choice ?? null, answerIndex: it.answerIndex, solution: it.solution, correct: g?.correct ?? false };
     }),
   };
 }
@@ -273,4 +286,10 @@ export async function testHistory(q: Db, userId: string, limit = 20) {
      from test_session t left join sub_topic s on s.id = t.sub_topic_id
      where t.student_id = $1 and t.finished_at is not null and t.purpose is not null order by t.finished_at desc limit $2`, [userId, limit]);
   return r.rows.map(x => ({ id: x.id as string, purpose: x.purpose as Purpose, level: x.level as number | null, sub: x.sub as string | null, score: x.score_pct as number, date: x.d as string }));
+}
+
+/** The final mock opens once the gate at the exam's level is passed. */
+export async function finalMockUnlocked(q: Db, userId: string, targetLevel: number): Promise<boolean> {
+  const r = await q.query(`select 1 from gate_pass where student_id = $1 and level >= $2 limit 1`, [userId, targetLevel]);
+  return !!r.rowCount;
 }

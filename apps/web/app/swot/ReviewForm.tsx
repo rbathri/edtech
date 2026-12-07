@@ -30,6 +30,12 @@ export function ReviewForm({ rows }: { rows: { id: string; name: string; mastery
           ))}
         </tbody>
       </table>
+      <fieldset style={{ border: 0, padding: 0, margin: '18px 0 0' }}>
+        <legend style={{ fontWeight: 600 }}>Overall, how accurate does this SWOT feel?</legend>
+        <div className="conf" style={{ marginTop: 8 }}>
+          {[1, 2, 3, 4, 5].map(n => <label key={n} className="small" style={{ fontWeight: 400 }}><input type="radio" name="accuracy" value={n} required /> {n}{n === 1 ? ' (not at all)' : n === 5 ? ' (spot on)' : ''}</label>)}
+        </div>
+      </fieldset>
       {state?.error && <p className="err">{state.error}</p>}
       <p style={{ marginTop: 16 }}><button className="pri" disabled={pending}>{pending ? 'Building your plan…' : 'Agree and build my plan'}</button></p>
     </form>

@@ -1,0 +1,795 @@
+[
+ {
+  "id": "srf-numsets-c9-001",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.19,
+  "c": 0.25,
+  "stem": "How many integers lie in (−8, 1] ∩ [−5, 4]?",
+  "options": [
+   "10",
+   "7",
+   "9",
+   "12"
+  ],
+  "answerIndex": 1,
+  "solution": "The overlap starts at the larger left end and stops at the smaller right end. (−8 leaves out −8; [−5 includes −5. The common integers run from −5 to 1: 7 in all.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalIntersect",
+   "a": -8,
+   "b": 1,
+   "c": -5,
+   "d": 4,
+   "lo1": "(",
+   "hi1": "]",
+   "lo2": "[",
+   "hi2": "]"
+  }
+ },
+ {
+  "id": "srf-numsets-c9-002",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.04,
+  "c": 0.25,
+  "stem": "How many integers lie in [−5, 6] ∩ (−3, 10)?",
+  "options": [
+   "11",
+   "12",
+   "15",
+   "9"
+  ],
+  "answerIndex": 3,
+  "solution": "The overlap starts at the larger left end and stops at the smaller right end. [−5 includes −5; (−3 leaves out −3. The common integers run from −2 to 6: 9 in all.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalIntersect",
+   "a": -5,
+   "b": 6,
+   "c": -3,
+   "d": 10,
+   "lo1": "[",
+   "hi1": "]",
+   "lo2": "(",
+   "hi2": ")"
+  }
+ },
+ {
+  "id": "srf-numsets-c9-003",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.01,
+  "c": 0.25,
+  "stem": "How many integers lie in (−4, 6] ∩ (1, 8]?",
+  "options": [
+   "12",
+   "11",
+   "5",
+   "7"
+  ],
+  "answerIndex": 2,
+  "solution": "The overlap starts at the larger left end and stops at the smaller right end. (−4 leaves out −4; (1 leaves out 1. The common integers run from 2 to 6: 5 in all.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalIntersect",
+   "a": -4,
+   "b": 6,
+   "c": 1,
+   "d": 8,
+   "lo1": "(",
+   "hi1": "]",
+   "lo2": "(",
+   "hi2": "]"
+  }
+ },
+ {
+  "id": "srf-numsets-c9-004",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.07,
+  "c": 0.25,
+  "stem": "How many integers lie in [0, 7] ∩ [2, 9)?",
+  "options": [
+   "7",
+   "9",
+   "6",
+   "8"
+  ],
+  "answerIndex": 2,
+  "solution": "The overlap starts at the larger left end and stops at the smaller right end. [0 includes 0; [2 includes 2. The common integers run from 2 to 7: 6 in all.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalIntersect",
+   "a": 0,
+   "b": 7,
+   "c": 2,
+   "d": 9,
+   "lo1": "[",
+   "hi1": "]",
+   "lo2": "[",
+   "hi2": ")"
+  }
+ },
+ {
+  "id": "srf-numsets-c9-005",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.36,
+  "c": 0.25,
+  "stem": "How many integers lie in (−3, 3] ∩ (−1, 6]?",
+  "options": [
+   "7",
+   "4",
+   "9",
+   "6"
+  ],
+  "answerIndex": 1,
+  "solution": "The overlap starts at the larger left end and stops at the smaller right end. (−3 leaves out −3; (−1 leaves out −1. The common integers run from 0 to 3: 4 in all.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalIntersect",
+   "a": -3,
+   "b": 3,
+   "c": -1,
+   "d": 6,
+   "lo1": "(",
+   "hi1": "]",
+   "lo2": "(",
+   "hi2": "]"
+  }
+ },
+ {
+  "id": "srf-numsets-c9-006",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.33,
+  "c": 0.25,
+  "stem": "How many integers x satisfy |x − 1| ≤ 4?",
+  "options": [
+   "9",
+   "4",
+   "8",
+   "7"
+  ],
+  "answerIndex": 0,
+  "solution": "|x − 1| ≤ 4 means −3 ≤ x ≤ 5, the interval [−3, 5]. It holds 9 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals",
+   "absolute value"
+  ],
+  "check": {
+   "kind": "absWithin",
+   "p": 1,
+   "q": 4,
+   "strict": false
+  }
+ },
+ {
+  "id": "srf-numsets-c9-007",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.17,
+  "c": 0.25,
+  "stem": "How many integers x satisfy |x − 2| < 6?",
+  "options": [
+   "12",
+   "13",
+   "6",
+   "11"
+  ],
+  "answerIndex": 3,
+  "solution": "|x − 2| < 6 means −4 < x < 8, the interval (−4, 8). It holds 11 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals",
+   "absolute value"
+  ],
+  "check": {
+   "kind": "absWithin",
+   "p": 2,
+   "q": 6,
+   "strict": true
+  }
+ },
+ {
+  "id": "srf-numsets-c9-008",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.11,
+  "c": 0.25,
+  "stem": "How many integers x satisfy |x + 5| ≤ 3?",
+  "options": [
+   "7",
+   "3",
+   "5",
+   "6"
+  ],
+  "answerIndex": 0,
+  "solution": "|x − −5| ≤ 3 means −8 ≤ x ≤ −2, the interval [−8, −2]. It holds 7 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals",
+   "absolute value"
+  ],
+  "check": {
+   "kind": "absWithin",
+   "p": -5,
+   "q": 3,
+   "strict": false
+  }
+ },
+ {
+  "id": "srf-numsets-c9-009",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.24,
+  "c": 0.25,
+  "stem": "How many integers x satisfy |x − 4| < 2?",
+  "options": [
+   "5",
+   "2",
+   "4",
+   "3"
+  ],
+  "answerIndex": 3,
+  "solution": "|x − 4| < 2 means 2 < x < 6, the interval (2, 6). It holds 3 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals",
+   "absolute value"
+  ],
+  "check": {
+   "kind": "absWithin",
+   "p": 4,
+   "q": 2,
+   "strict": true
+  }
+ },
+ {
+  "id": "srf-numsets-c9-010",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.41,
+  "c": 0.25,
+  "stem": "How many integers x satisfy |x − 5| ≤ 4?",
+  "options": [
+   "4",
+   "7",
+   "9",
+   "8"
+  ],
+  "answerIndex": 2,
+  "solution": "|x − 5| ≤ 4 means 1 ≤ x ≤ 9, the interval [1, 9]. It holds 9 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals",
+   "absolute value"
+  ],
+  "check": {
+   "kind": "absWithin",
+   "p": 5,
+   "q": 4,
+   "strict": false
+  }
+ },
+ {
+  "id": "srf-numsets-c9-011",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.23,
+  "c": 0.25,
+  "stem": "How many integers x satisfy |x + 6| < 4?",
+  "options": [
+   "8",
+   "7",
+   "4",
+   "9"
+  ],
+  "answerIndex": 1,
+  "solution": "|x − −6| < 4 means −10 < x < −2, the interval (−10, −2). It holds 7 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals",
+   "absolute value"
+  ],
+  "check": {
+   "kind": "absWithin",
+   "p": -6,
+   "q": 4,
+   "strict": true
+  }
+ },
+ {
+  "id": "srf-venn-c9-012",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.98,
+  "c": 0.25,
+  "stem": "In a class, 27 students play cricket, 25 play football, and 42 are in at least one of the two groups. How many are in both?",
+  "options": [
+   "52",
+   "18",
+   "15",
+   "10"
+  ],
+  "answerIndex": 3,
+  "solution": "n(A ∩ B) = n(A) + n(B) − n(A ∪ B) = 27 + 25 − 42 = 10.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "word problem"
+  ],
+  "check": {
+   "kind": "bothFromUnion",
+   "a": 27,
+   "b": 25,
+   "u": 42
+  }
+ },
+ {
+  "id": "srf-venn-c9-013",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 4.26,
+  "c": 0.25,
+  "stem": "In a class, 31 students take Hindi, 16 take Sanskrit, and 38 are in at least one of the two groups. How many are in both?",
+  "options": [
+   "7",
+   "9",
+   "23",
+   "47"
+  ],
+  "answerIndex": 1,
+  "solution": "n(A ∩ B) = n(A) + n(B) − n(A ∪ B) = 31 + 16 − 38 = 9.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "word problem"
+  ],
+  "check": {
+   "kind": "bothFromUnion",
+   "a": 31,
+   "b": 16,
+   "u": 38
+  }
+ },
+ {
+  "id": "srf-venn-c9-014",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 4,
+  "c": 0.25,
+  "stem": "In a class, 31 students like tea, 28 like coffee, and 53 are in at least one of the two groups. How many are in both?",
+  "options": [
+   "59",
+   "26",
+   "22",
+   "6"
+  ],
+  "answerIndex": 3,
+  "solution": "n(A ∩ B) = n(A) + n(B) − n(A ∪ B) = 31 + 28 − 53 = 6.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "word problem"
+  ],
+  "check": {
+   "kind": "bothFromUnion",
+   "a": 31,
+   "b": 28,
+   "u": 53
+  }
+ },
+ {
+  "id": "srf-venn-c9-015",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.92,
+  "c": 0.25,
+  "stem": "In a class, 19 students read English newspapers, 29 read Hindi newspapers, and 38 are in at least one of the two groups. How many are in both?",
+  "options": [
+   "11",
+   "48",
+   "19",
+   "10"
+  ],
+  "answerIndex": 3,
+  "solution": "n(A ∩ B) = n(A) + n(B) − n(A ∪ B) = 19 + 29 − 38 = 10.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "word problem"
+  ],
+  "check": {
+   "kind": "bothFromUnion",
+   "a": 19,
+   "b": 29,
+   "u": 38
+  }
+ },
+ {
+  "id": "srf-venn-c9-016",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 4.13,
+  "c": 0.25,
+  "stem": "In a class, 27 students joined the science club, 38 joined the maths club, and 52 are in at least one of the two groups. How many are in both?",
+  "options": [
+   "65",
+   "15",
+   "13",
+   "25"
+  ],
+  "answerIndex": 2,
+  "solution": "n(A ∩ B) = n(A) + n(B) − n(A ∪ B) = 27 + 38 − 52 = 13.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "word problem"
+  ],
+  "check": {
+   "kind": "bothFromUnion",
+   "a": 27,
+   "b": 38,
+   "u": 52
+  }
+ },
+ {
+  "id": "srf-venn-c9-017",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 4.1,
+  "c": 0.25,
+  "stem": "In a class, 36 students have a cycle, 23 have a scooter, and 48 are in at least one of the two groups. How many are in both?",
+  "options": [
+   "59",
+   "11",
+   "26",
+   "12"
+  ],
+  "answerIndex": 1,
+  "solution": "n(A ∩ B) = n(A) + n(B) − n(A ∪ B) = 36 + 23 − 48 = 11.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "word problem"
+  ],
+  "check": {
+   "kind": "bothFromUnion",
+   "a": 36,
+   "b": 23,
+   "u": 48
+  }
+ },
+ {
+  "id": "srf-venn-c9-018",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 4.29,
+  "c": 0.25,
+  "stem": "19 people like tea and 26 like coffee. 38 people are in at least one of the two groups. How many like tea but not the other?",
+  "options": [
+   "13",
+   "7",
+   "19",
+   "12"
+  ],
+  "answerIndex": 3,
+  "solution": "Both = 19 + 26 − 38 = 7. Only the first = 19 − 7 = 12.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "word problem",
+   "difference"
+  ],
+  "check": {
+   "kind": "onlyA",
+   "a": 19,
+   "b": 26,
+   "u": 38
+  }
+ },
+ {
+  "id": "srf-venn-c9-019",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 4.21,
+  "c": 0.25,
+  "stem": "23 people read English newspapers and 11 read Hindi newspapers. 29 people are in at least one of the two groups. How many read English newspapers but not the other?",
+  "options": [
+   "23",
+   "5",
+   "18",
+   "6"
+  ],
+  "answerIndex": 2,
+  "solution": "Both = 23 + 11 − 29 = 5. Only the first = 23 − 5 = 18.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "word problem",
+   "difference"
+  ],
+  "check": {
+   "kind": "onlyA",
+   "a": 23,
+   "b": 11,
+   "u": 29
+  }
+ },
+ {
+  "id": "srf-venn-c9-020",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 4.51,
+  "c": 0.25,
+  "stem": "20 people joined the science club and 15 joined the maths club. 25 people are in at least one of the two groups. How many joined the science club but not the other?",
+  "options": [
+   "10",
+   "20",
+   "11",
+   "5"
+  ],
+  "answerIndex": 0,
+  "solution": "Both = 20 + 15 − 25 = 10. Only the first = 20 − 10 = 10.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "word problem",
+   "difference"
+  ],
+  "check": {
+   "kind": "onlyA",
+   "a": 20,
+   "b": 15,
+   "u": 25
+  }
+ },
+ {
+  "id": "srf-venn-c9-021",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 4.59,
+  "c": 0.25,
+  "stem": "20 people have a cycle and 17 have a scooter. 30 people are in at least one of the two groups. How many have a cycle but not the other?",
+  "options": [
+   "20",
+   "7",
+   "13",
+   "10"
+  ],
+  "answerIndex": 2,
+  "solution": "Both = 20 + 17 − 30 = 7. Only the first = 20 − 7 = 13.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "word problem",
+   "difference"
+  ],
+  "check": {
+   "kind": "onlyA",
+   "a": 20,
+   "b": 17,
+   "u": 30
+  }
+ },
+ {
+  "id": "srf-venn-c9-022",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 4.28,
+  "c": 0.25,
+  "stem": "29 people play cricket and 20 play football. 39 people are in at least one of the two groups. How many play cricket but not the other?",
+  "options": [
+   "19",
+   "10",
+   "20",
+   "29"
+  ],
+  "answerIndex": 0,
+  "solution": "Both = 29 + 20 − 39 = 10. Only the first = 29 − 10 = 19.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "word problem",
+   "difference"
+  ],
+  "check": {
+   "kind": "onlyA",
+   "a": 29,
+   "b": 20,
+   "u": 39
+  }
+ },
+ {
+  "id": "srf-venn-c9-023",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 4.38,
+  "c": 0.25,
+  "stem": "13 people take Hindi and 15 take Sanskrit. 21 people are in at least one of the two groups. How many take Hindi but not the other?",
+  "options": [
+   "7",
+   "8",
+   "6",
+   "13"
+  ],
+  "answerIndex": 2,
+  "solution": "Both = 13 + 15 − 21 = 7. Only the first = 13 − 7 = 6.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "word problem",
+   "difference"
+  ],
+  "check": {
+   "kind": "onlyA",
+   "a": 13,
+   "b": 15,
+   "u": 21
+  }
+ },
+ {
+  "id": "srf-venn-c9-024",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 4.79,
+  "c": 0.25,
+  "stem": "20 students joined the science club, 25 joined the maths club and 5 are in both groups. How many are in exactly one of the two groups?",
+  "options": [
+   "35",
+   "45",
+   "15",
+   "40"
+  ],
+  "answerIndex": 0,
+  "solution": "Exactly one = only the first + only the second = (20 − 5) + (25 − 5) = 35.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "word problem"
+  ],
+  "check": {
+   "kind": "exactlyOne",
+   "a": 20,
+   "b": 25,
+   "c": 5
+  }
+ },
+ {
+  "id": "srf-venn-c9-025",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 4.52,
+  "c": 0.25,
+  "stem": "17 students have a cycle, 19 have a scooter and 12 are in both groups. How many are in exactly one of the two groups?",
+  "options": [
+   "36",
+   "5",
+   "24",
+   "12"
+  ],
+  "answerIndex": 3,
+  "solution": "Exactly one = only the first + only the second = (17 − 12) + (19 − 12) = 12.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "word problem"
+  ],
+  "check": {
+   "kind": "exactlyOne",
+   "a": 17,
+   "b": 19,
+   "c": 12
+  }
+ },
+ {
+  "id": "srf-venn-c9-026",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 4.61,
+  "c": 0.25,
+  "stem": "19 students play cricket, 21 play football and 6 are in both groups. How many are in exactly one of the two groups?",
+  "options": [
+   "40",
+   "28",
+   "13",
+   "34"
+  ],
+  "answerIndex": 1,
+  "solution": "Exactly one = only the first + only the second = (19 − 6) + (21 − 6) = 28.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "word problem"
+  ],
+  "check": {
+   "kind": "exactlyOne",
+   "a": 19,
+   "b": 21,
+   "c": 6
+  }
+ },
+ {
+  "id": "srf-venn-c9-027",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 4.73,
+  "c": 0.25,
+  "stem": "12 students take Hindi, 13 take Sanskrit and 7 are in both groups. How many are in exactly one of the two groups?",
+  "options": [
+   "5",
+   "25",
+   "18",
+   "11"
+  ],
+  "answerIndex": 3,
+  "solution": "Exactly one = only the first + only the second = (12 − 7) + (13 − 7) = 11.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "word problem"
+  ],
+  "check": {
+   "kind": "exactlyOne",
+   "a": 12,
+   "b": 13,
+   "c": 7
+  }
+ },
+ {
+  "id": "srf-venn-c9-028",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 4.48,
+  "c": 0.25,
+  "stem": "12 students like tea, 16 like coffee and 7 are in both groups. How many are in exactly one of the two groups?",
+  "options": [
+   "5",
+   "21",
+   "14",
+   "28"
+  ],
+  "answerIndex": 2,
+  "solution": "Exactly one = only the first + only the second = (12 − 7) + (16 − 7) = 14.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "word problem"
+  ],
+  "check": {
+   "kind": "exactlyOne",
+   "a": 12,
+   "b": 16,
+   "c": 7
+  }
+ }
+]

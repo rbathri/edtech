@@ -4,7 +4,7 @@ import { requireUserId } from '@/lib/session';
 import { getStudent } from '@/lib/students';
 import { loadPack } from '@/lib/curriculum';
 import { activePlan } from '@/lib/planning';
-import { gatesPassed, latestTheta, rungsDone, testHistory, PURPOSE_NAME } from '@/lib/progress';
+import { gatesPassed, latestTheta, rungsDone, testHistory, finalMockUnlocked, PURPOSE_NAME } from '@/lib/progress';
 import { hasFinishedDiagnostic } from '@/lib/assessment';
 import { examOf, focusRung, subsForExam, GATE_PASS_PCT } from '@edtech/engine';
 import { startSessionAction } from '../actions';
@@ -21,6 +21,8 @@ export default async function Mocks() {
   const exam = examOf(pack, st.examId), subs = subsForExam(pack, st.examId);
   const [ap, theta, done, gates, hist] = await Promise.all([activePlan(db(), userId), latestTheta(db(), userId), rungsDone(db(), userId), gatesPassed(db(), userId), testHistory(db(), userId)]);
   const focus = ap ? focusRung(ap.plan, done) : null;
+  const finalOpen = await finalMockUnlocked(db(), userId, exam.targetLevel);
+  void theta;
   const gate = focus ? focus.level : exam.targetLevel;
   const label = (L: number) => pack.levels.find(l => l.level === L)?.label ?? '';
   const Start = ({ purpose, children }: { purpose: string; children?: React.ReactNode }) => (
@@ -36,6 +38,9 @@ export default async function Mocks() {
           <Start purpose="gate_mock" /></div>
         <div className="panel"><h3 style={{ marginTop: 0 }}>Full mock at {exam.name} depth</h3><p className="small mute">2 questions per sub-topic at level {exam.targetLevel}. Shows how ready you are today. {Math.round(subs.length * 3)} minutes.</p>
           <Start purpose="full_mock" /></div>
+        <div className="panel" style={{ borderColor: finalOpen ? 'var(--ok)' : undefined }}><h3 style={{ marginTop: 0 }}>Final {exam.name} mock {finalOpen ? '' : '🔒'}</h3>
+          <p className="small mute">3 questions per sub-topic at {exam.name} depth, {subs.length * 3 * 90 / 60} minutes. {finalOpen ? 'Unlocked: you passed the level ' + exam.targetLevel + ' gate.' : `Unlocks when you pass the level ${exam.targetLevel} gate mock.`}</p>
+          {finalOpen && <Start purpose="final_mock" />}</div>
         <div className="panel"><h3 style={{ marginTop: 0 }}>Gates passed</h3>
           {gates.length ? gates.map(g => <p key={g.level} style={{ margin: '4px 0' }}><span className="chip g">Level {g.level}</span> {label(g.level)} · {fmt(g.date)}</p>) : <p className="small mute">None yet.</p>}</div>
       </div>
