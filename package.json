@@ -1,0 +1,11 @@
+{
+  "name": "edtech",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "check:questions": "node content/tools/check-bank.mjs content/packs/maths-srf",
+    "build:questions": "node content/tools/build-foundation.mjs && node content/tools/build-upper.mjs && npm run check:questions",
+    "test": "npm run check:questions && npm test -w @edtech/engine",
+    "db:seed": "node db/seed.mjs content/packs/maths-srf"
+  }
+}
