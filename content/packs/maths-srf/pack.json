@@ -1,0 +1,340 @@
+{
+  "id": "maths-srf",
+  "version": "2.0.0",
+  "subject": "Mathematics",
+  "unit": "Sets, Relations and Functions",
+  "syllabusRefs": [
+    "ICSE Class 6-8 Sets (reference only)",
+    "NCERT Class 9 Ch 1",
+    "NCERT Class 11 Ch 1-2",
+    "NCERT Class 12 Ch 1",
+    "JEE Main Mathematics Unit 1"
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "label": "Class 6 foundation",
+      "short": "Cl 6",
+      "hoursFactor": 0.8
+    },
+    {
+      "level": 2,
+      "label": "Class 7 foundation",
+      "short": "Cl 7",
+      "hoursFactor": 0.8
+    },
+    {
+      "level": 3,
+      "label": "Class 8 foundation",
+      "short": "Cl 8",
+      "hoursFactor": 0.9
+    },
+    {
+      "level": 4,
+      "label": "Class 9-10 basics",
+      "short": "Cl 9-10",
+      "hoursFactor": 1
+    },
+    {
+      "level": 5,
+      "label": "Class 11 board",
+      "short": "Cl 11",
+      "hoursFactor": 1
+    },
+    {
+      "level": 6,
+      "label": "Class 12 board",
+      "short": "Cl 12",
+      "hoursFactor": 1
+    },
+    {
+      "level": 7,
+      "label": "CA Foundation / CUET",
+      "short": "CA·CUET",
+      "hoursFactor": 1
+    },
+    {
+      "level": 8,
+      "label": "JEE Main",
+      "short": "JEE M",
+      "hoursFactor": 1.4
+    },
+    {
+      "level": 9,
+      "label": "JEE Advanced",
+      "short": "JEE A",
+      "hoursFactor": 1.4
+    }
+  ],
+  "classStartLevel": {
+    "Class 6": 1,
+    "Class 7": 2,
+    "Class 8": 3,
+    "Class 9": 3.8,
+    "Class 10": 4.3,
+    "Class 11": 5.3,
+    "Class 12": 6,
+    "Dropper": 6.4,
+    "Graduate": 5.8
+  },
+  "subTopics": [
+    {
+      "id": "numsets",
+      "name": "Numbers as sets: natural, whole, integers, rationals, reals",
+      "minLevel": 1,
+      "hoursPerLevel": 3,
+      "prerequisites": [],
+      "maxLevel": 4
+    },
+    {
+      "id": "setbasic",
+      "name": "What a set is: roster and set-builder form, types of sets",
+      "minLevel": 1,
+      "hoursPerLevel": 4,
+      "prerequisites": [],
+      "maxLevel": 3
+    },
+    {
+      "id": "setop",
+      "name": "Subsets, union and intersection",
+      "minLevel": 2,
+      "hoursPerLevel": 5,
+      "prerequisites": [
+        "setbasic"
+      ],
+      "maxLevel": 3
+    },
+    {
+      "id": "venn",
+      "name": "Complement, difference and Venn diagram counting",
+      "minLevel": 3,
+      "hoursPerLevel": 5,
+      "prerequisites": [
+        "setop"
+      ],
+      "maxLevel": 8
+    },
+    {
+      "id": "pairs",
+      "name": "Ordered pairs and coordinates",
+      "minLevel": 3,
+      "hoursPerLevel": 3,
+      "prerequisites": [
+        "numsets"
+      ],
+      "maxLevel": 3
+    },
+    {
+      "id": "power",
+      "name": "Power set and Cartesian product",
+      "minLevel": 5,
+      "hoursPerLevel": 4,
+      "prerequisites": [
+        "setop",
+        "pairs"
+      ]
+    },
+    {
+      "id": "rel",
+      "name": "Relations",
+      "minLevel": 5,
+      "hoursPerLevel": 5,
+      "prerequisites": [
+        "power"
+      ]
+    },
+    {
+      "id": "types",
+      "name": "Types of relations and equivalence relations",
+      "minLevel": 6,
+      "hoursPerLevel": 6,
+      "prerequisites": [
+        "rel"
+      ]
+    },
+    {
+      "id": "fun",
+      "name": "Functions: domain, range and values",
+      "minLevel": 5,
+      "hoursPerLevel": 6,
+      "prerequisites": [
+        "rel",
+        "numsets"
+      ]
+    },
+    {
+      "id": "onto",
+      "name": "One-one, into and onto functions",
+      "minLevel": 6,
+      "hoursPerLevel": 6,
+      "prerequisites": [
+        "fun"
+      ]
+    },
+    {
+      "id": "comp",
+      "name": "Composition of functions and inverses",
+      "minLevel": 6,
+      "hoursPerLevel": 6,
+      "prerequisites": [
+        "fun"
+      ]
+    }
+  ],
+  "exams": [
+    {
+      "id": "s6",
+      "name": "Class 6 school maths",
+      "targetLevel": 1,
+      "weights": {
+        "numsets": 3,
+        "setbasic": 3
+      }
+    },
+    {
+      "id": "s7",
+      "name": "Class 7 school maths",
+      "targetLevel": 2,
+      "weights": {
+        "numsets": 2,
+        "setbasic": 2,
+        "setop": 3
+      }
+    },
+    {
+      "id": "s8",
+      "name": "Class 8 school maths",
+      "targetLevel": 3,
+      "weights": {
+        "numsets": 2,
+        "setbasic": 1,
+        "setop": 2,
+        "venn": 3,
+        "pairs": 2
+      }
+    },
+    {
+      "id": "s10",
+      "name": "Class 9-10 school maths",
+      "targetLevel": 4,
+      "weights": {
+        "numsets": 3,
+        "setbasic": 1,
+        "setop": 2,
+        "venn": 3,
+        "pairs": 2
+      }
+    },
+    {
+      "id": "b11",
+      "name": "Class 11 board (CBSE)",
+      "targetLevel": 5,
+      "unitMarks": 4,
+      "weights": {
+        "numsets": 1,
+        "setbasic": 1,
+        "setop": 3,
+        "venn": 2,
+        "pairs": 1,
+        "power": 2,
+        "rel": 2,
+        "fun": 3
+      }
+    },
+    {
+      "id": "b12",
+      "name": "Class 12 board (CBSE)",
+      "targetLevel": 6,
+      "unitMarks": 6,
+      "weights": {
+        "numsets": 1,
+        "setbasic": 1,
+        "setop": 1,
+        "venn": 1,
+        "pairs": 1,
+        "power": 1,
+        "rel": 1,
+        "types": 3,
+        "fun": 2,
+        "onto": 3,
+        "comp": 3
+      }
+    },
+    {
+      "id": "cuet",
+      "name": "CUET UG Mathematics",
+      "targetLevel": 7,
+      "unitMarks": 6,
+      "weights": {
+        "numsets": 1,
+        "setbasic": 1,
+        "setop": 2,
+        "venn": 2,
+        "pairs": 1,
+        "power": 1,
+        "rel": 2,
+        "types": 3,
+        "fun": 2,
+        "onto": 2,
+        "comp": 2
+      }
+    },
+    {
+      "id": "ca",
+      "name": "CA Foundation (Quantitative aptitude)",
+      "targetLevel": 7,
+      "unitMarks": 6,
+      "weights": {
+        "numsets": 1,
+        "setbasic": 1,
+        "setop": 3,
+        "venn": 3,
+        "pairs": 1,
+        "power": 2,
+        "rel": 2,
+        "types": 2,
+        "fun": 2,
+        "onto": 1,
+        "comp": 2
+      }
+    },
+    {
+      "id": "jm",
+      "name": "JEE Main",
+      "targetLevel": 8,
+      "unitMarks": 13,
+      "weights": {
+        "numsets": 1,
+        "setbasic": 1,
+        "setop": 2,
+        "venn": 2,
+        "pairs": 1,
+        "power": 1,
+        "rel": 2,
+        "types": 3,
+        "fun": 2,
+        "onto": 3,
+        "comp": 3
+      }
+    },
+    {
+      "id": "ja",
+      "name": "JEE Advanced",
+      "targetLevel": 9,
+      "unitMarks": 17,
+      "weights": {
+        "numsets": 1,
+        "setbasic": 1,
+        "setop": 2,
+        "venn": 2,
+        "pairs": 1,
+        "power": 2,
+        "rel": 2,
+        "types": 3,
+        "fun": 3,
+        "onto": 3,
+        "comp": 3
+      }
+    }
+  ]
+}

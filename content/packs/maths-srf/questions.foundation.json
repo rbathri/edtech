@@ -1,0 +1,3509 @@
+[
+ {
+  "id": "srf-setbasic-f001",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1,
+  "c": 0.25,
+  "stem": "Write the set of letters of the word “COMMITTEE” in roster form. How many elements does the set have?",
+  "options": [
+   "7",
+   "5",
+   "9",
+   "6"
+  ],
+  "answerIndex": 3,
+  "solution": "In a set, each letter is written only once. The distinct letters are {C, O, M, I, T, E}, so the set has 6 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "roster"
+  ],
+  "check": {
+   "kind": "distinctLetters",
+   "word": "COMMITTEE"
+  }
+ },
+ {
+  "id": "srf-setbasic-f002",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1,
+  "c": 0.25,
+  "stem": "Write the set of letters of the word “ALLAHABAD” in roster form. How many elements does the set have?",
+  "options": [
+   "5",
+   "6",
+   "9",
+   "4"
+  ],
+  "answerIndex": 0,
+  "solution": "In a set, each letter is written only once. The distinct letters are {A, L, H, B, D}, so the set has 5 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "roster"
+  ],
+  "check": {
+   "kind": "distinctLetters",
+   "word": "ALLAHABAD"
+  }
+ },
+ {
+  "id": "srf-setbasic-f003",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1,
+  "c": 0.25,
+  "stem": "Write the set of letters of the word “MATHEMATICS” in roster form. How many elements does the set have?",
+  "options": [
+   "9",
+   "8",
+   "7",
+   "11"
+  ],
+  "answerIndex": 1,
+  "solution": "In a set, each letter is written only once. The distinct letters are {M, A, T, H, E, I, C, S}, so the set has 8 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "roster"
+  ],
+  "check": {
+   "kind": "distinctLetters",
+   "word": "MATHEMATICS"
+  }
+ },
+ {
+  "id": "srf-setbasic-f004",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1,
+  "c": 0.25,
+  "stem": "Write the set of letters of the word “INDIA” in roster form. How many elements does the set have?",
+  "options": [
+   "5",
+   "6",
+   "4",
+   "3"
+  ],
+  "answerIndex": 2,
+  "solution": "In a set, each letter is written only once. The distinct letters are {I, N, D, A}, so the set has 4 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "roster"
+  ],
+  "check": {
+   "kind": "distinctLetters",
+   "word": "INDIA"
+  }
+ },
+ {
+  "id": "srf-setbasic-f005",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1,
+  "c": 0.25,
+  "stem": "Write the set of letters of the word “KOLKATA” in roster form. How many elements does the set have?",
+  "options": [
+   "7",
+   "6",
+   "4",
+   "5"
+  ],
+  "answerIndex": 3,
+  "solution": "In a set, each letter is written only once. The distinct letters are {K, O, L, A, T}, so the set has 5 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "roster"
+  ],
+  "check": {
+   "kind": "distinctLetters",
+   "word": "KOLKATA"
+  }
+ },
+ {
+  "id": "srf-setbasic-f006",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1,
+  "c": 0.25,
+  "stem": "Write the set of letters of the word “BANANA” in roster form. How many elements does the set have?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "6"
+  ],
+  "answerIndex": 2,
+  "solution": "In a set, each letter is written only once. The distinct letters are {B, A, N}, so the set has 3 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "roster"
+  ],
+  "check": {
+   "kind": "distinctLetters",
+   "word": "BANANA"
+  }
+ },
+ {
+  "id": "srf-setbasic-f007",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1,
+  "c": 0.25,
+  "stem": "Write the set of letters of the word “PEPPER” in roster form. How many elements does the set have?",
+  "options": [
+   "6",
+   "3",
+   "2",
+   "4"
+  ],
+  "answerIndex": 1,
+  "solution": "In a set, each letter is written only once. The distinct letters are {P, E, R}, so the set has 3 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "roster"
+  ],
+  "check": {
+   "kind": "distinctLetters",
+   "word": "PEPPER"
+  }
+ },
+ {
+  "id": "srf-setbasic-f008",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1,
+  "c": 0.25,
+  "stem": "Write the set of letters of the word “ASSASSINATION” in roster form. How many elements does the set have?",
+  "options": [
+   "13",
+   "7",
+   "6",
+   "5"
+  ],
+  "answerIndex": 2,
+  "solution": "In a set, each letter is written only once. The distinct letters are {A, S, I, N, T, O}, so the set has 6 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "roster"
+  ],
+  "check": {
+   "kind": "distinctLetters",
+   "word": "ASSASSINATION"
+  }
+ },
+ {
+  "id": "srf-setbasic-f009",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1,
+  "c": 0.25,
+  "stem": "Write the set of letters of the word “MISSISSIPPI” in roster form. How many elements does the set have?",
+  "options": [
+   "11",
+   "5",
+   "3",
+   "4"
+  ],
+  "answerIndex": 3,
+  "solution": "In a set, each letter is written only once. The distinct letters are {M, I, S, P}, so the set has 4 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "roster"
+  ],
+  "check": {
+   "kind": "distinctLetters",
+   "word": "MISSISSIPPI"
+  }
+ },
+ {
+  "id": "srf-setbasic-f010",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.1,
+  "c": 0.25,
+  "stem": "How many elements are in the set {x : x is a natural number and x < 13}?",
+  "options": [
+   "13",
+   "14",
+   "11",
+   "12"
+  ],
+  "answerIndex": 3,
+  "solution": "Natural numbers start at 1, so the set is {1, 2, …, 12}: 12 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "set-builder"
+  ],
+  "check": {
+   "kind": "natLess",
+   "n": 13
+  }
+ },
+ {
+  "id": "srf-setbasic-f011",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.1,
+  "c": 0.25,
+  "stem": "How many elements are in the set {x : x is a whole number and x ≤ 19}?",
+  "options": [
+   "22",
+   "19",
+   "20",
+   "21"
+  ],
+  "answerIndex": 2,
+  "solution": "Whole numbers start at 0, so the set is {0, 1, …, 19}: 20 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "set-builder"
+  ],
+  "check": {
+   "kind": "wholeLeq",
+   "n": 19
+  }
+ },
+ {
+  "id": "srf-setbasic-f012",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.1,
+  "c": 0.25,
+  "stem": "How many elements are in the set {x : x is an even natural number and x < 15}?",
+  "options": [
+   "7",
+   "8",
+   "6",
+   "15"
+  ],
+  "answerIndex": 0,
+  "solution": "The even natural numbers below 15 are 2, 4, …: 7 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "set-builder"
+  ],
+  "check": {
+   "kind": "evenNatLess",
+   "n": 15
+  }
+ },
+ {
+  "id": "srf-setbasic-f013",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.1,
+  "c": 0.25,
+  "stem": "How many elements are in the set {x : x is a natural number and x < 16}?",
+  "options": [
+   "14",
+   "15",
+   "16",
+   "17"
+  ],
+  "answerIndex": 1,
+  "solution": "Natural numbers start at 1, so the set is {1, 2, …, 15}: 15 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "set-builder"
+  ],
+  "check": {
+   "kind": "natLess",
+   "n": 16
+  }
+ },
+ {
+  "id": "srf-setbasic-f014",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.1,
+  "c": 0.25,
+  "stem": "How many elements are in the set {x : x is a whole number and x ≤ 8}?",
+  "options": [
+   "9",
+   "10",
+   "11",
+   "8"
+  ],
+  "answerIndex": 0,
+  "solution": "Whole numbers start at 0, so the set is {0, 1, …, 8}: 9 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "set-builder"
+  ],
+  "check": {
+   "kind": "wholeLeq",
+   "n": 8
+  }
+ },
+ {
+  "id": "srf-setbasic-f015",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.1,
+  "c": 0.25,
+  "stem": "How many elements are in the set {x : x is an even natural number and x < 18}?",
+  "options": [
+   "18",
+   "9",
+   "7",
+   "8"
+  ],
+  "answerIndex": 3,
+  "solution": "The even natural numbers below 18 are 2, 4, …: 8 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "set-builder"
+  ],
+  "check": {
+   "kind": "evenNatLess",
+   "n": 18
+  }
+ },
+ {
+  "id": "srf-setbasic-f016",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.1,
+  "c": 0.25,
+  "stem": "How many elements are in the set {x : x is a natural number and x < 9}?",
+  "options": [
+   "9",
+   "7",
+   "8",
+   "10"
+  ],
+  "answerIndex": 2,
+  "solution": "Natural numbers start at 1, so the set is {1, 2, …, 8}: 8 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "set-builder"
+  ],
+  "check": {
+   "kind": "natLess",
+   "n": 9
+  }
+ },
+ {
+  "id": "srf-setbasic-f017",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.1,
+  "c": 0.25,
+  "stem": "How many elements are in the set {x : x is a whole number and x ≤ 6}?",
+  "options": [
+   "9",
+   "6",
+   "7",
+   "8"
+  ],
+  "answerIndex": 2,
+  "solution": "Whole numbers start at 0, so the set is {0, 1, …, 6}: 7 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "set-builder"
+  ],
+  "check": {
+   "kind": "wholeLeq",
+   "n": 6
+  }
+ },
+ {
+  "id": "srf-setbasic-f018",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.1,
+  "c": 0.25,
+  "stem": "How many elements are in the set {x : x is an even natural number and x < 12}?",
+  "options": [
+   "4",
+   "12",
+   "6",
+   "5"
+  ],
+  "answerIndex": 3,
+  "solution": "The even natural numbers below 12 are 2, 4, …: 5 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "set-builder"
+  ],
+  "check": {
+   "kind": "evenNatLess",
+   "n": 12
+  }
+ },
+ {
+  "id": "srf-setbasic-f019",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.1,
+  "c": 0.25,
+  "stem": "How many elements are in the set {x : x is a natural number and x < 15}?",
+  "options": [
+   "14",
+   "16",
+   "15",
+   "13"
+  ],
+  "answerIndex": 0,
+  "solution": "Natural numbers start at 1, so the set is {1, 2, …, 14}: 14 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "set-builder"
+  ],
+  "check": {
+   "kind": "natLess",
+   "n": 15
+  }
+ },
+ {
+  "id": "srf-setbasic-f020",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.3,
+  "c": 0.25,
+  "stem": "How many elements are in the set {x : x is a multiple of 3 and 3 ≤ x ≤ 41}?",
+  "options": [
+   "12",
+   "15",
+   "14",
+   "13"
+  ],
+  "answerIndex": 3,
+  "solution": "Multiples of 3 up to 41: 13. Multiples of 3 below 3: 0. So 13 − 0 = 13.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "set-builder",
+   "counting"
+  ],
+  "check": {
+   "kind": "multiplesInRange",
+   "k": 3,
+   "a": 3,
+   "b": 41
+  }
+ },
+ {
+  "id": "srf-setbasic-f021",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.3,
+  "c": 0.25,
+  "stem": "How many elements are in the set {x : x is a multiple of 8 and 10 ≤ x ≤ 31}?",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "1"
+  ],
+  "answerIndex": 2,
+  "solution": "Multiples of 8 up to 31: 3. Multiples of 8 below 10: 1. So 3 − 1 = 2.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "set-builder",
+   "counting"
+  ],
+  "check": {
+   "kind": "multiplesInRange",
+   "k": 8,
+   "a": 10,
+   "b": 31
+  }
+ },
+ {
+  "id": "srf-setbasic-f022",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.3,
+  "c": 0.25,
+  "stem": "How many elements are in the set {x : x is a multiple of 7 and 11 ≤ x ≤ 35}?",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "3"
+  ],
+  "answerIndex": 2,
+  "solution": "Multiples of 7 up to 35: 5. Multiples of 7 below 11: 1. So 5 − 1 = 4.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "set-builder",
+   "counting"
+  ],
+  "check": {
+   "kind": "multiplesInRange",
+   "k": 7,
+   "a": 11,
+   "b": 35
+  }
+ },
+ {
+  "id": "srf-setbasic-f023",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.3,
+  "c": 0.25,
+  "stem": "How many elements are in the set {x : x is a multiple of 7 and 20 ≤ x ≤ 57}?",
+  "options": [
+   "6",
+   "7",
+   "8",
+   "5"
+  ],
+  "answerIndex": 0,
+  "solution": "Multiples of 7 up to 57: 8. Multiples of 7 below 20: 2. So 8 − 2 = 6.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "set-builder",
+   "counting"
+  ],
+  "check": {
+   "kind": "multiplesInRange",
+   "k": 7,
+   "a": 20,
+   "b": 57
+  }
+ },
+ {
+  "id": "srf-setbasic-f024",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.3,
+  "c": 0.25,
+  "stem": "How many elements are in the set {x : x is a multiple of 7 and 20 ≤ x ≤ 56}?",
+  "options": [
+   "7",
+   "8",
+   "5",
+   "6"
+  ],
+  "answerIndex": 3,
+  "solution": "Multiples of 7 up to 56: 8. Multiples of 7 below 20: 2. So 8 − 2 = 6.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "set-builder",
+   "counting"
+  ],
+  "check": {
+   "kind": "multiplesInRange",
+   "k": 7,
+   "a": 20,
+   "b": 56
+  }
+ },
+ {
+  "id": "srf-setbasic-f025",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.3,
+  "c": 0.25,
+  "stem": "How many elements are in the set {x : x is a multiple of 6 and 12 ≤ x ≤ 51}?",
+  "options": [
+   "9",
+   "7",
+   "6",
+   "8"
+  ],
+  "answerIndex": 1,
+  "solution": "Multiples of 6 up to 51: 8. Multiples of 6 below 12: 1. So 8 − 1 = 7.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "set-builder",
+   "counting"
+  ],
+  "check": {
+   "kind": "multiplesInRange",
+   "k": 6,
+   "a": 12,
+   "b": 51
+  }
+ },
+ {
+  "id": "srf-numsets-f026",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 1,
+  "c": 0.25,
+  "stem": "How many integers lie strictly between −9 and 4?",
+  "options": [
+   "13",
+   "11",
+   "14",
+   "12"
+  ],
+  "answerIndex": 3,
+  "solution": "The integers are −8, …, 0, …, 3. That is 8 negative integers, zero, and 3 positive integers: 8 + 1 + 3 = 12.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "integers"
+  ],
+  "check": {
+   "kind": "integersBetween",
+   "a": 9,
+   "b": 4
+  }
+ },
+ {
+  "id": "srf-numsets-f027",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 1,
+  "c": 0.25,
+  "stem": "How many integers lie strictly between −4 and 9?",
+  "options": [
+   "12",
+   "14",
+   "13",
+   "11"
+  ],
+  "answerIndex": 0,
+  "solution": "The integers are −3, …, 0, …, 8. That is 3 negative integers, zero, and 8 positive integers: 3 + 1 + 8 = 12.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "integers"
+  ],
+  "check": {
+   "kind": "integersBetween",
+   "a": 4,
+   "b": 9
+  }
+ },
+ {
+  "id": "srf-numsets-f028",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 1,
+  "c": 0.25,
+  "stem": "How many integers lie strictly between −6 and 2?",
+  "options": [
+   "9",
+   "8",
+   "7",
+   "6"
+  ],
+  "answerIndex": 2,
+  "solution": "The integers are −5, …, 0, …, 1. That is 5 negative integers, zero, and 1 positive integers: 5 + 1 + 1 = 7.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "integers"
+  ],
+  "check": {
+   "kind": "integersBetween",
+   "a": 6,
+   "b": 2
+  }
+ },
+ {
+  "id": "srf-numsets-f029",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 1,
+  "c": 0.25,
+  "stem": "How many integers lie strictly between −6 and 4?",
+  "options": [
+   "9",
+   "11",
+   "10",
+   "8"
+  ],
+  "answerIndex": 0,
+  "solution": "The integers are −5, …, 0, …, 3. That is 5 negative integers, zero, and 3 positive integers: 5 + 1 + 3 = 9.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "integers"
+  ],
+  "check": {
+   "kind": "integersBetween",
+   "a": 6,
+   "b": 4
+  }
+ },
+ {
+  "id": "srf-numsets-f030",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 1,
+  "c": 0.25,
+  "stem": "How many integers lie strictly between −5 and 4?",
+  "options": [
+   "7",
+   "9",
+   "10",
+   "8"
+  ],
+  "answerIndex": 3,
+  "solution": "The integers are −4, …, 0, …, 3. That is 4 negative integers, zero, and 3 positive integers: 4 + 1 + 3 = 8.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "integers"
+  ],
+  "check": {
+   "kind": "integersBetween",
+   "a": 5,
+   "b": 4
+  }
+ },
+ {
+  "id": "srf-numsets-f031",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 1,
+  "c": 0.25,
+  "stem": "How many integers lie strictly between −3 and 8?",
+  "options": [
+   "12",
+   "10",
+   "9",
+   "11"
+  ],
+  "answerIndex": 1,
+  "solution": "The integers are −2, …, 0, …, 7. That is 2 negative integers, zero, and 7 positive integers: 2 + 1 + 7 = 10.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "integers"
+  ],
+  "check": {
+   "kind": "integersBetween",
+   "a": 3,
+   "b": 8
+  }
+ },
+ {
+  "id": "srf-setbasic-f032",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 0.8,
+  "c": 0.25,
+  "stem": "Which of these is a set (a well-defined collection)?",
+  "options": [
+   "The tall students in your class",
+   "The good films of 2025",
+   "The vowels of the English alphabet",
+   "The beautiful cities of India"
+  ],
+  "answerIndex": 2,
+  "solution": "A set must be well defined: anyone can tell whether an object belongs. “Vowels” is clear; “tall”, “good” and “beautiful” depend on opinion.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-setbasic-f033",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 0.9,
+  "c": 0.25,
+  "stem": "If A = {2, 4, 6, 8}, which statement is true?",
+  "options": [
+   "2 ∉ A",
+   "5 ∈ A",
+   "4 ∈ A",
+   "8 ∉ A"
+  ],
+  "answerIndex": 2,
+  "solution": "“∈” means “belongs to”. 4 is listed in A, so 4 ∈ A. 5 is not in A, and 2 and 8 are in A.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-setbasic-f034",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1,
+  "c": 0.25,
+  "stem": "Which of these sets is empty?",
+  "options": [
+   "{x : x is a natural number and x < 1}",
+   "{0}",
+   "{x : x is an even prime number}",
+   "{x : x is a whole number and x < 1}"
+  ],
+  "answerIndex": 0,
+  "solution": "No natural number is less than 1. The second set is {0}, the third is {2}, and {0} has one element, 0.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-setbasic-f035",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1,
+  "c": 0.25,
+  "stem": "Which of these sets is infinite?",
+  "options": [
+   "The set of students in your school",
+   "The set of letters in “INDIA”",
+   "The set of even natural numbers",
+   "The set of months in a year"
+  ],
+  "answerIndex": 2,
+  "solution": "Even natural numbers 2, 4, 6, … never end. The other sets can be counted to an end.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-setbasic-f036",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.1,
+  "c": 0.25,
+  "stem": "A = {1, 2, 3} and B = {3, 1, 2}. Which is true?",
+  "options": [
+   "B has more elements than A",
+   "A and B have no common elements",
+   "A = B",
+   "A ≠ B because the order is different"
+  ],
+  "answerIndex": 2,
+  "solution": "Two sets are equal when they have exactly the same elements. Order does not matter in a set.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-setbasic-f037",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.1,
+  "c": 0.25,
+  "stem": "Which is the roster form of {x : x is a prime number less than 12}?",
+  "options": [
+   "{1, 2, 3, 5, 7, 11}",
+   "{3, 5, 7, 11}",
+   "{2, 3, 5, 7, 9, 11}",
+   "{2, 3, 5, 7, 11}"
+  ],
+  "answerIndex": 3,
+  "solution": "1 is not prime, 9 = 3 × 3 is not prime, and 2 is the only even prime. So the primes below 12 are 2, 3, 5, 7, 11.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-setbasic-f038",
+  "subTopicId": "setbasic",
+  "a": 1.7,
+  "b": 1.2,
+  "c": 0.25,
+  "stem": "Which set-builder form describes {1, 4, 9, 16, 25}?",
+  "options": [
+   "{x : x is a natural number and x ≤ 25}",
+   "{x : x = n², n is a natural number and n ≤ 5}",
+   "{x : x is an odd number and x ≤ 25}",
+   "{x : x = 2n, n ≤ 5}"
+  ],
+  "answerIndex": 1,
+  "solution": "The elements are 1², 2², 3², 4², 5².",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-numsets-f039",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 0.9,
+  "c": 0.25,
+  "stem": "Which number is a whole number but not a natural number?",
+  "options": [
+   "1",
+   "½",
+   "0",
+   "−1"
+  ],
+  "answerIndex": 2,
+  "solution": "Natural numbers are 1, 2, 3, …; whole numbers add 0. −1 and ½ are not whole numbers.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-numsets-f040",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 1,
+  "c": 0.25,
+  "stem": "Which of these is true?",
+  "options": [
+   "Every natural number is a whole number",
+   "Every whole number is a natural number",
+   "Every integer is a whole number",
+   "0 is a natural number"
+  ],
+  "answerIndex": 0,
+  "solution": "Whole numbers are {0, 1, 2, …}, which contains all natural numbers {1, 2, 3, …}. 0 is whole but not natural, and negative integers are not whole.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-numsets-f041",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 1.2,
+  "c": 0.25,
+  "stem": "Which set has exactly the integers that are not whole numbers?",
+  "options": [
+   "{…, −2, −1, 0}",
+   "{0, 1, 2, …}",
+   "{…, −3, −2, −1}",
+   "{1, 2, 3, …}"
+  ],
+  "answerIndex": 2,
+  "solution": "Whole numbers are 0, 1, 2, …, so the integers left over are the negative integers.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-setop-f042",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2,
+  "c": 0.25,
+  "stem": "A = {1, 2, 6, 10, 11, 12} and B = {4, 5, 7, 10, 11}. Find A ∪ B.",
+  "options": [
+   "{1, 2, 6, 12}",
+   "{4, 5, 7}",
+   "{1, 2, 4, 5, 6, 7, 10, 11, 12}",
+   "{10, 11}"
+  ],
+  "answerIndex": 2,
+  "solution": "A ∪ B has every element that is in A or in B (or both), each once: {1, 2, 4, 5, 6, 7, 10, 11, 12}.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "union"
+  ],
+  "check": {
+   "kind": "union",
+   "A": [
+    1,
+    2,
+    6,
+    10,
+    11,
+    12
+   ],
+   "B": [
+    4,
+    5,
+    7,
+    10,
+    11
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f043",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2,
+  "c": 0.25,
+  "stem": "A = {1, 4, 5, 6} and B = {3, 4, 6, 8}. Find A ∩ B.",
+  "options": [
+   "{4, 6}",
+   "{1, 5}",
+   "{3, 8}",
+   "{1, 3, 4, 5, 6, 8}"
+  ],
+  "answerIndex": 0,
+  "solution": "A ∩ B has only the elements that are in both A and B: {4, 6}.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intersection"
+  ],
+  "check": {
+   "kind": "intersection",
+   "A": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "B": [
+    3,
+    4,
+    6,
+    8
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f044",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.2,
+  "c": 0.25,
+  "stem": "A = {1, 3, 4, 5, 9, 10} and B = {2, 3, 6, 9, 10, 12}. How many elements are in A ∪ B?",
+  "options": [
+   "10",
+   "3",
+   "9",
+   "12"
+  ],
+  "answerIndex": 2,
+  "solution": "A ∪ B = {1, 2, 3, 4, 5, 6, 9, 10, 12}, which has 9 elements. Common elements are counted once, so it is 6 + 6 − 3 = 9.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "union",
+   "counting"
+  ],
+  "check": {
+   "kind": "unionCount",
+   "A": [
+    1,
+    3,
+    4,
+    5,
+    9,
+    10
+   ],
+   "B": [
+    2,
+    3,
+    6,
+    9,
+    10,
+    12
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f045",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.1,
+  "c": 0.25,
+  "stem": "A = {5, 8, 9, 10, 11, 12} and B = {1, 2, 6, 11}. How many elements are in A ∩ B?",
+  "options": [
+   "2",
+   "1",
+   "6",
+   "9"
+  ],
+  "answerIndex": 1,
+  "solution": "A ∩ B = {11}, which has 1 element.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intersection",
+   "counting"
+  ],
+  "check": {
+   "kind": "intersectionCount",
+   "A": [
+    5,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "B": [
+    1,
+    2,
+    6,
+    11
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f046",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2,
+  "c": 0.25,
+  "stem": "A = {4, 6, 8, 9, 11} and B = {1, 3, 7, 8, 12}. Find A ∪ B.",
+  "options": [
+   "{1, 3, 7, 12}",
+   "{8}",
+   "{4, 6, 9, 11}",
+   "{1, 3, 4, 6, 7, 8, 9, 11, 12}"
+  ],
+  "answerIndex": 3,
+  "solution": "A ∪ B has every element that is in A or in B (or both), each once: {1, 3, 4, 6, 7, 8, 9, 11, 12}.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "union"
+  ],
+  "check": {
+   "kind": "union",
+   "A": [
+    4,
+    6,
+    8,
+    9,
+    11
+   ],
+   "B": [
+    1,
+    3,
+    7,
+    8,
+    12
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f047",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2,
+  "c": 0.25,
+  "stem": "A = {2, 5, 6, 10} and B = {2, 4, 6, 10}. Find A ∩ B.",
+  "options": [
+   "{5}",
+   "{2, 6, 10}",
+   "{4}",
+   "{2, 4, 5, 6, 10}"
+  ],
+  "answerIndex": 1,
+  "solution": "A ∩ B has only the elements that are in both A and B: {2, 6, 10}.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intersection"
+  ],
+  "check": {
+   "kind": "intersection",
+   "A": [
+    2,
+    5,
+    6,
+    10
+   ],
+   "B": [
+    2,
+    4,
+    6,
+    10
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f048",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.2,
+  "c": 0.25,
+  "stem": "A = {4, 6, 9, 10, 12} and B = {5, 6, 8, 9, 11, 12}. How many elements are in A ∪ B?",
+  "options": [
+   "8",
+   "11",
+   "9",
+   "3"
+  ],
+  "answerIndex": 0,
+  "solution": "A ∪ B = {4, 5, 6, 8, 9, 10, 11, 12}, which has 8 elements. Common elements are counted once, so it is 5 + 6 − 3 = 8.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "union",
+   "counting"
+  ],
+  "check": {
+   "kind": "unionCount",
+   "A": [
+    4,
+    6,
+    9,
+    10,
+    12
+   ],
+   "B": [
+    5,
+    6,
+    8,
+    9,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f049",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.1,
+  "c": 0.25,
+  "stem": "A = {1, 4, 6, 7, 9} and B = {2, 4, 6, 8, 11, 12}. How many elements are in A ∩ B?",
+  "options": [
+   "3",
+   "2",
+   "5",
+   "9"
+  ],
+  "answerIndex": 1,
+  "solution": "A ∩ B = {4, 6}, which has 2 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intersection",
+   "counting"
+  ],
+  "check": {
+   "kind": "intersectionCount",
+   "A": [
+    1,
+    4,
+    6,
+    7,
+    9
+   ],
+   "B": [
+    2,
+    4,
+    6,
+    8,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f050",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2,
+  "c": 0.25,
+  "stem": "A = {2, 3, 5, 7, 11, 12} and B = {2, 4, 5, 6, 8, 9}. Find A ∪ B.",
+  "options": [
+   "{2, 3, 4, 5, 6, 7, 8, 9, 11, 12}",
+   "{4, 6, 8, 9}",
+   "{3, 7, 11, 12}",
+   "{2, 5}"
+  ],
+  "answerIndex": 0,
+  "solution": "A ∪ B has every element that is in A or in B (or both), each once: {2, 3, 4, 5, 6, 7, 8, 9, 11, 12}.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "union"
+  ],
+  "check": {
+   "kind": "union",
+   "A": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    12
+   ],
+   "B": [
+    2,
+    4,
+    5,
+    6,
+    8,
+    9
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f051",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2,
+  "c": 0.25,
+  "stem": "A = {5, 6, 7, 10, 11} and B = {1, 8, 10, 11, 12}. Find A ∩ B.",
+  "options": [
+   "{1, 8, 12}",
+   "{1, 5, 6, 7, 8, 10, 11, 12}",
+   "{10, 11}",
+   "{5, 6, 7}"
+  ],
+  "answerIndex": 2,
+  "solution": "A ∩ B has only the elements that are in both A and B: {10, 11}.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intersection"
+  ],
+  "check": {
+   "kind": "intersection",
+   "A": [
+    5,
+    6,
+    7,
+    10,
+    11
+   ],
+   "B": [
+    1,
+    8,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f052",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.2,
+  "c": 0.25,
+  "stem": "A = {1, 3, 7, 11} and B = {3, 6, 7, 9, 11}. How many elements are in A ∪ B?",
+  "options": [
+   "6",
+   "7",
+   "9",
+   "3"
+  ],
+  "answerIndex": 0,
+  "solution": "A ∪ B = {1, 3, 6, 7, 9, 11}, which has 6 elements. Common elements are counted once, so it is 4 + 5 − 3 = 6.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "union",
+   "counting"
+  ],
+  "check": {
+   "kind": "unionCount",
+   "A": [
+    1,
+    3,
+    7,
+    11
+   ],
+   "B": [
+    3,
+    6,
+    7,
+    9,
+    11
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f053",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.1,
+  "c": 0.25,
+  "stem": "A = {2, 3, 5, 6, 8, 9} and B = {1, 2, 3, 6}. How many elements are in A ∩ B?",
+  "options": [
+   "4",
+   "7",
+   "6",
+   "3"
+  ],
+  "answerIndex": 3,
+  "solution": "A ∩ B = {2, 3, 6}, which has 3 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intersection",
+   "counting"
+  ],
+  "check": {
+   "kind": "intersectionCount",
+   "A": [
+    2,
+    3,
+    5,
+    6,
+    8,
+    9
+   ],
+   "B": [
+    1,
+    2,
+    3,
+    6
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f054",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2,
+  "c": 0.25,
+  "stem": "A = {1, 2, 5, 11, 12} and B = {4, 5, 6, 7, 10}. Find A ∪ B.",
+  "options": [
+   "{4, 6, 7, 10}",
+   "{5}",
+   "{1, 2, 4, 5, 6, 7, 10, 11, 12}",
+   "{1, 2, 11, 12}"
+  ],
+  "answerIndex": 2,
+  "solution": "A ∪ B has every element that is in A or in B (or both), each once: {1, 2, 4, 5, 6, 7, 10, 11, 12}.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "union"
+  ],
+  "check": {
+   "kind": "union",
+   "A": [
+    1,
+    2,
+    5,
+    11,
+    12
+   ],
+   "B": [
+    4,
+    5,
+    6,
+    7,
+    10
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f055",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2,
+  "c": 0.25,
+  "stem": "A = {1, 6, 7, 8} and B = {2, 7, 10, 11}. Find A ∩ B.",
+  "options": [
+   "{1, 6, 8}",
+   "{1, 2, 6, 7, 8, 10, 11}",
+   "{7}",
+   "{2, 10, 11}"
+  ],
+  "answerIndex": 2,
+  "solution": "A ∩ B has only the elements that are in both A and B: {7}.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intersection"
+  ],
+  "check": {
+   "kind": "intersection",
+   "A": [
+    1,
+    6,
+    7,
+    8
+   ],
+   "B": [
+    2,
+    7,
+    10,
+    11
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f056",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.1,
+  "c": 0.25,
+  "stem": "B = {1, 2, 5, 10, 12, 14}. Which of these is a subset of B?",
+  "options": [
+   "{2, 12, 15}",
+   "{10, 13}",
+   "{1, 14}",
+   "{2, 3, 5}"
+  ],
+  "answerIndex": 2,
+  "solution": "A set is a subset of B when every one of its elements is in B. Only {1, 14} passes; each other option has an element that is not in B.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "subset"
+  ],
+  "check": {
+   "kind": "subsetPick",
+   "B": [
+    1,
+    2,
+    5,
+    10,
+    12,
+    14
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f057",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.1,
+  "c": 0.25,
+  "stem": "B = {5, 7, 8, 10, 11, 12}. Which of these is a subset of B?",
+  "options": [
+   "{3, 12}",
+   "{4, 5, 8}",
+   "{5, 7, 8}",
+   "{3, 5, 11}"
+  ],
+  "answerIndex": 2,
+  "solution": "A set is a subset of B when every one of its elements is in B. Only {5, 7, 8} passes; each other option has an element that is not in B.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "subset"
+  ],
+  "check": {
+   "kind": "subsetPick",
+   "B": [
+    5,
+    7,
+    8,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f058",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.1,
+  "c": 0.25,
+  "stem": "B = {2, 4, 10, 11, 14, 15}. Which of these is a subset of B?",
+  "options": [
+   "{6, 14}",
+   "{10, 14}",
+   "{8, 15}",
+   "{1, 10}"
+  ],
+  "answerIndex": 1,
+  "solution": "A set is a subset of B when every one of its elements is in B. Only {10, 14} passes; each other option has an element that is not in B.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "subset"
+  ],
+  "check": {
+   "kind": "subsetPick",
+   "B": [
+    2,
+    4,
+    10,
+    11,
+    14,
+    15
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f059",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.1,
+  "c": 0.25,
+  "stem": "B = {1, 3, 4, 8, 12, 13}. Which of these is a subset of B?",
+  "options": [
+   "{2, 8}",
+   "{1, 3, 5}",
+   "{4, 13}",
+   "{3, 12, 14}"
+  ],
+  "answerIndex": 2,
+  "solution": "A set is a subset of B when every one of its elements is in B. Only {4, 13} passes; each other option has an element that is not in B.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "subset"
+  ],
+  "check": {
+   "kind": "subsetPick",
+   "B": [
+    1,
+    3,
+    4,
+    8,
+    12,
+    13
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f060",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.1,
+  "c": 0.25,
+  "stem": "B = {4, 7, 9, 10, 12, 14}. Which of these is a subset of B?",
+  "options": [
+   "{11, 12}",
+   "{7, 13, 14}",
+   "{4, 8}",
+   "{7, 10}"
+  ],
+  "answerIndex": 3,
+  "solution": "A set is a subset of B when every one of its elements is in B. Only {7, 10} passes; each other option has an element that is not in B.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "subset"
+  ],
+  "check": {
+   "kind": "subsetPick",
+   "B": [
+    4,
+    7,
+    9,
+    10,
+    12,
+    14
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f061",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.1,
+  "c": 0.25,
+  "stem": "B = {2, 3, 4, 11, 13, 15}. Which of these is a subset of B?",
+  "options": [
+   "{3, 8, 15}",
+   "{4, 13, 14}",
+   "{2, 4, 11}",
+   "{3, 5}"
+  ],
+  "answerIndex": 2,
+  "solution": "A set is a subset of B when every one of its elements is in B. Only {2, 4, 11} passes; each other option has an element that is not in B.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "subset"
+  ],
+  "check": {
+   "kind": "subsetPick",
+   "B": [
+    2,
+    3,
+    4,
+    11,
+    13,
+    15
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f062",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.1,
+  "c": 0.25,
+  "stem": "B = {2, 5, 6, 10, 12, 13}. Which of these is a subset of B?",
+  "options": [
+   "{5, 13, 15}",
+   "{6, 7}",
+   "{2, 5, 6}",
+   "{3, 12, 13}"
+  ],
+  "answerIndex": 2,
+  "solution": "A set is a subset of B when every one of its elements is in B. Only {2, 5, 6} passes; each other option has an element that is not in B.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "subset"
+  ],
+  "check": {
+   "kind": "subsetPick",
+   "B": [
+    2,
+    5,
+    6,
+    10,
+    12,
+    13
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f063",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.1,
+  "c": 0.25,
+  "stem": "B = {5, 9, 10, 12, 13, 14}. Which of these is a subset of B?",
+  "options": [
+   "{13, 14}",
+   "{3, 10}",
+   "{2, 13}",
+   "{7, 10}"
+  ],
+  "answerIndex": 0,
+  "solution": "A set is a subset of B when every one of its elements is in B. Only {13, 14} passes; each other option has an element that is not in B.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "subset"
+  ],
+  "check": {
+   "kind": "subsetPick",
+   "B": [
+    5,
+    9,
+    10,
+    12,
+    13,
+    14
+   ]
+  }
+ },
+ {
+  "id": "srf-setop-f064",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.4,
+  "c": 0.25,
+  "stem": "A is the set of multiples of 4 from 1 to 28, and B is the set of multiples of 5 from 1 to 28. How many elements are in A ∩ B?",
+  "options": [
+   "1",
+   "7",
+   "2",
+   "3"
+  ],
+  "answerIndex": 0,
+  "solution": "A ∩ B holds the numbers that are multiples of both 4 and 5, which are the multiples of 20 (their LCM). There are 1 of them up to 28.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intersection",
+   "lcm"
+  ],
+  "check": {
+   "kind": "multiplesBoth",
+   "p": 4,
+   "q": 5,
+   "N": 28
+  }
+ },
+ {
+  "id": "srf-setop-f065",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.4,
+  "c": 0.25,
+  "stem": "A is the set of multiples of 3 from 1 to 20, and B is the set of multiples of 6 from 1 to 20. How many elements are in A ∩ B?",
+  "options": [
+   "3",
+   "1",
+   "4",
+   "6"
+  ],
+  "answerIndex": 0,
+  "solution": "A ∩ B holds the numbers that are multiples of both 3 and 6, which are the multiples of 6 (their LCM). There are 3 of them up to 20.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intersection",
+   "lcm"
+  ],
+  "check": {
+   "kind": "multiplesBoth",
+   "p": 3,
+   "q": 6,
+   "N": 20
+  }
+ },
+ {
+  "id": "srf-setop-f066",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.4,
+  "c": 0.25,
+  "stem": "A is the set of multiples of 4 from 1 to 25, and B is the set of multiples of 3 from 1 to 25. How many elements are in A ∩ B?",
+  "options": [
+   "4",
+   "6",
+   "2",
+   "3"
+  ],
+  "answerIndex": 2,
+  "solution": "A ∩ B holds the numbers that are multiples of both 4 and 3, which are the multiples of 12 (their LCM). There are 2 of them up to 25.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intersection",
+   "lcm"
+  ],
+  "check": {
+   "kind": "multiplesBoth",
+   "p": 4,
+   "q": 3,
+   "N": 25
+  }
+ },
+ {
+  "id": "srf-setop-f067",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.4,
+  "c": 0.25,
+  "stem": "A is the set of multiples of 3 from 1 to 31, and B is the set of multiples of 5 from 1 to 31. How many elements are in A ∩ B?",
+  "options": [
+   "3",
+   "4",
+   "2",
+   "10"
+  ],
+  "answerIndex": 2,
+  "solution": "A ∩ B holds the numbers that are multiples of both 3 and 5, which are the multiples of 15 (their LCM). There are 2 of them up to 31.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intersection",
+   "lcm"
+  ],
+  "check": {
+   "kind": "multiplesBoth",
+   "p": 3,
+   "q": 5,
+   "N": 31
+  }
+ },
+ {
+  "id": "srf-setop-f068",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.4,
+  "c": 0.25,
+  "stem": "A is the set of multiples of 3 from 1 to 31, and B is the set of multiples of 6 from 1 to 31. How many elements are in A ∩ B?",
+  "options": [
+   "5",
+   "6",
+   "1",
+   "10"
+  ],
+  "answerIndex": 0,
+  "solution": "A ∩ B holds the numbers that are multiples of both 3 and 6, which are the multiples of 6 (their LCM). There are 5 of them up to 31.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intersection",
+   "lcm"
+  ],
+  "check": {
+   "kind": "multiplesBoth",
+   "p": 3,
+   "q": 6,
+   "N": 31
+  }
+ },
+ {
+  "id": "srf-setop-f069",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.4,
+  "c": 0.25,
+  "stem": "A is the set of multiples of 4 from 1 to 38, and B is the set of multiples of 5 from 1 to 38. How many elements are in A ∩ B?",
+  "options": [
+   "9",
+   "1",
+   "2",
+   "3"
+  ],
+  "answerIndex": 1,
+  "solution": "A ∩ B holds the numbers that are multiples of both 4 and 5, which are the multiples of 20 (their LCM). There are 1 of them up to 38.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intersection",
+   "lcm"
+  ],
+  "check": {
+   "kind": "multiplesBoth",
+   "p": 4,
+   "q": 5,
+   "N": 38
+  }
+ },
+ {
+  "id": "srf-numsets-f070",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 2,
+  "c": 0.25,
+  "stem": "How many integers x satisfy −7 ≤ x ≤ 8?",
+  "options": [
+   "14",
+   "15",
+   "16",
+   "17"
+  ],
+  "answerIndex": 2,
+  "solution": "From −7 to −1 there are 7 integers, then 0, then 1 to 8: 7 + 1 + 8 = 16.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "integers"
+  ],
+  "check": {
+   "kind": "integersInclusive",
+   "a": 7,
+   "b": 8
+  }
+ },
+ {
+  "id": "srf-numsets-f071",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 2,
+  "c": 0.25,
+  "stem": "How many integers x satisfy −8 ≤ x ≤ 10?",
+  "options": [
+   "18",
+   "17",
+   "19",
+   "20"
+  ],
+  "answerIndex": 2,
+  "solution": "From −8 to −1 there are 8 integers, then 0, then 1 to 10: 8 + 1 + 10 = 19.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "integers"
+  ],
+  "check": {
+   "kind": "integersInclusive",
+   "a": 8,
+   "b": 10
+  }
+ },
+ {
+  "id": "srf-numsets-f072",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 2,
+  "c": 0.25,
+  "stem": "How many integers x satisfy −8 ≤ x ≤ 5?",
+  "options": [
+   "14",
+   "12",
+   "15",
+   "13"
+  ],
+  "answerIndex": 0,
+  "solution": "From −8 to −1 there are 8 integers, then 0, then 1 to 5: 8 + 1 + 5 = 14.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "integers"
+  ],
+  "check": {
+   "kind": "integersInclusive",
+   "a": 8,
+   "b": 5
+  }
+ },
+ {
+  "id": "srf-numsets-f073",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 2,
+  "c": 0.25,
+  "stem": "How many integers x satisfy −5 ≤ x ≤ 10?",
+  "options": [
+   "16",
+   "14",
+   "17",
+   "15"
+  ],
+  "answerIndex": 0,
+  "solution": "From −5 to −1 there are 5 integers, then 0, then 1 to 10: 5 + 1 + 10 = 16.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "integers"
+  ],
+  "check": {
+   "kind": "integersInclusive",
+   "a": 5,
+   "b": 10
+  }
+ },
+ {
+  "id": "srf-setop-f074",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 1.8,
+  "c": 0.25,
+  "stem": "Which is true for every set A?",
+  "options": [
+   "A ∪ ∅ = ∅",
+   "A ⊂ ∅",
+   "∅ ⊂ A",
+   "A ∩ A = ∅"
+  ],
+  "answerIndex": 2,
+  "solution": "The empty set has no element that could fail to be in A, so ∅ is a subset of every set. Also A ∩ A = A and A ∪ ∅ = A.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-setop-f075",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 1.9,
+  "c": 0.25,
+  "stem": "If A ⊂ B, then A ∩ B equals:",
+  "options": [
+   "∅",
+   "B",
+   "A ∪ B",
+   "A"
+  ],
+  "answerIndex": 3,
+  "solution": "Every element of A is already in B, so the common part is all of A.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-setop-f076",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 1.9,
+  "c": 0.25,
+  "stem": "If A ⊂ B, then A ∪ B equals:",
+  "options": [
+   "B",
+   "∅",
+   "A ∩ B",
+   "A"
+  ],
+  "answerIndex": 0,
+  "solution": "Joining A to B adds nothing new, because A is already inside B.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-setop-f077",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2,
+  "c": 0.25,
+  "stem": "For any set A, A ∩ ∅ equals:",
+  "options": [
+   "A",
+   "{0}",
+   "∅",
+   "Cannot be found"
+  ],
+  "answerIndex": 2,
+  "solution": "The empty set has no elements, so nothing can be common to A and ∅.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-setop-f078",
+  "subTopicId": "setop",
+  "a": 1.7,
+  "b": 2.2,
+  "c": 0.25,
+  "stem": "In a Venn diagram, the region common to circles A and B shows:",
+  "options": [
+   "A ∩ B",
+   "A ∪ B",
+   "Elements in neither set",
+   "Elements only in A"
+  ],
+  "answerIndex": 0,
+  "solution": "The overlap holds elements that belong to both sets, which is the intersection.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-numsets-f079",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 1.8,
+  "c": 0.25,
+  "stem": "Which number is an integer but not a whole number?",
+  "options": [
+   "⅔",
+   "−4",
+   "7",
+   "0"
+  ],
+  "answerIndex": 1,
+  "solution": "Whole numbers are 0, 1, 2, …. −4 is an integer that is not whole; ⅔ is not an integer.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-numsets-f080",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 2.2,
+  "c": 0.25,
+  "stem": "Which of these is a rational number?",
+  "options": [
+   "π",
+   "√3",
+   "−7/3",
+   "√2"
+  ],
+  "answerIndex": 2,
+  "solution": "A rational number can be written as p/q with integers p, q and q ≠ 0. √2, √3 and π cannot.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-venn-f081",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3,
+  "c": 0.25,
+  "stem": "In a group of 41 students, 28 like tea, 18 like coffee and 12 like both. How many like at least one of the two?",
+  "options": [
+   "46",
+   "29",
+   "22",
+   "34"
+  ],
+  "answerIndex": 3,
+  "solution": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 28 + 18 − 12 = 34.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "venn",
+   "word-problem"
+  ],
+  "check": {
+   "kind": "atLeastOne",
+   "N": 41,
+   "a": 28,
+   "b": 18,
+   "c": 12
+  }
+ },
+ {
+  "id": "srf-venn-f082",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.2,
+  "c": 0.25,
+  "stem": "In a group of 31 students, 13 like music, 18 like dance and 7 like both. How many like neither?",
+  "options": [
+   "24",
+   "7",
+   "14",
+   "0"
+  ],
+  "answerIndex": 1,
+  "solution": "At least one: 13 + 18 − 7 = 24. Neither: 31 − 24 = 7.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "venn",
+   "complement",
+   "word-problem"
+  ],
+  "check": {
+   "kind": "neither",
+   "N": 31,
+   "a": 13,
+   "b": 18,
+   "c": 7
+  }
+ },
+ {
+  "id": "srf-venn-f083",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.1,
+  "c": 0.25,
+  "stem": "In a group of 44 students, 16 like cricket, 25 like football and 5 like both. How many like only cricket?",
+  "options": [
+   "20",
+   "21",
+   "16",
+   "11"
+  ],
+  "answerIndex": 3,
+  "solution": "Those who like cricket include the 5 who like both, so only cricket: 16 − 5 = 11.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "venn",
+   "word-problem"
+  ],
+  "check": {
+   "kind": "onlyFirst",
+   "N": 44,
+   "a": 16,
+   "b": 25,
+   "c": 5
+  }
+ },
+ {
+  "id": "srf-venn-f084",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3,
+  "c": 0.25,
+  "stem": "In a group of 38 students, 24 like chess, 21 like carrom and 12 like both. How many like at least one of the two?",
+  "options": [
+   "33",
+   "26",
+   "21",
+   "45"
+  ],
+  "answerIndex": 0,
+  "solution": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 24 + 21 − 12 = 33.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "venn",
+   "word-problem"
+  ],
+  "check": {
+   "kind": "atLeastOne",
+   "N": 38,
+   "a": 24,
+   "b": 21,
+   "c": 12
+  }
+ },
+ {
+  "id": "srf-venn-f085",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.2,
+  "c": 0.25,
+  "stem": "In a group of 41 students, 17 like cricket, 28 like football and 8 like both. How many like neither?",
+  "options": [
+   "4",
+   "-4",
+   "12",
+   "37"
+  ],
+  "answerIndex": 0,
+  "solution": "At least one: 17 + 28 − 8 = 37. Neither: 41 − 37 = 4.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "venn",
+   "complement",
+   "word-problem"
+  ],
+  "check": {
+   "kind": "neither",
+   "N": 41,
+   "a": 17,
+   "b": 28,
+   "c": 8
+  }
+ },
+ {
+  "id": "srf-venn-f086",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.1,
+  "c": 0.25,
+  "stem": "In a group of 34 students, 23 like tea, 14 like coffee and 8 like both. How many like only tea?",
+  "options": [
+   "31",
+   "23",
+   "6",
+   "15"
+  ],
+  "answerIndex": 3,
+  "solution": "Those who like tea include the 8 who like both, so only tea: 23 − 8 = 15.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "venn",
+   "word-problem"
+  ],
+  "check": {
+   "kind": "onlyFirst",
+   "N": 34,
+   "a": 23,
+   "b": 14,
+   "c": 8
+  }
+ },
+ {
+  "id": "srf-venn-f087",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3,
+  "c": 0.25,
+  "stem": "In a group of 32 students, 21 like tea, 14 like coffee and 6 like both. How many like at least one of the two?",
+  "options": [
+   "35",
+   "23",
+   "26",
+   "29"
+  ],
+  "answerIndex": 3,
+  "solution": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 21 + 14 − 6 = 29.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "venn",
+   "word-problem"
+  ],
+  "check": {
+   "kind": "atLeastOne",
+   "N": 32,
+   "a": 21,
+   "b": 14,
+   "c": 6
+  }
+ },
+ {
+  "id": "srf-venn-f088",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.2,
+  "c": 0.25,
+  "stem": "In a group of 37 students, 19 like Hindi, 20 like Sanskrit and 9 like both. How many like neither?",
+  "options": [
+   "30",
+   "16",
+   "7",
+   "-2"
+  ],
+  "answerIndex": 2,
+  "solution": "At least one: 19 + 20 − 9 = 30. Neither: 37 − 30 = 7.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "venn",
+   "complement",
+   "word-problem"
+  ],
+  "check": {
+   "kind": "neither",
+   "N": 37,
+   "a": 19,
+   "b": 20,
+   "c": 9
+  }
+ },
+ {
+  "id": "srf-venn-f089",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.1,
+  "c": 0.25,
+  "stem": "In a group of 43 students, 24 like tea, 22 like coffee and 12 like both. How many like only tea?",
+  "options": [
+   "24",
+   "36",
+   "12",
+   "10"
+  ],
+  "answerIndex": 2,
+  "solution": "Those who like tea include the 12 who like both, so only tea: 24 − 12 = 12.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "venn",
+   "word-problem"
+  ],
+  "check": {
+   "kind": "onlyFirst",
+   "N": 43,
+   "a": 24,
+   "b": 22,
+   "c": 12
+  }
+ },
+ {
+  "id": "srf-venn-f090",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3,
+  "c": 0.25,
+  "stem": "In a group of 30 students, 15 like music, 16 like dance and 3 like both. How many like at least one of the two?",
+  "options": [
+   "27",
+   "31",
+   "28",
+   "25"
+  ],
+  "answerIndex": 2,
+  "solution": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 15 + 16 − 3 = 28.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "venn",
+   "word-problem"
+  ],
+  "check": {
+   "kind": "atLeastOne",
+   "N": 30,
+   "a": 15,
+   "b": 16,
+   "c": 3
+  }
+ },
+ {
+  "id": "srf-venn-f091",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.2,
+  "c": 0.25,
+  "stem": "In a group of 47 students, 18 like chess, 26 like carrom and 7 like both. How many like neither?",
+  "options": [
+   "10",
+   "3",
+   "17",
+   "37"
+  ],
+  "answerIndex": 0,
+  "solution": "At least one: 18 + 26 − 7 = 37. Neither: 47 − 37 = 10.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "venn",
+   "complement",
+   "word-problem"
+  ],
+  "check": {
+   "kind": "neither",
+   "N": 47,
+   "a": 18,
+   "b": 26,
+   "c": 7
+  }
+ },
+ {
+  "id": "srf-venn-f092",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.1,
+  "c": 0.25,
+  "stem": "In a group of 56 students, 27 like Hindi, 24 like Sanskrit and 10 like both. How many like only Hindi?",
+  "options": [
+   "17",
+   "37",
+   "27",
+   "14"
+  ],
+  "answerIndex": 0,
+  "solution": "Those who like Hindi include the 10 who like both, so only Hindi: 27 − 10 = 17.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "venn",
+   "word-problem"
+  ],
+  "check": {
+   "kind": "onlyFirst",
+   "N": 56,
+   "a": 27,
+   "b": 24,
+   "c": 10
+  }
+ },
+ {
+  "id": "srf-venn-f093",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 2.9,
+  "c": 0.25,
+  "stem": "U = {1, 2, 3, …, 35} and A = {x ∈ U : x is a multiple of 2}. How many elements are in A′ (the complement of A)?",
+  "options": [
+   "17",
+   "19",
+   "18",
+   "35"
+  ],
+  "answerIndex": 2,
+  "solution": "n(A) = 17, so n(A′) = n(U) − n(A) = 35 − 17 = 18.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "complement"
+  ],
+  "check": {
+   "kind": "complementCount",
+   "N": 35,
+   "k": 2
+  }
+ },
+ {
+  "id": "srf-venn-f094",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 2.9,
+  "c": 0.25,
+  "stem": "U = {1, 2, 3, …, 21} and A = {x ∈ U : x is a multiple of 3}. How many elements are in A′ (the complement of A)?",
+  "options": [
+   "15",
+   "7",
+   "14",
+   "21"
+  ],
+  "answerIndex": 2,
+  "solution": "n(A) = 7, so n(A′) = n(U) − n(A) = 21 − 7 = 14.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "complement"
+  ],
+  "check": {
+   "kind": "complementCount",
+   "N": 21,
+   "k": 3
+  }
+ },
+ {
+  "id": "srf-venn-f095",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 2.9,
+  "c": 0.25,
+  "stem": "U = {1, 2, 3, …, 31} and A = {x ∈ U : x is a multiple of 5}. How many elements are in A′ (the complement of A)?",
+  "options": [
+   "25",
+   "6",
+   "26",
+   "31"
+  ],
+  "answerIndex": 0,
+  "solution": "n(A) = 6, so n(A′) = n(U) − n(A) = 31 − 6 = 25.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "complement"
+  ],
+  "check": {
+   "kind": "complementCount",
+   "N": 31,
+   "k": 5
+  }
+ },
+ {
+  "id": "srf-venn-f096",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 2.9,
+  "c": 0.25,
+  "stem": "U = {1, 2, 3, …, 36} and A = {x ∈ U : x is a multiple of 2}. How many elements are in A′ (the complement of A)?",
+  "options": [
+   "17",
+   "18",
+   "19",
+   "36"
+  ],
+  "answerIndex": 1,
+  "solution": "n(A) = 18, so n(A′) = n(U) − n(A) = 36 − 18 = 18.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "complement"
+  ],
+  "check": {
+   "kind": "complementCount",
+   "N": 36,
+   "k": 2
+  }
+ },
+ {
+  "id": "srf-venn-f097",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 2.9,
+  "c": 0.25,
+  "stem": "U = {1, 2, 3, …, 35} and A = {x ∈ U : x is a multiple of 5}. How many elements are in A′ (the complement of A)?",
+  "options": [
+   "29",
+   "28",
+   "35",
+   "7"
+  ],
+  "answerIndex": 1,
+  "solution": "n(A) = 7, so n(A′) = n(U) − n(A) = 35 − 7 = 28.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "complement"
+  ],
+  "check": {
+   "kind": "complementCount",
+   "N": 35,
+   "k": 5
+  }
+ },
+ {
+  "id": "srf-venn-f098",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 2.9,
+  "c": 0.25,
+  "stem": "U = {1, 2, 3, …, 16} and A = {x ∈ U : x is a multiple of 2}. How many elements are in A′ (the complement of A)?",
+  "options": [
+   "8",
+   "9",
+   "16",
+   "7"
+  ],
+  "answerIndex": 0,
+  "solution": "n(A) = 8, so n(A′) = n(U) − n(A) = 16 − 8 = 8.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "complement"
+  ],
+  "check": {
+   "kind": "complementCount",
+   "N": 16,
+   "k": 2
+  }
+ },
+ {
+  "id": "srf-venn-f099",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 2.9,
+  "c": 0.25,
+  "stem": "A = {1, 3, 6, 8, 9, 11} and B = {1, 3, 9, 10, 12}. Find A − B.",
+  "options": [
+   "{1, 3, 9}",
+   "{1, 3, 6, 8, 9, 11}",
+   "{6, 8, 11}",
+   "{10, 12}"
+  ],
+  "answerIndex": 2,
+  "solution": "A − B keeps the elements of A that are not in B: {6, 8, 11}.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "difference"
+  ],
+  "check": {
+   "kind": "difference",
+   "A": [
+    1,
+    3,
+    6,
+    8,
+    9,
+    11
+   ],
+   "B": [
+    1,
+    3,
+    9,
+    10,
+    12
+   ]
+  }
+ },
+ {
+  "id": "srf-venn-f100",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 2.9,
+  "c": 0.25,
+  "stem": "A = {1, 2, 3, 4, 10, 12} and B = {3, 5, 10, 11, 12}. Find A − B.",
+  "options": [
+   "{1, 2, 4}",
+   "{3, 10, 12}",
+   "{5, 11}",
+   "{1, 2, 3, 4, 10, 12}"
+  ],
+  "answerIndex": 0,
+  "solution": "A − B keeps the elements of A that are not in B: {1, 2, 4}.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "difference"
+  ],
+  "check": {
+   "kind": "difference",
+   "A": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    12
+   ],
+   "B": [
+    3,
+    5,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ {
+  "id": "srf-venn-f101",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 2.9,
+  "c": 0.25,
+  "stem": "A = {1, 4, 5, 6, 10, 11} and B = {1, 2, 3, 9, 11}. Find A − B.",
+  "options": [
+   "{1, 4, 5, 6, 10, 11}",
+   "{4, 5, 6, 10}",
+   "{2, 3, 9}",
+   "{1, 11}"
+  ],
+  "answerIndex": 1,
+  "solution": "A − B keeps the elements of A that are not in B: {4, 5, 6, 10}.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "difference"
+  ],
+  "check": {
+   "kind": "difference",
+   "A": [
+    1,
+    4,
+    5,
+    6,
+    10,
+    11
+   ],
+   "B": [
+    1,
+    2,
+    3,
+    9,
+    11
+   ]
+  }
+ },
+ {
+  "id": "srf-venn-f102",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 2.9,
+  "c": 0.25,
+  "stem": "A = {3, 5, 6, 7, 8, 9} and B = {3, 5, 6, 9, 10}. Find A − B.",
+  "options": [
+   "{3, 5, 6, 9}",
+   "{3, 5, 6, 7, 8, 9}",
+   "{7, 8}",
+   "{10}"
+  ],
+  "answerIndex": 2,
+  "solution": "A − B keeps the elements of A that are not in B: {7, 8}.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "difference"
+  ],
+  "check": {
+   "kind": "difference",
+   "A": [
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "B": [
+    3,
+    5,
+    6,
+    9,
+    10
+   ]
+  }
+ },
+ {
+  "id": "srf-venn-f103",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 2.9,
+  "c": 0.25,
+  "stem": "A = {2, 3, 4, 5, 6, 11} and B = {2, 3, 6, 8, 11}. Find A − B.",
+  "options": [
+   "{8}",
+   "{2, 3, 6, 11}",
+   "{4, 5}",
+   "{2, 3, 4, 5, 6, 11}"
+  ],
+  "answerIndex": 2,
+  "solution": "A − B keeps the elements of A that are not in B: {4, 5}.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "difference"
+  ],
+  "check": {
+   "kind": "difference",
+   "A": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    11
+   ],
+   "B": [
+    2,
+    3,
+    6,
+    8,
+    11
+   ]
+  }
+ },
+ {
+  "id": "srf-venn-f104",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 2.9,
+  "c": 0.25,
+  "stem": "A = {1, 2, 7, 8, 9, 12} and B = {5, 7, 8, 9, 10}. Find A − B.",
+  "options": [
+   "{1, 2, 12}",
+   "{5, 10}",
+   "{1, 2, 7, 8, 9, 12}",
+   "{7, 8, 9}"
+  ],
+  "answerIndex": 0,
+  "solution": "A − B keeps the elements of A that are not in B: {1, 2, 12}.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "difference"
+  ],
+  "check": {
+   "kind": "difference",
+   "A": [
+    1,
+    2,
+    7,
+    8,
+    9,
+    12
+   ],
+   "B": [
+    5,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ },
+ {
+  "id": "srf-venn-f105",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.3,
+  "c": 0.25,
+  "stem": "A set has 6 elements. How many subsets does it have?",
+  "options": [
+   "64",
+   "12",
+   "63",
+   "36"
+  ],
+  "answerIndex": 0,
+  "solution": "Each element is either in or out of a subset, so there are 2^6 = 64 subsets.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "subsets"
+  ],
+  "check": {
+   "kind": "subsets",
+   "m": 6
+  }
+ },
+ {
+  "id": "srf-venn-f106",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.3,
+  "c": 0.25,
+  "stem": "A set has 5 elements. How many proper subsets does it have?",
+  "options": [
+   "10",
+   "25",
+   "32",
+   "31"
+  ],
+  "answerIndex": 3,
+  "solution": "Each element is either in or out of a subset, so there are 2^5 = 32 subsets. Leaving out the set itself gives 31 proper subsets.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "subsets"
+  ],
+  "check": {
+   "kind": "properSubsets",
+   "m": 5
+  }
+ },
+ {
+  "id": "srf-venn-f107",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.3,
+  "c": 0.25,
+  "stem": "A set has 2 elements. How many subsets does it have?",
+  "options": [
+   "3",
+   "5",
+   "2",
+   "4"
+  ],
+  "answerIndex": 3,
+  "solution": "Each element is either in or out of a subset, so there are 2^2 = 4 subsets.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "subsets"
+  ],
+  "check": {
+   "kind": "subsets",
+   "m": 2
+  }
+ },
+ {
+  "id": "srf-venn-f108",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.3,
+  "c": 0.25,
+  "stem": "A set has 4 elements. How many proper subsets does it have?",
+  "options": [
+   "8",
+   "15",
+   "17",
+   "16"
+  ],
+  "answerIndex": 1,
+  "solution": "Each element is either in or out of a subset, so there are 2^4 = 16 subsets. Leaving out the set itself gives 15 proper subsets.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "subsets"
+  ],
+  "check": {
+   "kind": "properSubsets",
+   "m": 4
+  }
+ },
+ {
+  "id": "srf-venn-f109",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.3,
+  "c": 0.25,
+  "stem": "A set has 3 elements. How many subsets does it have?",
+  "options": [
+   "9",
+   "6",
+   "8",
+   "7"
+  ],
+  "answerIndex": 2,
+  "solution": "Each element is either in or out of a subset, so there are 2^3 = 8 subsets.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "subsets"
+  ],
+  "check": {
+   "kind": "subsets",
+   "m": 3
+  }
+ },
+ {
+  "id": "srf-pairs-f110",
+  "subTopicId": "pairs",
+  "a": 1.7,
+  "b": 3,
+  "c": 0.25,
+  "stem": "If (x + 8, y − 6) = (-3, 4), find x + y.",
+  "options": [
+   "-21",
+   "-1",
+   "1",
+   "3"
+  ],
+  "answerIndex": 1,
+  "solution": "Equal ordered pairs have equal first parts and equal second parts: x + 8 = -3, so x = -11; y − 6 = 4, so y = 10. x + y = -1.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "ordered-pairs"
+  ],
+  "check": {
+   "kind": "pairEquality",
+   "a": 8,
+   "b": 6,
+   "c": -3,
+   "d": 4
+  }
+ },
+ {
+  "id": "srf-pairs-f111",
+  "subTopicId": "pairs",
+  "a": 1.7,
+  "b": 3,
+  "c": 0.25,
+  "stem": "If (x + 7, y − 9) = (-3, 2), find x + y.",
+  "options": [
+   "-1",
+   "-3",
+   "-21",
+   "1"
+  ],
+  "answerIndex": 3,
+  "solution": "Equal ordered pairs have equal first parts and equal second parts: x + 7 = -3, so x = -10; y − 9 = 2, so y = 11. x + y = 1.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "ordered-pairs"
+  ],
+  "check": {
+   "kind": "pairEquality",
+   "a": 7,
+   "b": 9,
+   "c": -3,
+   "d": 2
+  }
+ },
+ {
+  "id": "srf-pairs-f112",
+  "subTopicId": "pairs",
+  "a": 1.7,
+  "b": 3,
+  "c": 0.25,
+  "stem": "If (x + 6, y − 7) = (-4, 2), find x + y.",
+  "options": [
+   "-1",
+   "-19",
+   "-3",
+   "-2"
+  ],
+  "answerIndex": 0,
+  "solution": "Equal ordered pairs have equal first parts and equal second parts: x + 6 = -4, so x = -10; y − 7 = 2, so y = 9. x + y = -1.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "ordered-pairs"
+  ],
+  "check": {
+   "kind": "pairEquality",
+   "a": 6,
+   "b": 7,
+   "c": -4,
+   "d": 2
+  }
+ },
+ {
+  "id": "srf-pairs-f113",
+  "subTopicId": "pairs",
+  "a": 1.7,
+  "b": 3,
+  "c": 0.25,
+  "stem": "If (x + 5, y − 8) = (0, 6), find x + y.",
+  "options": [
+   "3",
+   "6",
+   "9",
+   "-19"
+  ],
+  "answerIndex": 2,
+  "solution": "Equal ordered pairs have equal first parts and equal second parts: x + 5 = 0, so x = -5; y − 8 = 6, so y = 14. x + y = 9.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "ordered-pairs"
+  ],
+  "check": {
+   "kind": "pairEquality",
+   "a": 5,
+   "b": 8,
+   "c": 0,
+   "d": 6
+  }
+ },
+ {
+  "id": "srf-pairs-f114",
+  "subTopicId": "pairs",
+  "a": 1.7,
+  "b": 3,
+  "c": 0.25,
+  "stem": "If (x + 6, y − 3) = (4, -5), find x + y.",
+  "options": [
+   "2",
+   "0",
+   "-4",
+   "-1"
+  ],
+  "answerIndex": 2,
+  "solution": "Equal ordered pairs have equal first parts and equal second parts: x + 6 = 4, so x = -2; y − 3 = -5, so y = -2. x + y = -4.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "ordered-pairs"
+  ],
+  "check": {
+   "kind": "pairEquality",
+   "a": 6,
+   "b": 3,
+   "c": 4,
+   "d": -5
+  }
+ },
+ {
+  "id": "srf-pairs-f115",
+  "subTopicId": "pairs",
+  "a": 1.7,
+  "b": 3,
+  "c": 0.25,
+  "stem": "If (x + 7, y − 8) = (13, 6), find x + y.",
+  "options": [
+   "18",
+   "-8",
+   "20",
+   "19"
+  ],
+  "answerIndex": 2,
+  "solution": "Equal ordered pairs have equal first parts and equal second parts: x + 7 = 13, so x = 6; y − 8 = 6, so y = 14. x + y = 20.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "ordered-pairs"
+  ],
+  "check": {
+   "kind": "pairEquality",
+   "a": 7,
+   "b": 8,
+   "c": 13,
+   "d": 6
+  }
+ },
+ {
+  "id": "srf-pairs-f116",
+  "subTopicId": "pairs",
+  "a": 1.7,
+  "b": 2.8,
+  "c": 0.25,
+  "stem": "In which quadrant does the point (-4, -6) lie?",
+  "options": [
+   "First quadrant",
+   "Fourth quadrant",
+   "Second quadrant",
+   "Third quadrant"
+  ],
+  "answerIndex": 3,
+  "solution": "x = -4 is negative and y = -6 is negative, so the point is in the third quadrant.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "coordinates"
+  ],
+  "check": {
+   "kind": "quadrant",
+   "p": -4,
+   "q": -6
+  }
+ },
+ {
+  "id": "srf-pairs-f117",
+  "subTopicId": "pairs",
+  "a": 1.7,
+  "b": 2.8,
+  "c": 0.25,
+  "stem": "In which quadrant does the point (2, -9) lie?",
+  "options": [
+   "Second quadrant",
+   "Fourth quadrant",
+   "First quadrant",
+   "Third quadrant"
+  ],
+  "answerIndex": 1,
+  "solution": "x = 2 is positive and y = -9 is negative, so the point is in the fourth quadrant.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "coordinates"
+  ],
+  "check": {
+   "kind": "quadrant",
+   "p": 2,
+   "q": -9
+  }
+ },
+ {
+  "id": "srf-pairs-f118",
+  "subTopicId": "pairs",
+  "a": 1.7,
+  "b": 2.8,
+  "c": 0.25,
+  "stem": "In which quadrant does the point (4, 5) lie?",
+  "options": [
+   "First quadrant",
+   "Third quadrant",
+   "Second quadrant",
+   "Fourth quadrant"
+  ],
+  "answerIndex": 0,
+  "solution": "x = 4 is positive and y = 5 is positive, so the point is in the first quadrant.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "coordinates"
+  ],
+  "check": {
+   "kind": "quadrant",
+   "p": 4,
+   "q": 5
+  }
+ },
+ {
+  "id": "srf-pairs-f119",
+  "subTopicId": "pairs",
+  "a": 1.7,
+  "b": 2.8,
+  "c": 0.25,
+  "stem": "In which quadrant does the point (8, 9) lie?",
+  "options": [
+   "Second quadrant",
+   "First quadrant",
+   "Third quadrant",
+   "Fourth quadrant"
+  ],
+  "answerIndex": 1,
+  "solution": "x = 8 is positive and y = 9 is positive, so the point is in the first quadrant.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "coordinates"
+  ],
+  "check": {
+   "kind": "quadrant",
+   "p": 8,
+   "q": 9
+  }
+ },
+ {
+  "id": "srf-pairs-f120",
+  "subTopicId": "pairs",
+  "a": 1.7,
+  "b": 2.8,
+  "c": 0.25,
+  "stem": "In which quadrant does the point (5, 3) lie?",
+  "options": [
+   "Third quadrant",
+   "Fourth quadrant",
+   "Second quadrant",
+   "First quadrant"
+  ],
+  "answerIndex": 3,
+  "solution": "x = 5 is positive and y = 3 is positive, so the point is in the first quadrant.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "coordinates"
+  ],
+  "check": {
+   "kind": "quadrant",
+   "p": 5,
+   "q": 3
+  }
+ },
+ {
+  "id": "srf-pairs-f121",
+  "subTopicId": "pairs",
+  "a": 1.7,
+  "b": 3.1,
+  "c": 0.25,
+  "stem": "What is the distance of the point (9, 8) from the x-axis?",
+  "options": [
+   "17",
+   "8",
+   "9",
+   "-8"
+  ],
+  "answerIndex": 1,
+  "solution": "The distance from the x-axis is the size of the y-coordinate: |8| = 8.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "coordinates"
+  ],
+  "check": {
+   "kind": "distanceXAxis",
+   "p": 9,
+   "q": 8
+  }
+ },
+ {
+  "id": "srf-pairs-f122",
+  "subTopicId": "pairs",
+  "a": 1.7,
+  "b": 3.1,
+  "c": 0.25,
+  "stem": "What is the distance of the point (5, -5) from the x-axis?",
+  "options": [
+   "10",
+   "-5",
+   "5",
+   "6"
+  ],
+  "answerIndex": 2,
+  "solution": "The distance from the x-axis is the size of the y-coordinate: |-5| = 5.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "coordinates"
+  ],
+  "check": {
+   "kind": "distanceXAxis",
+   "p": 5,
+   "q": -5
+  }
+ },
+ {
+  "id": "srf-pairs-f123",
+  "subTopicId": "pairs",
+  "a": 1.7,
+  "b": 3.1,
+  "c": 0.25,
+  "stem": "What is the distance of the point (3, 1) from the x-axis?",
+  "options": [
+   "3",
+   "4",
+   "1",
+   "-1"
+  ],
+  "answerIndex": 2,
+  "solution": "The distance from the x-axis is the size of the y-coordinate: |1| = 1.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "coordinates"
+  ],
+  "check": {
+   "kind": "distanceXAxis",
+   "p": 3,
+   "q": 1
+  }
+ },
+ {
+  "id": "srf-pairs-f124",
+  "subTopicId": "pairs",
+  "a": 1.7,
+  "b": 2.9,
+  "c": 0.25,
+  "stem": "Which statement about ordered pairs is true?",
+  "options": [
+   "(2, 3) = {2, 3}",
+   "(a, b) = (b, a) for all a, b",
+   "(2, 3) ≠ (3, 2)",
+   "(2, 3) = (3, 2)"
+  ],
+  "answerIndex": 2,
+  "solution": "In an ordered pair the order matters, so (2, 3) and (3, 2) are different points. A set {2, 3} has no order.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-venn-f125",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3,
+  "c": 0.25,
+  "stem": "For any set A inside a universal set U, A ∪ A′ equals:",
+  "options": [
+   "A",
+   "∅",
+   "U",
+   "A′"
+  ],
+  "answerIndex": 2,
+  "solution": "Every element of U is either in A or not in A, so together they make all of U.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-venn-f126",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.1,
+  "c": 0.25,
+  "stem": "For any set A inside a universal set U, A ∩ A′ equals:",
+  "options": [
+   "∅",
+   "A",
+   "A′",
+   "U"
+  ],
+  "answerIndex": 0,
+  "solution": "No element can be both in A and not in A.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ },
+ {
+  "id": "srf-venn-f127",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.4,
+  "c": 0.25,
+  "stem": "If n(U) = 50, n(A) = 20, n(B) = 25 and n(A ∩ B) = 10, then n((A ∪ B)′) is:",
+  "options": [
+   "35",
+   "5",
+   "25",
+   "15"
+  ],
+  "answerIndex": 3,
+  "solution": "n(A ∪ B) = 20 + 25 − 10 = 35, so n((A ∪ B)′) = 50 − 35 = 15.",
+  "status": "approved",
+  "source": "claude_authored",
+  "tags": []
+ }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "subTopicId": "numsets", "level": 1, "title": "Natural numbers, whole numbers and integers",
+    "points": [
+      "Natural numbers N = {1, 2, 3, …} are the counting numbers.",
+      "Whole numbers W = {0, 1, 2, 3, …} are the natural numbers plus 0.",
+      "Integers Z = {…, −2, −1, 0, 1, 2, …} add the negative numbers.",
+      "Each collection sits inside the next one: every natural number is whole, and every whole number is an integer."
+    ],
+    "example": "Integers strictly between −3 and 4: −2, −1, 0, 1, 2, 3, so there are 6."
+  },
+  {
+    "subTopicId": "setbasic", "level": 1, "title": "What a set is",
+    "points": [
+      "A set is a well-defined collection of objects: for any object, you can say for sure whether it belongs. “Vowels in English” is a set; “tall students” is not.",
+      "The objects are called elements. We write 3 ∈ A for “3 belongs to A” and 7 ∉ A for “7 does not belong to A”.",
+      "Roster form lists the elements in braces: A = {2, 4, 6}. Each element is written once, and order does not matter.",
+      "Set-builder form gives the rule: A = {x : x is an even natural number and x < 8}.",
+      "Types: the empty set ∅ has no elements; a singleton has one; a finite set can be counted to an end; an infinite set cannot. Two sets are equal when they have exactly the same elements."
+    ],
+    "example": "Letters of the word BANANA: {B, A, N}. It has 3 elements, not 6, because repeated letters are written once."
+  },
+  {
+    "subTopicId": "numsets", "level": 2, "title": "Integers and rational numbers",
+    "points": [
+      "Counting integers in a range: from −a to b, including both ends, there are a + b + 1 integers (a negatives, zero, b positives).",
+      "A rational number can be written as p/q, where p and q are integers and q ≠ 0. So Q contains every integer (5 = 5/1).",
+      "Numbers like √2 and π cannot be written as p/q. They are irrational, and you will meet them properly in Class 9."
+    ],
+    "example": "−7/3, 0.25 = 1/4 and −6 are all rational."
+  },
+  {
+    "subTopicId": "setop", "level": 2, "title": "Subsets, union and intersection",
+    "points": [
+      "A is a subset of B (A ⊂ B) when every element of A is also in B. The empty set is a subset of every set, and every set is a subset of itself.",
+      "The universal set U holds everything being talked about in a problem.",
+      "Union A ∪ B: elements in A or B or both, each written once.",
+      "Intersection A ∩ B: elements in both A and B. If A ∩ B = ∅, the sets are disjoint.",
+      "In a Venn diagram, sets are circles inside a rectangle U. The overlap is A ∩ B; both circles together are A ∪ B."
+    ],
+    "example": "A = {1, 2, 3, 4}, B = {3, 4, 5}: A ∪ B = {1, 2, 3, 4, 5} and A ∩ B = {3, 4}."
+  },
+  {
+    "subTopicId": "numsets", "level": 3, "title": "Numbers on the number line",
+    "points": [
+      "Every integer and every rational number has a point on the number line. Between any two rational numbers there is always another one, for example their average.",
+      "Order: a number to the right is greater. −2 > −5 because −2 is to the right of −5."
+    ],
+    "example": "A rational number between 1/3 and 1/2 is (1/3 + 1/2) ÷ 2 = 5/12."
+  },
+  {
+    "subTopicId": "venn", "level": 3, "title": "Complement, difference and counting with Venn diagrams",
+    "points": [
+      "Complement A′: the elements of U that are not in A. So n(A′) = n(U) − n(A), A ∪ A′ = U and A ∩ A′ = ∅.",
+      "Difference A − B: the elements of A that are not in B. A − B and B − A are usually different.",
+      "Key counting rule: n(A ∪ B) = n(A) + n(B) − n(A ∩ B). The overlap is subtracted once because it was counted twice.",
+      "Only A = n(A) − n(A ∩ B). Neither = n(U) − n(A ∪ B).",
+      "A set with m elements has 2^m subsets, because each element is either in or out. Leaving out the set itself gives 2^m − 1 proper subsets."
+    ],
+    "example": "40 students: 25 like cricket, 18 like football, 10 like both. At least one: 25 + 18 − 10 = 33. Neither: 40 − 33 = 7. Only cricket: 25 − 10 = 15."
+  },
+  {
+    "subTopicId": "pairs", "level": 3, "title": "Ordered pairs and coordinates",
+    "points": [
+      "An ordered pair (a, b) has a first and a second part, and order matters: (2, 3) ≠ (3, 2).",
+      "Two ordered pairs are equal only when both parts match: (a, b) = (c, d) means a = c and b = d.",
+      "A point on a graph is an ordered pair (x, y). Quadrants: I (+, +), II (−, +), III (−, −), IV (+, −).",
+      "Distance of (x, y) from the x-axis is |y|, and from the y-axis is |x|.",
+      "Why this matters: in Class 11, the Cartesian product A × B is the set of all ordered pairs (a, b), and relations and functions are built from it."
+    ],
+    "example": "(x + 2, y − 1) = (5, 4) gives x = 3 and y = 5."
+  }
+]

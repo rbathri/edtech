@@ -1,3 +1,48 @@
-# edtech
+# Exam-prep platform: Phase 1 MVP code
 
-Exam-prep platform. See the phase-1-mvp branch / pull request for the first code.
+Code for the Phase 1 MVP (Sets, Relations and Functions, Class 6 to JEE Advanced). This folder is meant to become
+the first commit of a GitHub repo. Google Drive is only a temporary home: it has no version
+history for code, no reviews and no CI.
+
+## Rule that shapes everything
+
+**The engine is generic. A topic is data.** Adding a new topic (or class, or subject) means adding a
+curriculum pack and questions, never changing engine code. Models decide the numbers
+(ability, SWOT, plan, gates). Claude only writes text from those numbers.
+
+## What is here
+
+| Path | What it is |
+|---|---|
+| `content/packs/maths-srf/pack.json` | Curriculum graph: 9 levels (Class 6 to JEE Advanced), 11 sub-topics with prerequisites, hours and top level, 10 exam targets with weights |
+| `content/packs/maths-srf/notes.json` | Notes for the Class 6, 7 and 8 rungs |
+| `content/packs/maths-srf/questions.foundation.json` | 127 Class 6 to 8 questions |
+| `content/packs/maths-srf/questions.upper.json` | 256 Class 9-10 to JEE Advanced questions |
+| `content/packs/maths-srf/questions.sample.json` | 3 hand-written examples of the format, including draft and in-review statuses |
+| `content/packs/maths-srf/spot-check.csv` | 10% sample of the bank for a person to skim |
+| `content/tools/build-foundation.mjs`, `build-upper.mjs` | Rebuild the question files (fixed seed, same output every time) |
+| `content/tools/check-bank.mjs` | Automated checks: structure, 4 distinct options, level range, duplicates, and every computed answer solved again by separate brute-force code |
+| `admin/review.html` | Question review screen. Open it in a browser, load the question files, mark each one, export a CSV |
+| `db/schema.sql` | Postgres schema: curriculum graph, notes, question bank with review, users and parents, responses, ability, SWOT, plan, gates, reports |
+| `db/seed.mjs` | Turns a pack into SQL. Safe to re-run |
+| `packages/engine/` | The engine: curriculum, ability (3PL IRT), adaptive test, SWOT, planner, reports. 8 tests |
+| `.github/workflows/ci.yml` | CI: question checks, engine tests, database load on Postgres 16 |
+
+## Run it
+
+```bash
+npm run check:questions             # 386 questions, all checks
+cd packages/engine && npm install && npm test   # 8 tests
+node db/seed.mjs content/packs/maths-srf > seed.sql
+psql "$DATABASE_URL" -f db/schema.sql -f seed.sql
+```
+
+Needs Node 20 or later and Postgres 14 or later.
+
+## Still to build (see the Phase 1 plan doc)
+
+- `apps/web`: Next.js student and parent app (port the prototype screens)
+- `apps/api`: TypeScript API (auth by phone OTP, sessions, plan, reports) using `@edtech/engine`
+- `workers/intelligence`: Python IRT calibration job once real responses arrive
+- Move the review screen into the app, with student flags feeding it
+- WhatsApp sending for parent reports (WhatsApp Business API)

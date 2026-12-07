@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Question review</title>
+<style>
+:root{--ink:#1c1b19;--mute:#6b6760;--line:#e4e0d8;--bg:#faf8f4;--ok:#2f7d4f;--amb:#a8650b;--pen:#b3372d}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);padding:12px 20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;z-index:1}
+h1{font-size:17px;margin:0 12px 0 0}select,input,button{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:#fff}
+button{cursor:pointer}button.pri{background:var(--ink);color:#fff;border-color:var(--ink)}
+main{max-width:860px;margin:0 auto;padding:20px}.q{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:14px}
+.meta{font-size:12px;color:var(--mute);display:flex;gap:10px;flex-wrap:wrap}.opts{margin:10px 0;padding-left:0;list-style:none}
+.opts li{padding:4px 8px;border-radius:6px}.opts li.ans{background:#e8f3ec;font-weight:600}.sol{color:var(--mute);font-size:14px}
+.acts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.acts button.on[data-v=approve]{background:var(--ok);color:#fff}.acts button.on[data-v=fix]{background:var(--amb);color:#fff}.acts button.on[data-v=reject]{background:var(--pen);color:#fff}
+.acts input{flex:1;min-width:200px}.empty{color:var(--mute);text-align:center;padding:60px 0}.chip{border:1px solid var(--line);border-radius:20px;padding:0 8px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Question review</h1>
+  <label><input type="file" id="files" accept=".json" multiple> </label>
+  <select id="fsub"><option value="">All sub-topics</option></select>
+  <select id="flvl"><option value="">All levels</option></select>
+  <select id="fsrc"><option value="">All sources</option><option>claude_generated</option><option>claude_authored</option></select>
+  <select id="fdec"><option value="">Any decision</option><option value="none">Not reviewed</option><option>approve</option><option>fix</option><option>reject</option></select>
+  <label><input type="checkbox" id="fsample"> 10% sample only</label>
+  <span id="count" class="meta"></span>
+  <button class="pri" id="export">Export decisions (CSV)</button>
+</header>
+<main id="list"><p class="empty">Choose the questions*.json files from content/packs/maths-srf to start. Nothing is uploaded: everything stays in this browser.</p></main>
+<script>
+const LV=['','Class 6','Class 7','Class 8','Class 9-10','Class 11','Class 12','CA/CUET','JEE Main','JEE Adv'];
+let items=[];const dec=JSON.parse(localStorage.getItem('qreview')||'{}');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const save=()=>localStorage.setItem('qreview',JSON.stringify(dec));
+document.getElementById('files').onchange=async e=>{items=[];for(const f of e.target.files){try{items.push(...JSON.parse(await f.text()))}catch(err){alert(f.name+': not valid JSON')}}
+  items.forEach((it,k)=>it._sample=k%10===0);
+  const subs=[...new Set(items.map(i=>i.subTopicId))];document.getElementById('fsub').innerHTML='<option value="">All sub-topics</option>'+subs.map(s=>`<option>${s}</option>`).join('');
+  document.getElementById('flvl').innerHTML='<option value="">All levels</option>'+[1,2,3,4,5,6,7,8,9].map(l=>`<option value="${l}">${l} · ${LV[l]}</option>`).join('');render()};
+['fsub','flvl','fsrc','fdec','fsample'].forEach(id=>document.getElementById(id).onchange=render);
+function shown(){const v=id=>document.getElementById(id).value;return items.filter(i=>(!v('fsub')||i.subTopicId===v('fsub'))&&(!v('flvl')||Math.round(i.b)==v('flvl'))&&(!v('fsrc')||i.source===v('fsrc'))
+  &&(!v('fdec')||(v('fdec')==='none'?!dec[i.id]?.v:dec[i.id]?.v===v('fdec')))&&(!document.getElementById('fsample').checked||i._sample))}
+function render(){const L=shown(),done=items.filter(i=>dec[i.id]?.v).length;document.getElementById('count').textContent=`${L.length} shown · ${done} of ${items.length} reviewed`;
+  if(!items.length)return;document.getElementById('list').innerHTML=L.slice(0,200).map(i=>{const d=dec[i.id]||{};return`<div class="q" data-id="${i.id}">
+   <div class="meta"><b>${i.id}</b><span class="chip">${i.subTopicId}</span><span class="chip">Level ${Math.round(i.b)} · ${LV[Math.round(i.b)]}</span><span class="chip">${i.source}</span>${i.check?'<span class="chip">answer computed and re-solved</span>':'<span class="chip">written by hand</span>'}</div>
+   <p>${esc(i.stem)}</p><ol class="opts" type="A">${i.options.map((o,k)=>`<li class="${k===i.answerIndex?'ans':''}">${String.fromCharCode(65+k)}. ${esc(o)}</li>`).join('')}</ol>
+   <p class="sol">${esc(i.solution)}</p>
+   <div class="acts">${['approve','fix','reject'].map(v=>`<button data-v="${v}" class="${d.v===v?'on':''}">${{approve:'Looks right',fix:'Needs a fix',reject:'Remove'}[v]}</button>`).join('')}<input placeholder="Comment (what to fix)" value="${esc(d.c||'')}"></div></div>`}).join('')+(L.length>200?`<p class="empty">Showing the first 200. Use the filters to see the rest.</p>`:'')}
+document.getElementById('list').addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(!b)return;const id=b.closest('.q').dataset.id;dec[id]={...(dec[id]||{}),v:b.dataset.v,at:new Date().toISOString()};save();render()});
+document.getElementById('list').addEventListener('change',e=>{if(e.target.tagName!=='INPUT')return;const id=e.target.closest('.q').dataset.id;dec[id]={...(dec[id]||{}),c:e.target.value};save()});
+document.getElementById('export').onclick=()=>{const rows=[['id','decision','comment','reviewed_at']].concat(Object.entries(dec).map(([id,d])=>[id,d.v||'',d.c||'',d.at||'']));
+  const csv=rows.map(r=>r.map(v=>`"${String(v).replace(/"/g,'""')}"`).join(',')).join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='question-review.csv';a.click()};
+</script>
+</body>
+</html>

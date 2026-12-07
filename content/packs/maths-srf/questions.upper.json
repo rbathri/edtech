@@ -1,0 +1,7175 @@
+[
+ {
+  "id": "srf-numsets-u001",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 3.84,
+  "c": 0.25,
+  "stem": "How many integers are in the interval (−2, 6]?",
+  "options": [
+   "9",
+   "8",
+   "7",
+   "10"
+  ],
+  "answerIndex": 1,
+  "solution": "A square bracket includes the end point and a round bracket leaves it out. Count from −1 to 6: 8 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalCount",
+   "a": -2,
+   "b": 6,
+   "lo": "(",
+   "hi": "]"
+  }
+ },
+ {
+  "id": "srf-numsets-u002",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.07,
+  "c": 0.25,
+  "stem": "How many integers are in the interval [0, 10]?",
+  "options": [
+   "10",
+   "9",
+   "11",
+   "12"
+  ],
+  "answerIndex": 2,
+  "solution": "A square bracket includes the end point and a round bracket leaves it out. Count from 0 to 10: 11 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalCount",
+   "a": 0,
+   "b": 10,
+   "lo": "[",
+   "hi": "]"
+  }
+ },
+ {
+  "id": "srf-numsets-u003",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 3.86,
+  "c": 0.25,
+  "stem": "How many integers are in the interval (−2, 3)?",
+  "options": [
+   "6",
+   "3",
+   "5",
+   "4"
+  ],
+  "answerIndex": 3,
+  "solution": "A square bracket includes the end point and a round bracket leaves it out. Count from −1 to 2: 4 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalCount",
+   "a": -2,
+   "b": 3,
+   "lo": "(",
+   "hi": ")"
+  }
+ },
+ {
+  "id": "srf-numsets-u004",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 3.98,
+  "c": 0.25,
+  "stem": "How many integers are in the interval [3, 12)?",
+  "options": [
+   "10",
+   "11",
+   "9",
+   "8"
+  ],
+  "answerIndex": 2,
+  "solution": "A square bracket includes the end point and a round bracket leaves it out. Count from 3 to 11: 9 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalCount",
+   "a": 3,
+   "b": 12,
+   "lo": "[",
+   "hi": ")"
+  }
+ },
+ {
+  "id": "srf-numsets-u005",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 3.81,
+  "c": 0.25,
+  "stem": "How many integers are in the interval (0, 9]?",
+  "options": [
+   "9",
+   "10",
+   "11",
+   "8"
+  ],
+  "answerIndex": 0,
+  "solution": "A square bracket includes the end point and a round bracket leaves it out. Count from 1 to 9: 9 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalCount",
+   "a": 0,
+   "b": 9,
+   "lo": "(",
+   "hi": "]"
+  }
+ },
+ {
+  "id": "srf-numsets-u006",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 3.85,
+  "c": 0.25,
+  "stem": "How many integers are in the interval [−9, −3]?",
+  "options": [
+   "6",
+   "8",
+   "5",
+   "7"
+  ],
+  "answerIndex": 3,
+  "solution": "A square bracket includes the end point and a round bracket leaves it out. Count from −9 to −3: 7 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalCount",
+   "a": -9,
+   "b": -3,
+   "lo": "[",
+   "hi": "]"
+  }
+ },
+ {
+  "id": "srf-numsets-u007",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.11,
+  "c": 0.25,
+  "stem": "How many integers are in the interval (−5, 0)?",
+  "options": [
+   "5",
+   "6",
+   "3",
+   "4"
+  ],
+  "answerIndex": 3,
+  "solution": "A square bracket includes the end point and a round bracket leaves it out. Count from −4 to −1: 4 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalCount",
+   "a": -5,
+   "b": 0,
+   "lo": "(",
+   "hi": ")"
+  }
+ },
+ {
+  "id": "srf-numsets-u008",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.12,
+  "c": 0.25,
+  "stem": "How many integers are in the interval [−9, 3)?",
+  "options": [
+   "13",
+   "14",
+   "11",
+   "12"
+  ],
+  "answerIndex": 3,
+  "solution": "A square bracket includes the end point and a round bracket leaves it out. Count from −9 to 2: 12 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalCount",
+   "a": -9,
+   "b": 3,
+   "lo": "[",
+   "hi": ")"
+  }
+ },
+ {
+  "id": "srf-numsets-u009",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 3.96,
+  "c": 0.25,
+  "stem": "How many integers are in the interval (−4, 6]?",
+  "options": [
+   "12",
+   "11",
+   "10",
+   "9"
+  ],
+  "answerIndex": 2,
+  "solution": "A square bracket includes the end point and a round bracket leaves it out. Count from −3 to 6: 10 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalCount",
+   "a": -4,
+   "b": 6,
+   "lo": "(",
+   "hi": "]"
+  }
+ },
+ {
+  "id": "srf-numsets-u010",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.13,
+  "c": 0.25,
+  "stem": "How many integers are in the interval [−5, 3]?",
+  "options": [
+   "9",
+   "8",
+   "7",
+   "10"
+  ],
+  "answerIndex": 0,
+  "solution": "A square bracket includes the end point and a round bracket leaves it out. Count from −5 to 3: 9 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalCount",
+   "a": -5,
+   "b": 3,
+   "lo": "[",
+   "hi": "]"
+  }
+ },
+ {
+  "id": "srf-numsets-u011",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.11,
+  "c": 0.25,
+  "stem": "How many integers are in the interval (−7, 3)?",
+  "options": [
+   "9",
+   "10",
+   "8",
+   "11"
+  ],
+  "answerIndex": 0,
+  "solution": "A square bracket includes the end point and a round bracket leaves it out. Count from −6 to 2: 9 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalCount",
+   "a": -7,
+   "b": 3,
+   "lo": "(",
+   "hi": ")"
+  }
+ },
+ {
+  "id": "srf-numsets-u012",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 3.95,
+  "c": 0.25,
+  "stem": "How many integers are in the interval [−1, 8)?",
+  "options": [
+   "10",
+   "8",
+   "11",
+   "9"
+  ],
+  "answerIndex": 3,
+  "solution": "A square bracket includes the end point and a round bracket leaves it out. Count from −1 to 7: 9 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalCount",
+   "a": -1,
+   "b": 8,
+   "lo": "[",
+   "hi": ")"
+  }
+ },
+ {
+  "id": "srf-numsets-u013",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.13,
+  "c": 0.25,
+  "stem": "How many integers are in the interval (3, 15]?",
+  "options": [
+   "11",
+   "14",
+   "12",
+   "13"
+  ],
+  "answerIndex": 2,
+  "solution": "A square bracket includes the end point and a round bracket leaves it out. Count from 4 to 15: 12 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalCount",
+   "a": 3,
+   "b": 15,
+   "lo": "(",
+   "hi": "]"
+  }
+ },
+ {
+  "id": "srf-numsets-u014",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 3.86,
+  "c": 0.25,
+  "stem": "How many integers are in the interval [−3, 5]?",
+  "options": [
+   "9",
+   "10",
+   "7",
+   "8"
+  ],
+  "answerIndex": 0,
+  "solution": "A square bracket includes the end point and a round bracket leaves it out. Count from −3 to 5: 9 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalCount",
+   "a": -3,
+   "b": 5,
+   "lo": "[",
+   "hi": "]"
+  }
+ },
+ {
+  "id": "srf-numsets-u015",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.04,
+  "c": 0.25,
+  "stem": "How many integers are in the interval (0, 11)?",
+  "options": [
+   "11",
+   "9",
+   "12",
+   "10"
+  ],
+  "answerIndex": 3,
+  "solution": "A square bracket includes the end point and a round bracket leaves it out. Count from 1 to 10: 10 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalCount",
+   "a": 0,
+   "b": 11,
+   "lo": "(",
+   "hi": ")"
+  }
+ },
+ {
+  "id": "srf-numsets-u016",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.18,
+  "c": 0.25,
+  "stem": "How many integers are in the interval [−2, 3)?",
+  "options": [
+   "6",
+   "7",
+   "4",
+   "5"
+  ],
+  "answerIndex": 3,
+  "solution": "A square bracket includes the end point and a round bracket leaves it out. Count from −2 to 2: 5 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalCount",
+   "a": -2,
+   "b": 3,
+   "lo": "[",
+   "hi": ")"
+  }
+ },
+ {
+  "id": "srf-numsets-u017",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 4.11,
+  "c": 0.25,
+  "stem": "How many integers are in the interval (3, 10]?",
+  "options": [
+   "6",
+   "9",
+   "7",
+   "8"
+  ],
+  "answerIndex": 2,
+  "solution": "A square bracket includes the end point and a round bracket leaves it out. Count from 4 to 10: 7 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalCount",
+   "a": 3,
+   "b": 10,
+   "lo": "(",
+   "hi": "]"
+  }
+ },
+ {
+  "id": "srf-numsets-u018",
+  "subTopicId": "numsets",
+  "a": 1.7,
+  "b": 3.85,
+  "c": 0.25,
+  "stem": "How many integers are in the interval [−9, −1]?",
+  "options": [
+   "9",
+   "7",
+   "8",
+   "10"
+  ],
+  "answerIndex": 0,
+  "solution": "A square bracket includes the end point and a round bracket leaves it out. Count from −9 to −1: 9 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "intervals"
+  ],
+  "check": {
+   "kind": "intervalCount",
+   "a": -9,
+   "b": -1,
+   "lo": "[",
+   "hi": "]"
+  }
+ },
+ {
+  "id": "srf-venn-u019",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.89,
+  "c": 0.25,
+  "stem": "n(A) = 26, n(B) = 16 and n(A ∩ B) = 9. Find n(A ∪ B).",
+  "options": [
+   "17",
+   "33",
+   "51",
+   "42"
+  ],
+  "answerIndex": 1,
+  "solution": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 26 + 16 − 9 = 33.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "formula"
+  ],
+  "check": {
+   "kind": "atLeastOne",
+   "a": 26,
+   "b": 16,
+   "c": 9,
+   "N": 42
+  }
+ },
+ {
+  "id": "srf-venn-u020",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.85,
+  "c": 0.25,
+  "stem": "n(A) = 28, n(B) = 32 and n(A ∩ B) = 11. Find n(A ∪ B).",
+  "options": [
+   "60",
+   "17",
+   "49",
+   "71"
+  ],
+  "answerIndex": 2,
+  "solution": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 28 + 32 − 11 = 49.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "formula"
+  ],
+  "check": {
+   "kind": "atLeastOne",
+   "a": 28,
+   "b": 32,
+   "c": 11,
+   "N": 60
+  }
+ },
+ {
+  "id": "srf-venn-u021",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.93,
+  "c": 0.25,
+  "stem": "n(A) = 45, n(B) = 42 and n(A ∩ B) = 15. Find n(A ∪ B).",
+  "options": [
+   "87",
+   "102",
+   "72",
+   "30"
+  ],
+  "answerIndex": 2,
+  "solution": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 45 + 42 − 15 = 72.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "formula"
+  ],
+  "check": {
+   "kind": "atLeastOne",
+   "a": 45,
+   "b": 42,
+   "c": 15,
+   "N": 87
+  }
+ },
+ {
+  "id": "srf-venn-u022",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.98,
+  "c": 0.25,
+  "stem": "n(A) = 43, n(B) = 43 and n(A ∩ B) = 13. Find n(A ∪ B).",
+  "options": [
+   "86",
+   "99",
+   "73",
+   "30"
+  ],
+  "answerIndex": 2,
+  "solution": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 43 + 43 − 13 = 73.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "formula"
+  ],
+  "check": {
+   "kind": "atLeastOne",
+   "a": 43,
+   "b": 43,
+   "c": 13,
+   "N": 86
+  }
+ },
+ {
+  "id": "srf-venn-u023",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.99,
+  "c": 0.25,
+  "stem": "n(A) = 14, n(B) = 11 and n(A ∩ B) = 5. Find n(A ∪ B).",
+  "options": [
+   "30",
+   "9",
+   "20",
+   "25"
+  ],
+  "answerIndex": 2,
+  "solution": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 14 + 11 − 5 = 20.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "formula"
+  ],
+  "check": {
+   "kind": "atLeastOne",
+   "a": 14,
+   "b": 11,
+   "c": 5,
+   "N": 25
+  }
+ },
+ {
+  "id": "srf-venn-u024",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.88,
+  "c": 0.25,
+  "stem": "n(A) = 29, n(B) = 25 and n(A ∩ B) = 9. Find n(A ∪ B).",
+  "options": [
+   "63",
+   "54",
+   "20",
+   "45"
+  ],
+  "answerIndex": 3,
+  "solution": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 29 + 25 − 9 = 45.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "formula"
+  ],
+  "check": {
+   "kind": "atLeastOne",
+   "a": 29,
+   "b": 25,
+   "c": 9,
+   "N": 54
+  }
+ },
+ {
+  "id": "srf-venn-u025",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 4.19,
+  "c": 0.25,
+  "stem": "n(A) = 20, n(B) = 29 and n(A ∩ B) = 4. Find n(A ∪ B).",
+  "options": [
+   "53",
+   "16",
+   "45",
+   "49"
+  ],
+  "answerIndex": 2,
+  "solution": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 29 − 4 = 45.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "formula"
+  ],
+  "check": {
+   "kind": "atLeastOne",
+   "a": 20,
+   "b": 29,
+   "c": 4,
+   "N": 49
+  }
+ },
+ {
+  "id": "srf-venn-u026",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 4.16,
+  "c": 0.25,
+  "stem": "n(A) = 22, n(B) = 31 and n(A ∩ B) = 13. Find n(A ∪ B).",
+  "options": [
+   "53",
+   "66",
+   "9",
+   "40"
+  ],
+  "answerIndex": 3,
+  "solution": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 22 + 31 − 13 = 40.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "formula"
+  ],
+  "check": {
+   "kind": "atLeastOne",
+   "a": 22,
+   "b": 31,
+   "c": 13,
+   "N": 53
+  }
+ },
+ {
+  "id": "srf-venn-u027",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 3.87,
+  "c": 0.25,
+  "stem": "n(A) = 29, n(B) = 30 and n(A ∩ B) = 12. Find n(A ∪ B).",
+  "options": [
+   "71",
+   "59",
+   "17",
+   "47"
+  ],
+  "answerIndex": 3,
+  "solution": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 29 + 30 − 12 = 47.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "formula"
+  ],
+  "check": {
+   "kind": "atLeastOne",
+   "a": 29,
+   "b": 30,
+   "c": 12,
+   "N": 59
+  }
+ },
+ {
+  "id": "srf-venn-u028",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 4.17,
+  "c": 0.25,
+  "stem": "n(A) = 28, n(B) = 28 and n(A ∩ B) = 9. Find n(A ∪ B).",
+  "options": [
+   "47",
+   "65",
+   "19",
+   "56"
+  ],
+  "answerIndex": 0,
+  "solution": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 28 + 28 − 9 = 47.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "formula"
+  ],
+  "check": {
+   "kind": "atLeastOne",
+   "a": 28,
+   "b": 28,
+   "c": 9,
+   "N": 56
+  }
+ },
+ {
+  "id": "srf-venn-u029",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 5.57,
+  "c": 0.25,
+  "stem": "n(U) = 98, n(A) = 54, n(B) = 37, n(A ∩ B) = 19. Find n(A′ ∩ B′).",
+  "options": [
+   "79",
+   "26",
+   "7",
+   "72"
+  ],
+  "answerIndex": 1,
+  "solution": "By De Morgan’s law, A′ ∩ B′ = (A ∪ B)′, so n = 98 − (54 + 37 − 19) = 26.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "de-morgan"
+  ],
+  "check": {
+   "kind": "neither",
+   "N": 98,
+   "a": 54,
+   "b": 37,
+   "c": 19
+  }
+ },
+ {
+  "id": "srf-venn-u030",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 5.6,
+  "c": 0.25,
+  "stem": "n(U) = 103, n(A) = 36, n(B) = 33, n(A ∩ B) = 6. Find n(A′ ∩ B′).",
+  "options": [
+   "97",
+   "63",
+   "34",
+   "40"
+  ],
+  "answerIndex": 3,
+  "solution": "By De Morgan’s law, A′ ∩ B′ = (A ∪ B)′, so n = 103 − (36 + 33 − 6) = 40.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "de-morgan"
+  ],
+  "check": {
+   "kind": "neither",
+   "N": 103,
+   "a": 36,
+   "b": 33,
+   "c": 6
+  }
+ },
+ {
+  "id": "srf-venn-u031",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 5.59,
+  "c": 0.25,
+  "stem": "n(U) = 88, n(A) = 23, n(B) = 48, n(A ∩ B) = 12. Find n(A′ ∩ B′).",
+  "options": [
+   "59",
+   "29",
+   "76",
+   "17"
+  ],
+  "answerIndex": 1,
+  "solution": "By De Morgan’s law, A′ ∩ B′ = (A ∪ B)′, so n = 88 − (23 + 48 − 12) = 29.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "de-morgan"
+  ],
+  "check": {
+   "kind": "neither",
+   "N": 88,
+   "a": 23,
+   "b": 48,
+   "c": 12
+  }
+ },
+ {
+  "id": "srf-venn-u032",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 5.37,
+  "c": 0.25,
+  "stem": "n(U) = 89, n(A) = 48, n(B) = 33, n(A ∩ B) = 15. Find n(A′ ∩ B′).",
+  "options": [
+   "23",
+   "74",
+   "8",
+   "66"
+  ],
+  "answerIndex": 0,
+  "solution": "By De Morgan’s law, A′ ∩ B′ = (A ∪ B)′, so n = 89 − (48 + 33 − 15) = 23.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "de-morgan"
+  ],
+  "check": {
+   "kind": "neither",
+   "N": 89,
+   "a": 48,
+   "b": 33,
+   "c": 15
+  }
+ },
+ {
+  "id": "srf-venn-u033",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 5.66,
+  "c": 0.25,
+  "stem": "n(U) = 101, n(A) = 39, n(B) = 37, n(A ∩ B) = 14. Find n(A′ ∩ B′).",
+  "options": [
+   "87",
+   "25",
+   "62",
+   "39"
+  ],
+  "answerIndex": 3,
+  "solution": "By De Morgan’s law, A′ ∩ B′ = (A ∪ B)′, so n = 101 − (39 + 37 − 14) = 39.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "de-morgan"
+  ],
+  "check": {
+   "kind": "neither",
+   "N": 101,
+   "a": 39,
+   "b": 37,
+   "c": 14
+  }
+ },
+ {
+  "id": "srf-venn-u034",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 5.32,
+  "c": 0.25,
+  "stem": "n(U) = 83, n(A) = 42, n(B) = 36, n(A ∩ B) = 17. Find n(A′ ∩ B′).",
+  "options": [
+   "66",
+   "22",
+   "61",
+   "5"
+  ],
+  "answerIndex": 1,
+  "solution": "By De Morgan’s law, A′ ∩ B′ = (A ∪ B)′, so n = 83 − (42 + 36 − 17) = 22.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "de-morgan"
+  ],
+  "check": {
+   "kind": "neither",
+   "N": 83,
+   "a": 42,
+   "b": 36,
+   "c": 17
+  }
+ },
+ {
+  "id": "srf-venn-u035",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 5.52,
+  "c": 0.25,
+  "stem": "n(U) = 93, n(A) = 38, n(B) = 23, n(A ∩ B) = 6. Find n(A′ ∩ B′).",
+  "options": [
+   "38",
+   "55",
+   "32",
+   "87"
+  ],
+  "answerIndex": 0,
+  "solution": "By De Morgan’s law, A′ ∩ B′ = (A ∪ B)′, so n = 93 − (38 + 23 − 6) = 38.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "de-morgan"
+  ],
+  "check": {
+   "kind": "neither",
+   "N": 93,
+   "a": 38,
+   "b": 23,
+   "c": 6
+  }
+ },
+ {
+  "id": "srf-venn-u036",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 5.54,
+  "c": 0.25,
+  "stem": "n(U) = 98, n(A) = 45, n(B) = 53, n(A ∩ B) = 19. Find n(A′ ∩ B′).",
+  "options": [
+   "20",
+   "19",
+   "0",
+   "79"
+  ],
+  "answerIndex": 1,
+  "solution": "By De Morgan’s law, A′ ∩ B′ = (A ∪ B)′, so n = 98 − (45 + 53 − 19) = 19.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "de-morgan"
+  ],
+  "check": {
+   "kind": "neither",
+   "N": 98,
+   "a": 45,
+   "b": 53,
+   "c": 19
+  }
+ },
+ {
+  "id": "srf-venn-u037",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 5.68,
+  "c": 0.25,
+  "stem": "n(U) = 97, n(A) = 50, n(B) = 30, n(A ∩ B) = 14. Find n(A′ ∩ B′).",
+  "options": [
+   "83",
+   "31",
+   "66",
+   "17"
+  ],
+  "answerIndex": 1,
+  "solution": "By De Morgan’s law, A′ ∩ B′ = (A ∪ B)′, so n = 97 − (50 + 30 − 14) = 31.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "de-morgan"
+  ],
+  "check": {
+   "kind": "neither",
+   "N": 97,
+   "a": 50,
+   "b": 30,
+   "c": 14
+  }
+ },
+ {
+  "id": "srf-venn-u038",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 5.69,
+  "c": 0.25,
+  "stem": "n(U) = 97, n(A) = 35, n(B) = 46, n(A ∩ B) = 9. Find n(A′ ∩ B′).",
+  "options": [
+   "72",
+   "16",
+   "88",
+   "25"
+  ],
+  "answerIndex": 3,
+  "solution": "By De Morgan’s law, A′ ∩ B′ = (A ∪ B)′, so n = 97 − (35 + 46 − 9) = 25.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "de-morgan"
+  ],
+  "check": {
+   "kind": "neither",
+   "N": 97,
+   "a": 35,
+   "b": 46,
+   "c": 9
+  }
+ },
+ {
+  "id": "srf-venn-u039",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 7.2,
+  "c": 0.25,
+  "stem": "n(A) = 27, n(B) = 23, n(C) = 28, n(A ∩ B) = 8, n(B ∩ C) = 10, n(C ∩ A) = 13 and n(A ∩ B ∩ C) = 5. Find n(A ∪ B ∪ C).",
+  "options": [
+   "47",
+   "52",
+   "57",
+   "78"
+  ],
+  "answerIndex": 1,
+  "solution": "n(A ∪ B ∪ C) = 27 + 23 + 28 − 8 − 10 − 13 + 5 = 52.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "three-sets"
+  ],
+  "check": {
+   "kind": "threeUnion",
+   "A": 27,
+   "B": 23,
+   "C": 28,
+   "AB": 8,
+   "BC": 10,
+   "CA": 13,
+   "ABC": 5
+  }
+ },
+ {
+  "id": "srf-venn-u040",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 8.01,
+  "c": 0.25,
+  "stem": "In a survey, 35 read paper A, 31 read paper B, 30 read paper C, 17 read A and B, 11 read B and C, 19 read C and A, and 7 read all three. How many read exactly one paper?",
+  "options": [
+   "49",
+   "56",
+   "2",
+   "23"
+  ],
+  "answerIndex": 3,
+  "solution": "Only A = 35 − 17 − 19 + 7 = 6, only B = 10, only C = 7. Exactly one = 23.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "three-sets"
+  ],
+  "check": {
+   "kind": "threeExactlyOne",
+   "A": 35,
+   "B": 31,
+   "C": 30,
+   "AB": 17,
+   "BC": 11,
+   "CA": 19,
+   "ABC": 7
+  }
+ },
+ {
+  "id": "srf-venn-u041",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 7.14,
+  "c": 0.25,
+  "stem": "n(A) = 20, n(B) = 32, n(C) = 39, n(A ∩ B) = 11, n(B ∩ C) = 21, n(C ∩ A) = 15 and n(A ∩ B ∩ C) = 9. Find n(A ∪ B ∪ C).",
+  "options": [
+   "44",
+   "53",
+   "91",
+   "62"
+  ],
+  "answerIndex": 1,
+  "solution": "n(A ∪ B ∪ C) = 20 + 32 + 39 − 11 − 21 − 15 + 9 = 53.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "three-sets"
+  ],
+  "check": {
+   "kind": "threeUnion",
+   "A": 20,
+   "B": 32,
+   "C": 39,
+   "AB": 11,
+   "BC": 21,
+   "CA": 15,
+   "ABC": 9
+  }
+ },
+ {
+  "id": "srf-venn-u042",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 7.96,
+  "c": 0.25,
+  "stem": "In a survey, 30 read paper A, 26 read paper B, 28 read paper C, 9 read A and B, 13 read B and C, 11 read C and A, and 2 read all three. How many read exactly one paper?",
+  "options": [
+   "18",
+   "51",
+   "53",
+   "24"
+  ],
+  "answerIndex": 3,
+  "solution": "Only A = 30 − 9 − 11 + 2 = 12, only B = 6, only C = 6. Exactly one = 24.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "three-sets"
+  ],
+  "check": {
+   "kind": "threeExactlyOne",
+   "A": 30,
+   "B": 26,
+   "C": 28,
+   "AB": 9,
+   "BC": 13,
+   "CA": 11,
+   "ABC": 2
+  }
+ },
+ {
+  "id": "srf-venn-u043",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 7.1,
+  "c": 0.25,
+  "stem": "n(A) = 29, n(B) = 33, n(C) = 37, n(A ∩ B) = 17, n(B ∩ C) = 23, n(C ∩ A) = 16 and n(A ∩ B ∩ C) = 12. Find n(A ∪ B ∪ C).",
+  "options": [
+   "99",
+   "43",
+   "67",
+   "55"
+  ],
+  "answerIndex": 3,
+  "solution": "n(A ∪ B ∪ C) = 29 + 33 + 37 − 17 − 23 − 16 + 12 = 55.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "three-sets"
+  ],
+  "check": {
+   "kind": "threeUnion",
+   "A": 29,
+   "B": 33,
+   "C": 37,
+   "AB": 17,
+   "BC": 23,
+   "CA": 16,
+   "ABC": 12
+  }
+ },
+ {
+  "id": "srf-venn-u044",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 7.96,
+  "c": 0.25,
+  "stem": "In a survey, 24 read paper A, 28 read paper B, 28 read paper C, 11 read A and B, 19 read B and C, 14 read C and A, and 7 read all three. How many read exactly one paper?",
+  "options": [
+   "−8",
+   "13",
+   "43",
+   "36"
+  ],
+  "answerIndex": 1,
+  "solution": "Only A = 24 − 11 − 14 + 7 = 6, only B = 5, only C = 2. Exactly one = 13.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "three-sets"
+  ],
+  "check": {
+   "kind": "threeExactlyOne",
+   "A": 24,
+   "B": 28,
+   "C": 28,
+   "AB": 11,
+   "BC": 19,
+   "CA": 14,
+   "ABC": 7
+  }
+ },
+ {
+  "id": "srf-venn-u045",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 7.1,
+  "c": 0.25,
+  "stem": "n(A) = 32, n(B) = 30, n(C) = 30, n(A ∩ B) = 16, n(B ∩ C) = 15, n(C ∩ A) = 11 and n(A ∩ B ∩ C) = 5. Find n(A ∪ B ∪ C).",
+  "options": [
+   "92",
+   "55",
+   "60",
+   "50"
+  ],
+  "answerIndex": 1,
+  "solution": "n(A ∪ B ∪ C) = 32 + 30 + 30 − 16 − 15 − 11 + 5 = 55.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "three-sets"
+  ],
+  "check": {
+   "kind": "threeUnion",
+   "A": 32,
+   "B": 30,
+   "C": 30,
+   "AB": 16,
+   "BC": 15,
+   "CA": 11,
+   "ABC": 5
+  }
+ },
+ {
+  "id": "srf-venn-u046",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 7.85,
+  "c": 0.25,
+  "stem": "In a survey, 24 read paper A, 39 read paper B, 30 read paper C, 18 read A and B, 17 read B and C, 10 read C and A, and 8 read all three. How many read exactly one paper?",
+  "options": [
+   "3",
+   "27",
+   "48",
+   "56"
+  ],
+  "answerIndex": 1,
+  "solution": "Only A = 24 − 18 − 10 + 8 = 4, only B = 12, only C = 11. Exactly one = 27.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "three-sets"
+  ],
+  "check": {
+   "kind": "threeExactlyOne",
+   "A": 24,
+   "B": 39,
+   "C": 30,
+   "AB": 18,
+   "BC": 17,
+   "CA": 10,
+   "ABC": 8
+  }
+ },
+ {
+  "id": "srf-venn-u047",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 7.03,
+  "c": 0.25,
+  "stem": "n(A) = 29, n(B) = 29, n(C) = 24, n(A ∩ B) = 15, n(B ∩ C) = 15, n(C ∩ A) = 12 and n(A ∩ B ∩ C) = 8. Find n(A ∪ B ∪ C).",
+  "options": [
+   "48",
+   "40",
+   "56",
+   "82"
+  ],
+  "answerIndex": 0,
+  "solution": "n(A ∪ B ∪ C) = 29 + 29 + 24 − 15 − 15 − 12 + 8 = 48.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "three-sets"
+  ],
+  "check": {
+   "kind": "threeUnion",
+   "A": 29,
+   "B": 29,
+   "C": 24,
+   "AB": 15,
+   "BC": 15,
+   "CA": 12,
+   "ABC": 8
+  }
+ },
+ {
+  "id": "srf-venn-u048",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 8.06,
+  "c": 0.25,
+  "stem": "In a survey, 21 read paper A, 30 read paper B, 33 read paper C, 13 read A and B, 15 read B and C, 13 read C and A, and 7 read all three. How many read exactly one paper?",
+  "options": [
+   "23",
+   "2",
+   "43",
+   "50"
+  ],
+  "answerIndex": 0,
+  "solution": "Only A = 21 − 13 − 13 + 7 = 2, only B = 9, only C = 12. Exactly one = 23.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "three-sets"
+  ],
+  "check": {
+   "kind": "threeExactlyOne",
+   "A": 21,
+   "B": 30,
+   "C": 33,
+   "AB": 13,
+   "BC": 15,
+   "CA": 13,
+   "ABC": 7
+  }
+ },
+ {
+  "id": "srf-venn-u049",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 7.16,
+  "c": 0.25,
+  "stem": "n(A) = 19, n(B) = 21, n(C) = 19, n(A ∩ B) = 12, n(B ∩ C) = 14, n(C ∩ A) = 12 and n(A ∩ B ∩ C) = 9. Find n(A ∪ B ∪ C).",
+  "options": [
+   "59",
+   "30",
+   "21",
+   "39"
+  ],
+  "answerIndex": 1,
+  "solution": "n(A ∪ B ∪ C) = 19 + 21 + 19 − 12 − 14 − 12 + 9 = 30.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "three-sets"
+  ],
+  "check": {
+   "kind": "threeUnion",
+   "A": 19,
+   "B": 21,
+   "C": 19,
+   "AB": 12,
+   "BC": 14,
+   "CA": 12,
+   "ABC": 9
+  }
+ },
+ {
+  "id": "srf-venn-u050",
+  "subTopicId": "venn",
+  "a": 1.7,
+  "b": 7.94,
+  "c": 0.25,
+  "stem": "In a survey, 31 read paper A, 22 read paper B, 31 read paper C, 7 read A and B, 15 read B and C, 16 read C and A, and 4 read all three. How many read exactly one paper?",
+  "options": [
+   "8",
+   "50",
+   "20",
+   "46"
+  ],
+  "answerIndex": 2,
+  "solution": "Only A = 31 − 7 − 16 + 4 = 12, only B = 4, only C = 4. Exactly one = 20.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "three-sets"
+  ],
+  "check": {
+   "kind": "threeExactlyOne",
+   "A": 31,
+   "B": 22,
+   "C": 31,
+   "AB": 7,
+   "BC": 15,
+   "CA": 16,
+   "ABC": 4
+  }
+ },
+ {
+  "id": "srf-power-u051",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 5.43,
+  "c": 0.25,
+  "stem": "A has 3 elements. How many proper, non-empty subsets does A have?",
+  "options": [
+   "6",
+   "7",
+   "5",
+   "8"
+  ],
+  "answerIndex": 0,
+  "solution": "All subsets 2^3 = 8, minus ∅ and A itself: 6.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "power-set"
+  ],
+  "check": {
+   "kind": "properNonEmpty",
+   "m": 3
+  }
+ },
+ {
+  "id": "srf-power-u052",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 4.84,
+  "c": 0.25,
+  "stem": "A has 6 elements. How many elements does its power set P(A) have?",
+  "options": [
+   "36",
+   "64",
+   "12",
+   "63"
+  ],
+  "answerIndex": 1,
+  "solution": "Each element is in or out of a subset: 2^6 = 64.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "power-set"
+  ],
+  "check": {
+   "kind": "subsets",
+   "m": 6
+  }
+ },
+ {
+  "id": "srf-power-u053",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 5.56,
+  "c": 0.25,
+  "stem": "A has 4 elements. How many proper, non-empty subsets does A have?",
+  "options": [
+   "15",
+   "16",
+   "8",
+   "14"
+  ],
+  "answerIndex": 3,
+  "solution": "All subsets 2^4 = 16, minus ∅ and A itself: 14.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "power-set"
+  ],
+  "check": {
+   "kind": "properNonEmpty",
+   "m": 4
+  }
+ },
+ {
+  "id": "srf-power-u054",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 4.85,
+  "c": 0.25,
+  "stem": "A has 4 elements. How many elements does its power set P(A) have?",
+  "options": [
+   "15",
+   "16",
+   "17",
+   "8"
+  ],
+  "answerIndex": 1,
+  "solution": "Each element is in or out of a subset: 2^4 = 16.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "power-set"
+  ],
+  "check": {
+   "kind": "subsets",
+   "m": 4
+  }
+ },
+ {
+  "id": "srf-power-u055",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 5.35,
+  "c": 0.25,
+  "stem": "A has 7 elements. How many proper, non-empty subsets does A have?",
+  "options": [
+   "127",
+   "128",
+   "126",
+   "14"
+  ],
+  "answerIndex": 2,
+  "solution": "All subsets 2^7 = 128, minus ∅ and A itself: 126.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "power-set"
+  ],
+  "check": {
+   "kind": "properNonEmpty",
+   "m": 7
+  }
+ },
+ {
+  "id": "srf-power-u056",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 4.81,
+  "c": 0.25,
+  "stem": "A has 7 elements. How many elements does its power set P(A) have?",
+  "options": [
+   "14",
+   "127",
+   "128",
+   "49"
+  ],
+  "answerIndex": 2,
+  "solution": "Each element is in or out of a subset: 2^7 = 128.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "power-set"
+  ],
+  "check": {
+   "kind": "subsets",
+   "m": 7
+  }
+ },
+ {
+  "id": "srf-power-u057",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 5.64,
+  "c": 0.25,
+  "stem": "A has 5 elements. How many proper, non-empty subsets does A have?",
+  "options": [
+   "10",
+   "32",
+   "31",
+   "30"
+  ],
+  "answerIndex": 3,
+  "solution": "All subsets 2^5 = 32, minus ∅ and A itself: 30.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "power-set"
+  ],
+  "check": {
+   "kind": "properNonEmpty",
+   "m": 5
+  }
+ },
+ {
+  "id": "srf-power-u058",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 4.93,
+  "c": 0.25,
+  "stem": "A has 8 elements. How many elements does its power set P(A) have?",
+  "options": [
+   "64",
+   "256",
+   "16",
+   "255"
+  ],
+  "answerIndex": 1,
+  "solution": "Each element is in or out of a subset: 2^8 = 256.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "power-set"
+  ],
+  "check": {
+   "kind": "subsets",
+   "m": 8
+  }
+ },
+ {
+  "id": "srf-power-u059",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 5.49,
+  "c": 0.25,
+  "stem": "A has 8 elements. How many proper, non-empty subsets does A have?",
+  "options": [
+   "256",
+   "16",
+   "254",
+   "255"
+  ],
+  "answerIndex": 2,
+  "solution": "All subsets 2^8 = 256, minus ∅ and A itself: 254.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "power-set"
+  ],
+  "check": {
+   "kind": "properNonEmpty",
+   "m": 8
+  }
+ },
+ {
+  "id": "srf-power-u060",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 4.81,
+  "c": 0.25,
+  "stem": "A has 3 elements. How many elements does its power set P(A) have?",
+  "options": [
+   "8",
+   "7",
+   "6",
+   "9"
+  ],
+  "answerIndex": 0,
+  "solution": "Each element is in or out of a subset: 2^3 = 8.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "power-set"
+  ],
+  "check": {
+   "kind": "subsets",
+   "m": 3
+  }
+ },
+ {
+  "id": "srf-power-u061",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 7.17,
+  "c": 0.25,
+  "stem": "n(A) = 11, n(B) = 11 and n(A ∩ B) = 6. Find n[(A × B) ∩ (B × A)].",
+  "options": [
+   "36",
+   "12",
+   "121",
+   "6"
+  ],
+  "answerIndex": 0,
+  "solution": "(A × B) ∩ (B × A) = (A ∩ B) × (A ∩ B), which has 6 × 6 = 36 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "cartesian"
+  ],
+  "check": {
+   "kind": "crossCommon",
+   "m": 11,
+   "n": 11,
+   "c": 6
+  }
+ },
+ {
+  "id": "srf-power-u062",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 6.45,
+  "c": 0.25,
+  "stem": "n(A) = 4 and n(B) = 3. How many subsets does A × B have?",
+  "options": [
+   "4096",
+   "144",
+   "128",
+   "12"
+  ],
+  "answerIndex": 0,
+  "solution": "n(A × B) = 4 × 3 = 12, so it has 2^12 = 4096 subsets.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "cartesian"
+  ],
+  "check": {
+   "kind": "relationsAB",
+   "m": 4,
+   "n": 3
+  }
+ },
+ {
+  "id": "srf-power-u063",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 7.14,
+  "c": 0.25,
+  "stem": "n(A) = 5, n(B) = 5 and n(A ∩ B) = 2. Find n[(A × B) ∩ (B × A)].",
+  "options": [
+   "25",
+   "2",
+   "5",
+   "4"
+  ],
+  "answerIndex": 3,
+  "solution": "(A × B) ∩ (B × A) = (A ∩ B) × (A ∩ B), which has 2 × 2 = 4 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "cartesian"
+  ],
+  "check": {
+   "kind": "crossCommon",
+   "m": 5,
+   "n": 5,
+   "c": 2
+  }
+ },
+ {
+  "id": "srf-power-u064",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 6.7,
+  "c": 0.25,
+  "stem": "n(A) = 2 and n(B) = 2. How many subsets does A × B have?",
+  "options": [
+   "15",
+   "16",
+   "4",
+   "17"
+  ],
+  "answerIndex": 1,
+  "solution": "n(A × B) = 2 × 2 = 4, so it has 2^4 = 16 subsets.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "cartesian"
+  ],
+  "check": {
+   "kind": "relationsAB",
+   "m": 2,
+   "n": 2
+  }
+ },
+ {
+  "id": "srf-power-u065",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 6.89,
+  "c": 0.25,
+  "stem": "n(A) = 7, n(B) = 7 and n(A ∩ B) = 2. Find n[(A × B) ∩ (B × A)].",
+  "options": [
+   "2",
+   "4",
+   "5",
+   "49"
+  ],
+  "answerIndex": 1,
+  "solution": "(A × B) ∩ (B × A) = (A ∩ B) × (A ∩ B), which has 2 × 2 = 4 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "cartesian"
+  ],
+  "check": {
+   "kind": "crossCommon",
+   "m": 7,
+   "n": 7,
+   "c": 2
+  }
+ },
+ {
+  "id": "srf-power-u066",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 6.33,
+  "c": 0.25,
+  "stem": "n(A) = 2 and n(B) = 3. How many subsets does A × B have?",
+  "options": [
+   "32",
+   "36",
+   "6",
+   "64"
+  ],
+  "answerIndex": 3,
+  "solution": "n(A × B) = 2 × 3 = 6, so it has 2^6 = 64 subsets.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "cartesian"
+  ],
+  "check": {
+   "kind": "relationsAB",
+   "m": 2,
+   "n": 3
+  }
+ },
+ {
+  "id": "srf-power-u067",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 6.85,
+  "c": 0.25,
+  "stem": "n(A) = 9, n(B) = 8 and n(A ∩ B) = 4. Find n[(A × B) ∩ (B × A)].",
+  "options": [
+   "72",
+   "16",
+   "8",
+   "4"
+  ],
+  "answerIndex": 1,
+  "solution": "(A × B) ∩ (B × A) = (A ∩ B) × (A ∩ B), which has 4 × 4 = 16 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "cartesian"
+  ],
+  "check": {
+   "kind": "crossCommon",
+   "m": 9,
+   "n": 8,
+   "c": 4
+  }
+ },
+ {
+  "id": "srf-power-u068",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 6.47,
+  "c": 0.25,
+  "stem": "n(A) = 4 and n(B) = 2. How many subsets does A × B have?",
+  "options": [
+   "64",
+   "257",
+   "8",
+   "256"
+  ],
+  "answerIndex": 3,
+  "solution": "n(A × B) = 4 × 2 = 8, so it has 2^8 = 256 subsets.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "cartesian"
+  ],
+  "check": {
+   "kind": "relationsAB",
+   "m": 4,
+   "n": 2
+  }
+ },
+ {
+  "id": "srf-power-u069",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 7.01,
+  "c": 0.25,
+  "stem": "n(A) = 6, n(B) = 6 and n(A ∩ B) = 3. Find n[(A × B) ∩ (B × A)].",
+  "options": [
+   "9",
+   "6",
+   "3",
+   "36"
+  ],
+  "answerIndex": 0,
+  "solution": "(A × B) ∩ (B × A) = (A ∩ B) × (A ∩ B), which has 3 × 3 = 9 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "cartesian"
+  ],
+  "check": {
+   "kind": "crossCommon",
+   "m": 6,
+   "n": 6,
+   "c": 3
+  }
+ },
+ {
+  "id": "srf-power-u070",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 6.98,
+  "c": 0.25,
+  "stem": "n(A) = 4, n(B) = 7 and n(A ∩ B) = 3. Find n[(A × B) ∩ (B × A)].",
+  "options": [
+   "6",
+   "9",
+   "3",
+   "28"
+  ],
+  "answerIndex": 1,
+  "solution": "(A × B) ∩ (B × A) = (A ∩ B) × (A ∩ B), which has 3 × 3 = 9 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "cartesian"
+  ],
+  "check": {
+   "kind": "crossCommon",
+   "m": 4,
+   "n": 7,
+   "c": 3
+  }
+ },
+ {
+  "id": "srf-power-u071",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 7.08,
+  "c": 0.25,
+  "stem": "n(A) = 9, n(B) = 8 and n(A ∩ B) = 5. Find n[(A × B) ∩ (B × A)].",
+  "options": [
+   "72",
+   "5",
+   "10",
+   "25"
+  ],
+  "answerIndex": 3,
+  "solution": "(A × B) ∩ (B × A) = (A ∩ B) × (A ∩ B), which has 5 × 5 = 25 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "cartesian"
+  ],
+  "check": {
+   "kind": "crossCommon",
+   "m": 9,
+   "n": 8,
+   "c": 5
+  }
+ },
+ {
+  "id": "srf-power-u072",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 7.02,
+  "c": 0.25,
+  "stem": "n(A) = 7, n(B) = 8 and n(A ∩ B) = 6. Find n[(A × B) ∩ (B × A)].",
+  "options": [
+   "36",
+   "6",
+   "12",
+   "56"
+  ],
+  "answerIndex": 0,
+  "solution": "(A × B) ∩ (B × A) = (A ∩ B) × (A ∩ B), which has 6 × 6 = 36 elements.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "cartesian"
+  ],
+  "check": {
+   "kind": "crossCommon",
+   "m": 7,
+   "n": 8,
+   "c": 6
+  }
+ },
+ {
+  "id": "srf-power-u073",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 8.06,
+  "c": 0.25,
+  "stem": "How many subsets of a set with 8 elements have at least 2 elements?",
+  "options": [
+   "248",
+   "255",
+   "247",
+   "254"
+  ],
+  "answerIndex": 2,
+  "solution": "All subsets 2^8 = 256, minus ∅ and the 8 single-element sets: 247.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting"
+  ],
+  "check": {
+   "kind": "atLeastTwo",
+   "m": 8
+  }
+ },
+ {
+  "id": "srf-power-u074",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 7.8,
+  "c": 0.25,
+  "stem": "How many subsets of {1, 2, …, 5} contain none of the numbers 1?",
+  "options": [
+   "31",
+   "15",
+   "30",
+   "16"
+  ],
+  "answerIndex": 3,
+  "solution": "Those 1 numbers are left out and the other 4 are free: 2^4 = 16.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting"
+  ],
+  "check": {
+   "kind": "avoidFirst",
+   "m": 5,
+   "t": 1
+  }
+ },
+ {
+  "id": "srf-power-u075",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 8,
+  "c": 0.25,
+  "stem": "How many subsets of a set with 5 elements have at least 2 elements?",
+  "options": [
+   "27",
+   "26",
+   "30",
+   "31"
+  ],
+  "answerIndex": 1,
+  "solution": "All subsets 2^5 = 32, minus ∅ and the 5 single-element sets: 26.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting"
+  ],
+  "check": {
+   "kind": "atLeastTwo",
+   "m": 5
+  }
+ },
+ {
+  "id": "srf-power-u076",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 8.03,
+  "c": 0.25,
+  "stem": "How many subsets of {1, 2, …, 7} contain none of the numbers 1, 2, 3?",
+  "options": [
+   "125",
+   "15",
+   "16",
+   "120"
+  ],
+  "answerIndex": 2,
+  "solution": "Those 3 numbers are left out and the other 4 are free: 2^4 = 16.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting"
+  ],
+  "check": {
+   "kind": "avoidFirst",
+   "m": 7,
+   "t": 3
+  }
+ },
+ {
+  "id": "srf-power-u077",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 8.15,
+  "c": 0.25,
+  "stem": "How many subsets of {1, 2, …, 9} contain none of the numbers 1, 2?",
+  "options": [
+   "127",
+   "128",
+   "508",
+   "510"
+  ],
+  "answerIndex": 1,
+  "solution": "Those 2 numbers are left out and the other 7 are free: 2^7 = 128.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting"
+  ],
+  "check": {
+   "kind": "avoidFirst",
+   "m": 9,
+   "t": 2
+  }
+ },
+ {
+  "id": "srf-power-u078",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 7.88,
+  "c": 0.25,
+  "stem": "How many subsets of a set with 6 elements have at least 2 elements?",
+  "options": [
+   "63",
+   "57",
+   "58",
+   "62"
+  ],
+  "answerIndex": 1,
+  "solution": "All subsets 2^6 = 64, minus ∅ and the 6 single-element sets: 57.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting"
+  ],
+  "check": {
+   "kind": "atLeastTwo",
+   "m": 6
+  }
+ },
+ {
+  "id": "srf-power-u079",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 8.19,
+  "c": 0.25,
+  "stem": "How many subsets of {1, 2, …, 7} contain none of the numbers 1, 2?",
+  "options": [
+   "126",
+   "31",
+   "124",
+   "32"
+  ],
+  "answerIndex": 3,
+  "solution": "Those 2 numbers are left out and the other 5 are free: 2^5 = 32.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting"
+  ],
+  "check": {
+   "kind": "avoidFirst",
+   "m": 7,
+   "t": 2
+  }
+ },
+ {
+  "id": "srf-power-u080",
+  "subTopicId": "power",
+  "a": 1.7,
+  "b": 8,
+  "c": 0.25,
+  "stem": "How many subsets of {1, 2, …, 6} contain none of the numbers 1?",
+  "options": [
+   "31",
+   "63",
+   "32",
+   "62"
+  ],
+  "answerIndex": 2,
+  "solution": "Those 1 numbers are left out and the other 5 are free: 2^5 = 32.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting"
+  ],
+  "check": {
+   "kind": "avoidFirst",
+   "m": 6,
+   "t": 1
+  }
+ },
+ {
+  "id": "srf-rel-u081",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 5.11,
+  "c": 0.25,
+  "stem": "A = {2, 3, 6, 8, 9} and R = {(a, b) : a, b ∈ A, b = a + 2}. How many elements does R have?",
+  "options": [
+   "3",
+   "5",
+   "1",
+   "2"
+  ],
+  "answerIndex": 2,
+  "solution": "The pairs are (6, 8): 1 in all.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "rule"
+  ],
+  "check": {
+   "kind": "shiftPairs",
+   "A": [
+    2,
+    3,
+    6,
+    8,
+    9
+   ],
+   "k": 2
+  }
+ },
+ {
+  "id": "srf-rel-u082",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 4.86,
+  "c": 0.25,
+  "stem": "n(A) = 3 and n(B) = 2. How many relations are there from A to B?",
+  "options": [
+   "64",
+   "36",
+   "32",
+   "6"
+  ],
+  "answerIndex": 0,
+  "solution": "A relation is a subset of A × B, which has 6 pairs: 2^6 = 64 relations.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-relations"
+  ],
+  "check": {
+   "kind": "relationsAB",
+   "m": 3,
+   "n": 2
+  }
+ },
+ {
+  "id": "srf-rel-u083",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 5.31,
+  "c": 0.25,
+  "stem": "A = {1, 3, 4, 5, 8, 9} and R = {(a, b) : a, b ∈ A, b = a + 3}. How many elements does R have?",
+  "options": [
+   "6",
+   "3",
+   "2",
+   "1"
+  ],
+  "answerIndex": 2,
+  "solution": "The pairs are (1, 4), (5, 8): 2 in all.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "rule"
+  ],
+  "check": {
+   "kind": "shiftPairs",
+   "A": [
+    1,
+    3,
+    4,
+    5,
+    8,
+    9
+   ],
+   "k": 3
+  }
+ },
+ {
+  "id": "srf-rel-u084",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 5.13,
+  "c": 0.25,
+  "stem": "n(A) = 2 and n(B) = 3. How many relations are there from A to B?",
+  "options": [
+   "64",
+   "32",
+   "36",
+   "6"
+  ],
+  "answerIndex": 0,
+  "solution": "A relation is a subset of A × B, which has 6 pairs: 2^6 = 64 relations.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-relations"
+  ],
+  "check": {
+   "kind": "relationsAB",
+   "m": 2,
+   "n": 3
+  }
+ },
+ {
+  "id": "srf-rel-u085",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 5.36,
+  "c": 0.25,
+  "stem": "A = {1, 5, 6, 9} and R = {(a, b) : a, b ∈ A, b = a + 2}. How many elements does R have?",
+  "options": [
+   "1",
+   "0",
+   "4",
+   "2"
+  ],
+  "answerIndex": 1,
+  "solution": "The pairs are none: 0 in all.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "rule"
+  ],
+  "check": {
+   "kind": "shiftPairs",
+   "A": [
+    1,
+    5,
+    6,
+    9
+   ],
+   "k": 2
+  }
+ },
+ {
+  "id": "srf-rel-u086",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 5.06,
+  "c": 0.25,
+  "stem": "n(A) = 3 and n(B) = 3. How many relations are there from A to B?",
+  "options": [
+   "9",
+   "512",
+   "81",
+   "64"
+  ],
+  "answerIndex": 1,
+  "solution": "A relation is a subset of A × B, which has 9 pairs: 2^9 = 512 relations.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-relations"
+  ],
+  "check": {
+   "kind": "relationsAB",
+   "m": 3,
+   "n": 3
+  }
+ },
+ {
+  "id": "srf-rel-u087",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 5.46,
+  "c": 0.25,
+  "stem": "A = {2, 3, 6, 7, 8, 9} and R = {(a, b) : a, b ∈ A, b = a + 1}. How many elements does R have?",
+  "options": [
+   "6",
+   "5",
+   "3",
+   "4"
+  ],
+  "answerIndex": 3,
+  "solution": "The pairs are (2, 3), (6, 7), (7, 8), (8, 9): 4 in all.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "rule"
+  ],
+  "check": {
+   "kind": "shiftPairs",
+   "A": [
+    2,
+    3,
+    6,
+    7,
+    8,
+    9
+   ],
+   "k": 1
+  }
+ },
+ {
+  "id": "srf-rel-u088",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 4.88,
+  "c": 0.25,
+  "stem": "n(A) = 2 and n(B) = 2. How many relations are there from A to B?",
+  "options": [
+   "4",
+   "16",
+   "15",
+   "17"
+  ],
+  "answerIndex": 1,
+  "solution": "A relation is a subset of A × B, which has 4 pairs: 2^4 = 16 relations.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-relations"
+  ],
+  "check": {
+   "kind": "relationsAB",
+   "m": 2,
+   "n": 2
+  }
+ },
+ {
+  "id": "srf-rel-u089",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 5.17,
+  "c": 0.25,
+  "stem": "A = {1, 2, 3, 4, 8, 9} and R = {(a, b) : a, b ∈ A, b = a + 2}. How many elements does R have?",
+  "options": [
+   "6",
+   "4",
+   "3",
+   "2"
+  ],
+  "answerIndex": 3,
+  "solution": "The pairs are (1, 3), (2, 4): 2 in all.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "rule"
+  ],
+  "check": {
+   "kind": "shiftPairs",
+   "A": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    9
+   ],
+   "k": 2
+  }
+ },
+ {
+  "id": "srf-rel-u090",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 5.26,
+  "c": 0.25,
+  "stem": "A = {2, 4, 5, 6, 7, 8} and R = {(a, b) : a, b ∈ A, b = a + 1}. How many elements does R have?",
+  "options": [
+   "5",
+   "3",
+   "4",
+   "6"
+  ],
+  "answerIndex": 2,
+  "solution": "The pairs are (4, 5), (5, 6), (6, 7), (7, 8): 4 in all.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "rule"
+  ],
+  "check": {
+   "kind": "shiftPairs",
+   "A": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "k": 1
+  }
+ },
+ {
+  "id": "srf-rel-u091",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 5.37,
+  "c": 0.25,
+  "stem": "A = {2, 3, 4, 5, 7, 8} and R = {(a, b) : a, b ∈ A, b = a + 3}. How many elements does R have?",
+  "options": [
+   "6",
+   "3",
+   "4",
+   "2"
+  ],
+  "answerIndex": 1,
+  "solution": "The pairs are (2, 5), (4, 7), (5, 8): 3 in all.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "rule"
+  ],
+  "check": {
+   "kind": "shiftPairs",
+   "A": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "k": 3
+  }
+ },
+ {
+  "id": "srf-rel-u092",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 5.38,
+  "c": 0.25,
+  "stem": "A = {2, 3, 5, 6, 7, 8} and R = {(a, b) : a, b ∈ A, b = a + 2}. How many elements does R have?",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "3"
+  ],
+  "answerIndex": 3,
+  "solution": "The pairs are (3, 5), (5, 7), (6, 8): 3 in all.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "rule"
+  ],
+  "check": {
+   "kind": "shiftPairs",
+   "A": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "k": 2
+  }
+ },
+ {
+  "id": "srf-rel-u093",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 5.48,
+  "c": 0.25,
+  "stem": "A = {1, 2, 3, 4, 8} and R = {(a, b) : a, b ∈ A, b = a + 3}. How many elements does R have?",
+  "options": [
+   "5",
+   "1",
+   "2",
+   "0"
+  ],
+  "answerIndex": 1,
+  "solution": "The pairs are (1, 4): 1 in all.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "rule"
+  ],
+  "check": {
+   "kind": "shiftPairs",
+   "A": [
+    1,
+    2,
+    3,
+    4,
+    8
+   ],
+   "k": 3
+  }
+ },
+ {
+  "id": "srf-rel-u094",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 6.33,
+  "c": 0.25,
+  "stem": "On A = {1, 2, …, 6}, R = {(a, b) : a + b = 7}. How many ordered pairs are in R?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "3"
+  ],
+  "answerIndex": 1,
+  "solution": "a can be any value with 1 ≤ 7 − a ≤ 6, that is 1 ≤ a ≤ 6: 6 pairs.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "rule"
+  ],
+  "check": {
+   "kind": "sumPairs",
+   "m": 6,
+   "s": 7
+  }
+ },
+ {
+  "id": "srf-rel-u095",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 6.56,
+  "c": 0.25,
+  "stem": "On A = {1, 2, …, 6}, R = {(a, b) : a divides b}. How many ordered pairs are in R?",
+  "options": [
+   "8",
+   "21",
+   "6",
+   "14"
+  ],
+  "answerIndex": 3,
+  "solution": "For each a, count the multiples of a up to 6: 6 + 3 + 2 + 1 + 1 + 1 = 14.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "rule"
+  ],
+  "check": {
+   "kind": "dividesPairs",
+   "m": 6
+  }
+ },
+ {
+  "id": "srf-rel-u096",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 6.45,
+  "c": 0.25,
+  "stem": "On A = {1, 2, …, 7}, R = {(a, b) : a + b = 11}. How many ordered pairs are in R?",
+  "options": [
+   "2",
+   "7",
+   "4",
+   "10"
+  ],
+  "answerIndex": 2,
+  "solution": "a can be any value with 1 ≤ 11 − a ≤ 7, that is 4 ≤ a ≤ 7: 4 pairs.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "rule"
+  ],
+  "check": {
+   "kind": "sumPairs",
+   "m": 7,
+   "s": 11
+  }
+ },
+ {
+  "id": "srf-rel-u097",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 6.5,
+  "c": 0.25,
+  "stem": "On A = {1, 2, …, 8}, R = {(a, b) : a divides b}. How many ordered pairs are in R?",
+  "options": [
+   "12",
+   "36",
+   "8",
+   "20"
+  ],
+  "answerIndex": 3,
+  "solution": "For each a, count the multiples of a up to 8: 8 + 4 + 2 + 2 + 1 + 1 + 1 + 1 = 20.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "rule"
+  ],
+  "check": {
+   "kind": "dividesPairs",
+   "m": 8
+  }
+ },
+ {
+  "id": "srf-rel-u098",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 6.36,
+  "c": 0.25,
+  "stem": "On A = {1, 2, …, 9}, R = {(a, b) : a divides b}. How many ordered pairs are in R?",
+  "options": [
+   "23",
+   "14",
+   "45",
+   "9"
+  ],
+  "answerIndex": 0,
+  "solution": "For each a, count the multiples of a up to 9: 9 + 4 + 3 + 2 + 1 + 1 + 1 + 1 + 1 = 23.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "rule"
+  ],
+  "check": {
+   "kind": "dividesPairs",
+   "m": 9
+  }
+ },
+ {
+  "id": "srf-rel-u099",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 6.37,
+  "c": 0.25,
+  "stem": "On A = {1, 2, …, 8}, R = {(a, b) : a + b = 11}. How many ordered pairs are in R?",
+  "options": [
+   "10",
+   "8",
+   "6",
+   "3"
+  ],
+  "answerIndex": 2,
+  "solution": "a can be any value with 1 ≤ 11 − a ≤ 8, that is 3 ≤ a ≤ 8: 6 pairs.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "rule"
+  ],
+  "check": {
+   "kind": "sumPairs",
+   "m": 8,
+   "s": 11
+  }
+ },
+ {
+  "id": "srf-rel-u100",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 6.63,
+  "c": 0.25,
+  "stem": "On A = {1, 2, …, 12}, R = {(a, b) : a divides b}. How many ordered pairs are in R?",
+  "options": [
+   "78",
+   "35",
+   "23",
+   "12"
+  ],
+  "answerIndex": 1,
+  "solution": "For each a, count the multiples of a up to 12: 12 + 6 + 4 + 3 + 2 + 2 + 1 + 1 + 1 + 1 + 1 + 1 = 35.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "rule"
+  ],
+  "check": {
+   "kind": "dividesPairs",
+   "m": 12
+  }
+ },
+ {
+  "id": "srf-rel-u101",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 6.4,
+  "c": 0.25,
+  "stem": "On A = {1, 2, …, 12}, R = {(a, b) : a + b = 14}. How many ordered pairs are in R?",
+  "options": [
+   "11",
+   "13",
+   "12",
+   "5"
+  ],
+  "answerIndex": 0,
+  "solution": "a can be any value with 1 ≤ 14 − a ≤ 12, that is 2 ≤ a ≤ 12: 11 pairs.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "rule"
+  ],
+  "check": {
+   "kind": "sumPairs",
+   "m": 12,
+   "s": 14
+  }
+ },
+ {
+  "id": "srf-rel-u102",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 6.7,
+  "c": 0.25,
+  "stem": "On A = {1, 2, …, 10}, R = {(a, b) : a divides b}. How many ordered pairs are in R?",
+  "options": [
+   "27",
+   "55",
+   "17",
+   "10"
+  ],
+  "answerIndex": 0,
+  "solution": "For each a, count the multiples of a up to 10: 10 + 5 + 3 + 2 + 2 + 1 + 1 + 1 + 1 + 1 = 27.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "rule"
+  ],
+  "check": {
+   "kind": "dividesPairs",
+   "m": 10
+  }
+ },
+ {
+  "id": "srf-rel-u103",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 6.85,
+  "c": 0.25,
+  "stem": "How many relations are there on a set with 2 elements?",
+  "options": [
+   "16",
+   "15",
+   "17",
+   "4"
+  ],
+  "answerIndex": 0,
+  "solution": "A × A has 2² = 4 pairs and any subset is a relation: 2^4 = 16.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-relations"
+  ],
+  "check": {
+   "kind": "relationsOn",
+   "m": 2
+  }
+ },
+ {
+  "id": "srf-rel-u104",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 7.89,
+  "c": 0.25,
+  "stem": "n(A) = 3 and n(B) = 2. How many relations from A to B contain exactly 2 ordered pairs?",
+  "options": [
+   "36",
+   "6",
+   "64",
+   "15"
+  ],
+  "answerIndex": 3,
+  "solution": "A × B has 6 pairs; choose any 2 of them: 6C2 = 15.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-relations"
+  ],
+  "check": {
+   "kind": "relationsExactly",
+   "m": 3,
+   "n": 2,
+   "t": 2
+  }
+ },
+ {
+  "id": "srf-rel-u105",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 7.02,
+  "c": 0.25,
+  "stem": "How many relations are there on a set with 4 elements?",
+  "options": [
+   "256",
+   "65536",
+   "65537",
+   "16"
+  ],
+  "answerIndex": 1,
+  "solution": "A × A has 4² = 16 pairs and any subset is a relation: 2^16 = 65536.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-relations"
+  ],
+  "check": {
+   "kind": "relationsOn",
+   "m": 4
+  }
+ },
+ {
+  "id": "srf-rel-u106",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 8.19,
+  "c": 0.25,
+  "stem": "n(A) = 3 and n(B) = 2. How many relations from A to B contain exactly 3 ordered pairs?",
+  "options": [
+   "64",
+   "216",
+   "15",
+   "20"
+  ],
+  "answerIndex": 3,
+  "solution": "A × B has 6 pairs; choose any 3 of them: 6C3 = 20.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-relations"
+  ],
+  "check": {
+   "kind": "relationsExactly",
+   "m": 3,
+   "n": 2,
+   "t": 3
+  }
+ },
+ {
+  "id": "srf-rel-u107",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 7.14,
+  "c": 0.25,
+  "stem": "How many relations are there on a set with 3 elements?",
+  "options": [
+   "9",
+   "8",
+   "64",
+   "512"
+  ],
+  "answerIndex": 3,
+  "solution": "A × A has 3² = 9 pairs and any subset is a relation: 2^9 = 512.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-relations"
+  ],
+  "check": {
+   "kind": "relationsOn",
+   "m": 3
+  }
+ },
+ {
+  "id": "srf-rel-u108",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 8.16,
+  "c": 0.25,
+  "stem": "n(A) = 2 and n(B) = 3. How many relations from A to B contain exactly 3 ordered pairs?",
+  "options": [
+   "20",
+   "64",
+   "15",
+   "216"
+  ],
+  "answerIndex": 0,
+  "solution": "A × B has 6 pairs; choose any 3 of them: 6C3 = 20.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-relations"
+  ],
+  "check": {
+   "kind": "relationsExactly",
+   "m": 2,
+   "n": 3,
+   "t": 3
+  }
+ },
+ {
+  "id": "srf-rel-u109",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 8.11,
+  "c": 0.25,
+  "stem": "n(A) = 3 and n(B) = 4. How many relations from A to B contain exactly 3 ordered pairs?",
+  "options": [
+   "66",
+   "220",
+   "1728",
+   "4096"
+  ],
+  "answerIndex": 1,
+  "solution": "A × B has 12 pairs; choose any 3 of them: 12C3 = 220.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-relations"
+  ],
+  "check": {
+   "kind": "relationsExactly",
+   "m": 3,
+   "n": 4,
+   "t": 3
+  }
+ },
+ {
+  "id": "srf-rel-u110",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 8.09,
+  "c": 0.25,
+  "stem": "n(A) = 2 and n(B) = 4. How many relations from A to B contain exactly 3 ordered pairs?",
+  "options": [
+   "512",
+   "28",
+   "56",
+   "256"
+  ],
+  "answerIndex": 2,
+  "solution": "A × B has 8 pairs; choose any 3 of them: 8C3 = 56.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-relations"
+  ],
+  "check": {
+   "kind": "relationsExactly",
+   "m": 2,
+   "n": 4,
+   "t": 3
+  }
+ },
+ {
+  "id": "srf-rel-u111",
+  "subTopicId": "rel",
+  "a": 1.7,
+  "b": 7.99,
+  "c": 0.25,
+  "stem": "n(A) = 2 and n(B) = 2. How many relations from A to B contain exactly 3 ordered pairs?",
+  "options": [
+   "6",
+   "16",
+   "4",
+   "64"
+  ],
+  "answerIndex": 2,
+  "solution": "A × B has 4 pairs; choose any 3 of them: 4C3 = 4.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-relations"
+  ],
+  "check": {
+   "kind": "relationsExactly",
+   "m": 2,
+   "n": 2,
+   "t": 3
+  }
+ },
+ {
+  "id": "srf-types-u112",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 6.3,
+  "c": 0.25,
+  "stem": "How many reflexive relations are there on a set with 2 elements?",
+  "options": [
+   "5",
+   "4",
+   "16",
+   "8"
+  ],
+  "answerIndex": 1,
+  "solution": "The 2 pairs (a, a) must be in; the other 2 pairs are free: 2^2 = 4.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "reflexive"
+  ],
+  "check": {
+   "kind": "reflexive",
+   "m": 2
+  }
+ },
+ {
+  "id": "srf-types-u113",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 6.27,
+  "c": 0.25,
+  "stem": "How many reflexive relations are there on a set with 3 elements?",
+  "options": [
+   "8",
+   "64",
+   "65",
+   "512"
+  ],
+  "answerIndex": 1,
+  "solution": "The 3 pairs (a, a) must be in; the other 6 pairs are free: 2^6 = 64.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "reflexive"
+  ],
+  "check": {
+   "kind": "reflexive",
+   "m": 3
+  }
+ },
+ {
+  "id": "srf-types-u114",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 6.38,
+  "c": 0.25,
+  "stem": "How many reflexive relations are there on a set with 4 elements?",
+  "options": [
+   "4096",
+   "1024",
+   "65536",
+   "16"
+  ],
+  "answerIndex": 0,
+  "solution": "The 4 pairs (a, a) must be in; the other 12 pairs are free: 2^12 = 4096.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "reflexive"
+  ],
+  "check": {
+   "kind": "reflexive",
+   "m": 4
+  }
+ },
+ {
+  "id": "srf-types-u115",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 6.93,
+  "c": 0.25,
+  "stem": "How many symmetric relations are there on a set with 2 elements?",
+  "options": [
+   "4",
+   "2",
+   "16",
+   "8"
+  ],
+  "answerIndex": 3,
+  "solution": "Choose each of the 2 diagonal pairs and each of the 1 unordered pairs {a, b}: 2^3 = 8.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "symmetric"
+  ],
+  "check": {
+   "kind": "symmetric",
+   "m": 2
+  }
+ },
+ {
+  "id": "srf-types-u116",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 6.82,
+  "c": 0.25,
+  "stem": "How many symmetric relations are there on a set with 3 elements?",
+  "options": [
+   "8",
+   "65",
+   "512",
+   "64"
+  ],
+  "answerIndex": 3,
+  "solution": "Choose each of the 3 diagonal pairs and each of the 3 unordered pairs {a, b}: 2^6 = 64.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "symmetric"
+  ],
+  "check": {
+   "kind": "symmetric",
+   "m": 3
+  }
+ },
+ {
+  "id": "srf-types-u117",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 7,
+  "c": 0.25,
+  "stem": "How many symmetric relations are there on a set with 4 elements?",
+  "options": [
+   "4096",
+   "65536",
+   "64",
+   "1024"
+  ],
+  "answerIndex": 3,
+  "solution": "Choose each of the 4 diagonal pairs and each of the 6 unordered pairs {a, b}: 2^10 = 1024.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "symmetric"
+  ],
+  "check": {
+   "kind": "symmetric",
+   "m": 4
+  }
+ },
+ {
+  "id": "srf-types-u118",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 7.45,
+  "c": 0.25,
+  "stem": "How many relations on a set with 2 elements are both reflexive and symmetric?",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "8"
+  ],
+  "answerIndex": 1,
+  "solution": "Diagonal pairs are forced; each of the 1 unordered pairs {a, b} is in or out: 2^1 = 2.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "reflexive",
+   "symmetric"
+  ],
+  "check": {
+   "kind": "reflSym",
+   "m": 2
+  }
+ },
+ {
+  "id": "srf-types-u119",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 7.68,
+  "c": 0.25,
+  "stem": "How many relations on a set with 3 elements are both reflexive and symmetric?",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "64"
+  ],
+  "answerIndex": 1,
+  "solution": "Diagonal pairs are forced; each of the 3 unordered pairs {a, b} is in or out: 2^3 = 8.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "reflexive",
+   "symmetric"
+  ],
+  "check": {
+   "kind": "reflSym",
+   "m": 3
+  }
+ },
+ {
+  "id": "srf-types-u120",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 7.54,
+  "c": 0.25,
+  "stem": "How many relations on a set with 4 elements are both reflexive and symmetric?",
+  "options": [
+   "64",
+   "4096",
+   "1024",
+   "16"
+  ],
+  "answerIndex": 0,
+  "solution": "Diagonal pairs are forced; each of the 6 unordered pairs {a, b} is in or out: 2^6 = 64.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "reflexive",
+   "symmetric"
+  ],
+  "check": {
+   "kind": "reflSym",
+   "m": 4
+  }
+ },
+ {
+  "id": "srf-types-u121",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.25,
+  "c": 0.25,
+  "stem": "How many equivalence relations are there on a set with 3 elements?",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "8"
+  ],
+  "answerIndex": 1,
+  "solution": "Each equivalence relation is a partition of the set into classes. A set of 3 elements has 5 partitions.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "equivalences",
+   "m": 3
+  }
+ },
+ {
+  "id": "srf-types-u122",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.13,
+  "c": 0.25,
+  "stem": "How many equivalence relations are there on a set with 4 elements?",
+  "options": [
+   "16",
+   "15",
+   "24",
+   "14"
+  ],
+  "answerIndex": 1,
+  "solution": "Each equivalence relation is a partition of the set into classes. A set of 4 elements has 15 partitions.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "equivalences",
+   "m": 4
+  }
+ },
+ {
+  "id": "srf-types-u123",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.1,
+  "c": 0.25,
+  "stem": "How many equivalence relations are there on a set with 5 elements?",
+  "options": [
+   "120",
+   "52",
+   "32",
+   "53"
+  ],
+  "answerIndex": 1,
+  "solution": "Each equivalence relation is a partition of the set into classes. A set of 5 elements has 52 partitions.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "equivalences",
+   "m": 5
+  }
+ },
+ {
+  "id": "srf-types-u124",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.88,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 4}. How many ordered pairs are in the smallest equivalence relation on A containing (3, 1) and (1, 4)?",
+  "options": [
+   "6",
+   "10",
+   "12",
+   "8"
+  ],
+  "answerIndex": 1,
+  "solution": "Those pairs join elements into classes of sizes 3, 1. Each class of size s gives s² pairs: total 10.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 4,
+   "pairs": [
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     4
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u125",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.85,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 5}. How many ordered pairs are in the smallest equivalence relation on A containing (5, 2) and (4, 5)?",
+  "options": [
+   "11",
+   "9",
+   "13",
+   "7"
+  ],
+  "answerIndex": 0,
+  "solution": "Those pairs join elements into classes of sizes 3, 1, 1. Each class of size s gives s² pairs: total 11.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 5,
+   "pairs": [
+    [
+     5,
+     2
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u126",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.96,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 5}. How many ordered pairs are in the smallest equivalence relation on A containing (5, 4) and (2, 4)?",
+  "options": [
+   "9",
+   "11",
+   "13",
+   "7"
+  ],
+  "answerIndex": 1,
+  "solution": "Those pairs join elements into classes of sizes 3, 1, 1. Each class of size s gives s² pairs: total 11.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 5,
+   "pairs": [
+    [
+     5,
+     4
+    ],
+    [
+     2,
+     4
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u127",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.85,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 4}. How many ordered pairs are in the smallest equivalence relation on A containing (3, 1) and (2, 4)?",
+  "options": [
+   "9",
+   "10",
+   "6",
+   "8"
+  ],
+  "answerIndex": 3,
+  "solution": "Those pairs join elements into classes of sizes 2, 2. Each class of size s gives s² pairs: total 8.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 4,
+   "pairs": [
+    [
+     3,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u128",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.95,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 6}. How many ordered pairs are in the smallest equivalence relation on A containing (2, 5) and (3, 6) and (6, 2)?",
+  "options": [
+   "9",
+   "20",
+   "18",
+   "12"
+  ],
+  "answerIndex": 2,
+  "solution": "Those pairs join elements into classes of sizes 4, 1, 1. Each class of size s gives s² pairs: total 18.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 6,
+   "pairs": [
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     6,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u129",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.79,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 4}. How many ordered pairs are in the smallest equivalence relation on A containing (3, 2) and (3, 1) and (4, 3)?",
+  "options": [
+   "16",
+   "7",
+   "18",
+   "10"
+  ],
+  "answerIndex": 0,
+  "solution": "Those pairs join elements into classes of sizes 4. Each class of size s gives s² pairs: total 16.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 4,
+   "pairs": [
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     3
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u130",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.98,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 4}. How many ordered pairs are in the smallest equivalence relation on A containing (3, 2) and (4, 3) and (1, 2)?",
+  "options": [
+   "7",
+   "10",
+   "18",
+   "16"
+  ],
+  "answerIndex": 3,
+  "solution": "Those pairs join elements into classes of sizes 4. Each class of size s gives s² pairs: total 16.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 4,
+   "pairs": [
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u131",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.61,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 6}. How many ordered pairs are in the smallest equivalence relation on A containing (3, 2) and (3, 5) and (1, 2)?",
+  "options": [
+   "9",
+   "20",
+   "12",
+   "18"
+  ],
+  "answerIndex": 3,
+  "solution": "Those pairs join elements into classes of sizes 4, 1, 1. Each class of size s gives s² pairs: total 18.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 6,
+   "pairs": [
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u132",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.7,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 5}. How many ordered pairs are in the smallest equivalence relation on A containing (4, 2) and (4, 5)?",
+  "options": [
+   "11",
+   "9",
+   "13",
+   "7"
+  ],
+  "answerIndex": 0,
+  "solution": "Those pairs join elements into classes of sizes 3, 1, 1. Each class of size s gives s² pairs: total 11.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 5,
+   "pairs": [
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u133",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.91,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 4}. How many ordered pairs are in the smallest equivalence relation on A containing (2, 1) and (4, 1) and (3, 4)?",
+  "options": [
+   "7",
+   "10",
+   "16",
+   "18"
+  ],
+  "answerIndex": 2,
+  "solution": "Those pairs join elements into classes of sizes 4. Each class of size s gives s² pairs: total 16.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 4,
+   "pairs": [
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u134",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.63,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 6}. How many ordered pairs are in the smallest equivalence relation on A containing (3, 2) and (5, 6)?",
+  "options": [
+   "11",
+   "12",
+   "8",
+   "10"
+  ],
+  "answerIndex": 3,
+  "solution": "Those pairs join elements into classes of sizes 2, 2, 1, 1. Each class of size s gives s² pairs: total 10.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 6,
+   "pairs": [
+    [
+     3,
+     2
+    ],
+    [
+     5,
+     6
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u135",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.7,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 6}. How many ordered pairs are in the smallest equivalence relation on A containing (2, 4) and (5, 3)?",
+  "options": [
+   "12",
+   "11",
+   "10",
+   "8"
+  ],
+  "answerIndex": 2,
+  "solution": "Those pairs join elements into classes of sizes 2, 2, 1, 1. Each class of size s gives s² pairs: total 10.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 6,
+   "pairs": [
+    [
+     2,
+     4
+    ],
+    [
+     5,
+     3
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u136",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.78,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 4}. How many ordered pairs are in the smallest equivalence relation on A containing (3, 4) and (2, 4)?",
+  "options": [
+   "12",
+   "6",
+   "10",
+   "8"
+  ],
+  "answerIndex": 2,
+  "solution": "Those pairs join elements into classes of sizes 3, 1. Each class of size s gives s² pairs: total 10.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 4,
+   "pairs": [
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     4
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u137",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.97,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 4}. How many ordered pairs are in the smallest equivalence relation on A containing (3, 2) and (4, 2)?",
+  "options": [
+   "12",
+   "8",
+   "6",
+   "10"
+  ],
+  "answerIndex": 3,
+  "solution": "Those pairs join elements into classes of sizes 3, 1. Each class of size s gives s² pairs: total 10.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 4,
+   "pairs": [
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u138",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.92,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 6}. How many ordered pairs are in the smallest equivalence relation on A containing (3, 1) and (6, 5) and (2, 1)?",
+  "options": [
+   "12",
+   "14",
+   "9",
+   "16"
+  ],
+  "answerIndex": 1,
+  "solution": "Those pairs join elements into classes of sizes 3, 2, 1. Each class of size s gives s² pairs: total 14.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 6,
+   "pairs": [
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     2,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u139",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.85,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 6}. How many ordered pairs are in the smallest equivalence relation on A containing (6, 5) and (5, 4) and (4, 1)?",
+  "options": [
+   "9",
+   "12",
+   "18",
+   "20"
+  ],
+  "answerIndex": 2,
+  "solution": "Those pairs join elements into classes of sizes 4, 1, 1. Each class of size s gives s² pairs: total 18.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 6,
+   "pairs": [
+    [
+     6,
+     5
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     4,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u140",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.68,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 4}. How many ordered pairs are in the smallest equivalence relation on A containing (3, 2) and (4, 1) and (2, 1)?",
+  "options": [
+   "18",
+   "10",
+   "7",
+   "16"
+  ],
+  "answerIndex": 3,
+  "solution": "Those pairs join elements into classes of sizes 4. Each class of size s gives s² pairs: total 16.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 4,
+   "pairs": [
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u141",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.91,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 6}. How many ordered pairs are in the smallest equivalence relation on A containing (5, 3) and (6, 4)?",
+  "options": [
+   "8",
+   "11",
+   "10",
+   "12"
+  ],
+  "answerIndex": 2,
+  "solution": "Those pairs join elements into classes of sizes 2, 2, 1, 1. Each class of size s gives s² pairs: total 10.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 6,
+   "pairs": [
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     4
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u142",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.82,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 4}. How many ordered pairs are in the smallest equivalence relation on A containing (2, 3) and (4, 2)?",
+  "options": [
+   "8",
+   "10",
+   "6",
+   "12"
+  ],
+  "answerIndex": 1,
+  "solution": "Those pairs join elements into classes of sizes 3, 1. Each class of size s gives s² pairs: total 10.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 4,
+   "pairs": [
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u143",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.74,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 5}. How many ordered pairs are in the smallest equivalence relation on A containing (1, 3) and (4, 1) and (4, 2)?",
+  "options": [
+   "17",
+   "8",
+   "19",
+   "11"
+  ],
+  "answerIndex": 0,
+  "solution": "Those pairs join elements into classes of sizes 4, 1. Each class of size s gives s² pairs: total 17.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 5,
+   "pairs": [
+    [
+     1,
+     3
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u144",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.78,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 6}. How many ordered pairs are in the smallest equivalence relation on A containing (2, 4) and (2, 6)?",
+  "options": [
+   "12",
+   "14",
+   "10",
+   "8"
+  ],
+  "answerIndex": 0,
+  "solution": "Those pairs join elements into classes of sizes 3, 1, 1, 1. Each class of size s gives s² pairs: total 12.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 6,
+   "pairs": [
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     6
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u145",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.61,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 4}. How many ordered pairs are in the smallest equivalence relation on A containing (4, 2) and (1, 2) and (3, 2)?",
+  "options": [
+   "16",
+   "7",
+   "18",
+   "10"
+  ],
+  "answerIndex": 0,
+  "solution": "Those pairs join elements into classes of sizes 4. Each class of size s gives s² pairs: total 16.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 4,
+   "pairs": [
+    [
+     4,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-types-u146",
+  "subTopicId": "types",
+  "a": 1.7,
+  "b": 8.89,
+  "c": 0.25,
+  "stem": "A = {1, 2, …, 6}. How many ordered pairs are in the smallest equivalence relation on A containing (5, 4) and (4, 3)?",
+  "options": [
+   "10",
+   "12",
+   "8",
+   "14"
+  ],
+  "answerIndex": 1,
+  "solution": "Those pairs join elements into classes of sizes 3, 1, 1, 1. Each class of size s gives s² pairs: total 12.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "equivalence"
+  ],
+  "check": {
+   "kind": "eqClosure",
+   "m": 6,
+   "pairs": [
+    [
+     5,
+     4
+    ],
+    [
+     4,
+     3
+    ]
+   ]
+  }
+ },
+ {
+  "id": "srf-fun-u147",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 5.14,
+  "c": 0.25,
+  "stem": "f(x) = ax + b, with f(1) = 7 and f(2) = 13. Find f(3).",
+  "options": [
+   "21",
+   "17",
+   "18",
+   "19"
+  ],
+  "answerIndex": 3,
+  "solution": "a = f(2) − f(1) = 6 and b = f(1) − a = 1, so f(3) = 6(3) + 1 = 19.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "values"
+  ],
+  "check": {
+   "kind": "linearValue",
+   "u": 7,
+   "v": 13,
+   "k": 3
+  }
+ },
+ {
+  "id": "srf-fun-u148",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 5.24,
+  "c": 0.25,
+  "stem": "f(x) = ax + b, with f(1) = 12 and f(2) = 15. Find f(8).",
+  "options": [
+   "33",
+   "15",
+   "24",
+   "96"
+  ],
+  "answerIndex": 0,
+  "solution": "a = f(2) − f(1) = 3 and b = f(1) − a = 9, so f(8) = 3(8) + 9 = 33.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "values"
+  ],
+  "check": {
+   "kind": "linearValue",
+   "u": 12,
+   "v": 15,
+   "k": 8
+  }
+ },
+ {
+  "id": "srf-fun-u149",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 5.38,
+  "c": 0.25,
+  "stem": "f(x) = ax + b, with f(1) = 2 and f(2) = 1. Find f(8).",
+  "options": [
+   "−11",
+   "16",
+   "−5",
+   "−8"
+  ],
+  "answerIndex": 2,
+  "solution": "a = f(2) − f(1) = −1 and b = f(1) − a = 3, so f(8) = −1(8) + 3 = −5.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "values"
+  ],
+  "check": {
+   "kind": "linearValue",
+   "u": 2,
+   "v": 1,
+   "k": 8
+  }
+ },
+ {
+  "id": "srf-fun-u150",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 5.26,
+  "c": 0.25,
+  "stem": "f(x) = ax + b, with f(1) = −1 and f(2) = 1. Find f(9).",
+  "options": [
+   "−9",
+   "21",
+   "18",
+   "15"
+  ],
+  "answerIndex": 3,
+  "solution": "a = f(2) − f(1) = 2 and b = f(1) − a = −3, so f(9) = 2(9) − 3 = 15.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "values"
+  ],
+  "check": {
+   "kind": "linearValue",
+   "u": -1,
+   "v": 1,
+   "k": 9
+  }
+ },
+ {
+  "id": "srf-fun-u151",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 5.4,
+  "c": 0.25,
+  "stem": "f(x) = ax + b, with f(1) = −8 and f(2) = −12. Find f(6).",
+  "options": [
+   "−48",
+   "−24",
+   "−28",
+   "−20"
+  ],
+  "answerIndex": 2,
+  "solution": "a = f(2) − f(1) = −4 and b = f(1) − a = −4, so f(6) = −4(6) − 4 = −28.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "values"
+  ],
+  "check": {
+   "kind": "linearValue",
+   "u": -8,
+   "v": -12,
+   "k": 6
+  }
+ },
+ {
+  "id": "srf-fun-u152",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 5.32,
+  "c": 0.25,
+  "stem": "f(x) = ax + b, with f(1) = −1 and f(2) = −3. Find f(5).",
+  "options": [
+   "−5",
+   "−9",
+   "−11",
+   "−10"
+  ],
+  "answerIndex": 1,
+  "solution": "a = f(2) − f(1) = −2 and b = f(1) − a = 1, so f(5) = −2(5) + 1 = −9.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "values"
+  ],
+  "check": {
+   "kind": "linearValue",
+   "u": -1,
+   "v": -3,
+   "k": 5
+  }
+ },
+ {
+  "id": "srf-fun-u153",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 5.34,
+  "c": 0.25,
+  "stem": "f(x) = ax + b, with f(1) = 10 and f(2) = 13. Find f(4).",
+  "options": [
+   "19",
+   "5",
+   "12",
+   "40"
+  ],
+  "answerIndex": 0,
+  "solution": "a = f(2) − f(1) = 3 and b = f(1) − a = 7, so f(4) = 3(4) + 7 = 19.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "values"
+  ],
+  "check": {
+   "kind": "linearValue",
+   "u": 10,
+   "v": 13,
+   "k": 4
+  }
+ },
+ {
+  "id": "srf-fun-u154",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 5.07,
+  "c": 0.25,
+  "stem": "f(x) = ax + b, with f(1) = 0 and f(2) = −4. Find f(7).",
+  "options": [
+   "−28",
+   "0",
+   "−32",
+   "−24"
+  ],
+  "answerIndex": 3,
+  "solution": "a = f(2) − f(1) = −4 and b = f(1) − a = 4, so f(7) = −4(7) + 4 = −24.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "values"
+  ],
+  "check": {
+   "kind": "linearValue",
+   "u": 0,
+   "v": -4,
+   "k": 7
+  }
+ },
+ {
+  "id": "srf-fun-u155",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 5.25,
+  "c": 0.25,
+  "stem": "f(x) = ax + b, with f(1) = −1 and f(2) = −4. Find f(4).",
+  "options": [
+   "−10",
+   "−4",
+   "−14",
+   "−12"
+  ],
+  "answerIndex": 0,
+  "solution": "a = f(2) − f(1) = −3 and b = f(1) − a = 2, so f(4) = −3(4) + 2 = −10.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "values"
+  ],
+  "check": {
+   "kind": "linearValue",
+   "u": -1,
+   "v": -4,
+   "k": 4
+  }
+ },
+ {
+  "id": "srf-fun-u156",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 5.11,
+  "c": 0.25,
+  "stem": "f(x) = ax + b, with f(1) = 6 and f(2) = 11. Find f(9).",
+  "options": [
+   "45",
+   "46",
+   "44",
+   "54"
+  ],
+  "answerIndex": 1,
+  "solution": "a = f(2) − f(1) = 5 and b = f(1) − a = 1, so f(9) = 5(9) + 1 = 46.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "values"
+  ],
+  "check": {
+   "kind": "linearValue",
+   "u": 6,
+   "v": 11,
+   "k": 9
+  }
+ },
+ {
+  "id": "srf-fun-u157",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 5.11,
+  "c": 0.25,
+  "stem": "f(x) = ax + b, with f(1) = −4 and f(2) = −5. Find f(7).",
+  "options": [
+   "−4",
+   "−28",
+   "−7",
+   "−10"
+  ],
+  "answerIndex": 3,
+  "solution": "a = f(2) − f(1) = −1 and b = f(1) − a = −3, so f(7) = −1(7) − 3 = −10.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "values"
+  ],
+  "check": {
+   "kind": "linearValue",
+   "u": -4,
+   "v": -5,
+   "k": 7
+  }
+ },
+ {
+  "id": "srf-fun-u158",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 5.22,
+  "c": 0.25,
+  "stem": "f(x) = ax + b, with f(1) = 12 and f(2) = 18. Find f(8).",
+  "options": [
+   "96",
+   "54",
+   "42",
+   "48"
+  ],
+  "answerIndex": 1,
+  "solution": "a = f(2) − f(1) = 6 and b = f(1) − a = 6, so f(8) = 6(8) + 6 = 54.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "values"
+  ],
+  "check": {
+   "kind": "linearValue",
+   "u": 12,
+   "v": 18,
+   "k": 8
+  }
+ },
+ {
+  "id": "srf-fun-u159",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 5.02,
+  "c": 0.25,
+  "stem": "f(x) = ax + b, with f(1) = 5 and f(2) = 7. Find f(3).",
+  "options": [
+   "6",
+   "3",
+   "15",
+   "9"
+  ],
+  "answerIndex": 3,
+  "solution": "a = f(2) − f(1) = 2 and b = f(1) − a = 3, so f(3) = 2(3) + 3 = 9.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "values"
+  ],
+  "check": {
+   "kind": "linearValue",
+   "u": 5,
+   "v": 7,
+   "k": 3
+  }
+ },
+ {
+  "id": "srf-fun-u160",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 5.03,
+  "c": 0.25,
+  "stem": "f(x) = ax + b, with f(1) = 3 and f(2) = 9. Find f(8).",
+  "options": [
+   "45",
+   "24",
+   "48",
+   "51"
+  ],
+  "answerIndex": 0,
+  "solution": "a = f(2) − f(1) = 6 and b = f(1) − a = −3, so f(8) = 6(8) − 3 = 45.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "values"
+  ],
+  "check": {
+   "kind": "linearValue",
+   "u": 3,
+   "v": 9,
+   "k": 8
+  }
+ },
+ {
+  "id": "srf-fun-u161",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 6.87,
+  "c": 0.25,
+  "stem": "How many integers are in the domain of f(x) = √((x + 3)(6 − x))?",
+  "options": [
+   "8",
+   "10",
+   "9",
+   "3"
+  ],
+  "answerIndex": 1,
+  "solution": "The product is non-negative when −3 ≤ x ≤ 6: 10 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "domain"
+  ],
+  "check": {
+   "kind": "domainProduct",
+   "p": -3,
+   "q": 6
+  }
+ },
+ {
+  "id": "srf-fun-u162",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 6.57,
+  "c": 0.25,
+  "stem": "How many integers are in the domain of f(x) = √(12 − x²)?",
+  "options": [
+   "12",
+   "6",
+   "7",
+   "4"
+  ],
+  "answerIndex": 2,
+  "solution": "Need x² ≤ 12, so −3 ≤ x ≤ 3 for integers: 7 values.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "domain"
+  ],
+  "check": {
+   "kind": "domainCircle",
+   "c": 12
+  }
+ },
+ {
+  "id": "srf-fun-u163",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 6.9,
+  "c": 0.25,
+  "stem": "How many integers are in the domain of f(x) = √((x − 1)(4 − x))?",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "5"
+  ],
+  "answerIndex": 0,
+  "solution": "The product is non-negative when 1 ≤ x ≤ 4: 4 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "domain"
+  ],
+  "check": {
+   "kind": "domainProduct",
+   "p": 1,
+   "q": 4
+  }
+ },
+ {
+  "id": "srf-fun-u164",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 6.67,
+  "c": 0.25,
+  "stem": "How many integers are in the domain of f(x) = √(22 − x²)?",
+  "options": [
+   "8",
+   "5",
+   "22",
+   "9"
+  ],
+  "answerIndex": 3,
+  "solution": "Need x² ≤ 22, so −4 ≤ x ≤ 4 for integers: 9 values.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "domain"
+  ],
+  "check": {
+   "kind": "domainCircle",
+   "c": 22
+  }
+ },
+ {
+  "id": "srf-fun-u165",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 7.1,
+  "c": 0.25,
+  "stem": "How many integers are in the domain of f(x) = √((x + 2)(2 − x))?",
+  "options": [
+   "5",
+   "4",
+   "0",
+   "3"
+  ],
+  "answerIndex": 0,
+  "solution": "The product is non-negative when −2 ≤ x ≤ 2: 5 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "domain"
+  ],
+  "check": {
+   "kind": "domainProduct",
+   "p": -2,
+   "q": 2
+  }
+ },
+ {
+  "id": "srf-fun-u166",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 6.49,
+  "c": 0.25,
+  "stem": "How many integers are in the domain of f(x) = √(23 − x²)?",
+  "options": [
+   "8",
+   "9",
+   "5",
+   "23"
+  ],
+  "answerIndex": 1,
+  "solution": "Need x² ≤ 23, so −4 ≤ x ≤ 4 for integers: 9 values.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "domain"
+  ],
+  "check": {
+   "kind": "domainCircle",
+   "c": 23
+  }
+ },
+ {
+  "id": "srf-fun-u167",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 6.95,
+  "c": 0.25,
+  "stem": "How many integers are in the domain of f(x) = √((x + 2)(5 − x))?",
+  "options": [
+   "7",
+   "8",
+   "6",
+   "3"
+  ],
+  "answerIndex": 1,
+  "solution": "The product is non-negative when −2 ≤ x ≤ 5: 8 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "domain"
+  ],
+  "check": {
+   "kind": "domainProduct",
+   "p": -2,
+   "q": 5
+  }
+ },
+ {
+  "id": "srf-fun-u168",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 7.06,
+  "c": 0.25,
+  "stem": "How many integers are in the domain of f(x) = √((x + 4)(1 − x))?",
+  "options": [
+   "−3",
+   "6",
+   "4",
+   "5"
+  ],
+  "answerIndex": 1,
+  "solution": "The product is non-negative when −4 ≤ x ≤ 1: 6 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "domain"
+  ],
+  "check": {
+   "kind": "domainProduct",
+   "p": -4,
+   "q": 1
+  }
+ },
+ {
+  "id": "srf-fun-u169",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 6.51,
+  "c": 0.25,
+  "stem": "How many integers are in the domain of f(x) = √(50 − x²)?",
+  "options": [
+   "15",
+   "14",
+   "8",
+   "50"
+  ],
+  "answerIndex": 0,
+  "solution": "Need x² ≤ 50, so −7 ≤ x ≤ 7 for integers: 15 values.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "domain"
+  ],
+  "check": {
+   "kind": "domainCircle",
+   "c": 50
+  }
+ },
+ {
+  "id": "srf-fun-u170",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 7.07,
+  "c": 0.25,
+  "stem": "How many integers are in the domain of f(x) = √((x + 2)(6 − x))?",
+  "options": [
+   "7",
+   "9",
+   "8",
+   "4"
+  ],
+  "answerIndex": 1,
+  "solution": "The product is non-negative when −2 ≤ x ≤ 6: 9 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "domain"
+  ],
+  "check": {
+   "kind": "domainProduct",
+   "p": -2,
+   "q": 6
+  }
+ },
+ {
+  "id": "srf-fun-u171",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 6.31,
+  "c": 0.25,
+  "stem": "How many integers are in the domain of f(x) = √(21 − x²)?",
+  "options": [
+   "8",
+   "5",
+   "9",
+   "21"
+  ],
+  "answerIndex": 2,
+  "solution": "Need x² ≤ 21, so −4 ≤ x ≤ 4 for integers: 9 values.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "domain"
+  ],
+  "check": {
+   "kind": "domainCircle",
+   "c": 21
+  }
+ },
+ {
+  "id": "srf-fun-u172",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 6.88,
+  "c": 0.25,
+  "stem": "How many integers are in the domain of f(x) = √((x + 4)(2 − x))?",
+  "options": [
+   "5",
+   "−2",
+   "6",
+   "7"
+  ],
+  "answerIndex": 3,
+  "solution": "The product is non-negative when −4 ≤ x ≤ 2: 7 integers.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "domain"
+  ],
+  "check": {
+   "kind": "domainProduct",
+   "p": -4,
+   "q": 2
+  }
+ },
+ {
+  "id": "srf-fun-u173",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 6.41,
+  "c": 0.25,
+  "stem": "How many integers are in the domain of f(x) = √(40 − x²)?",
+  "options": [
+   "7",
+   "13",
+   "40",
+   "12"
+  ],
+  "answerIndex": 1,
+  "solution": "Need x² ≤ 40, so −6 ≤ x ≤ 6 for integers: 13 values.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "domain"
+  ],
+  "check": {
+   "kind": "domainCircle",
+   "c": 40
+  }
+ },
+ {
+  "id": "srf-fun-u174",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 8.42,
+  "c": 0.25,
+  "stem": "f(x) + 2f(1 − x) = 4x − 2 for all real x. Find f(−3).",
+  "options": [
+   "14",
+   "−14",
+   "−10",
+   "12"
+  ],
+  "answerIndex": 0,
+  "solution": "Put 1 − x for x: f(1 − x) + 2f(x) = 4(1 − x) − 2. Eliminating f(1 − x) gives 3f(x) = 6 − 12x, so f(x) = 2 − (4)x and f(−3) = 14.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "functional-equation"
+  ],
+  "check": {
+   "kind": "funcEq",
+   "a": 4,
+   "b": -2,
+   "k": -3
+  }
+ },
+ {
+  "id": "srf-fun-u175",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 8.32,
+  "c": 0.25,
+  "stem": "f(x) + 2f(1 − x) = −x − 4 for all real x. Find f(−2).",
+  "options": [
+   "−2",
+   "−3",
+   "0",
+   "−4"
+  ],
+  "answerIndex": 3,
+  "solution": "Put 1 − x for x: f(1 − x) + 2f(x) = −1(1 − x) − 4. Eliminating f(1 − x) gives 3f(x) = −6 − -3x, so f(x) = −2 − (−1)x and f(−2) = −4.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "functional-equation"
+  ],
+  "check": {
+   "kind": "funcEq",
+   "a": -1,
+   "b": -4,
+   "k": -2
+  }
+ },
+ {
+  "id": "srf-fun-u176",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 8.53,
+  "c": 0.25,
+  "stem": "f(x) + 2f(1 − x) = −x − 1 for all real x. Find f(5).",
+  "options": [
+   "−6",
+   "3",
+   "5",
+   "4"
+  ],
+  "answerIndex": 3,
+  "solution": "Put 1 − x for x: f(1 − x) + 2f(x) = −1(1 − x) − 1. Eliminating f(1 − x) gives 3f(x) = −3 − -3x, so f(x) = −1 − (−1)x and f(5) = 4.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "functional-equation"
+  ],
+  "check": {
+   "kind": "funcEq",
+   "a": -1,
+   "b": -1,
+   "k": 5
+  }
+ },
+ {
+  "id": "srf-fun-u177",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 8.6,
+  "c": 0.25,
+  "stem": "f(x) + 2f(1 − x) = −3x for all real x. Find f(4).",
+  "options": [
+   "10",
+   "−12",
+   "12",
+   "−14"
+  ],
+  "answerIndex": 0,
+  "solution": "Put 1 − x for x: f(1 − x) + 2f(x) = −3(1 − x). Eliminating f(1 − x) gives 3f(x) = −6 − -9x, so f(x) = −2 − (−3)x and f(4) = 10.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "functional-equation"
+  ],
+  "check": {
+   "kind": "funcEq",
+   "a": -3,
+   "b": 0,
+   "k": 4
+  }
+ },
+ {
+  "id": "srf-fun-u178",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 8.7,
+  "c": 0.25,
+  "stem": "f(x) + 2f(1 − x) = 4x + 7 for all real x. Find f(3).",
+  "options": [
+   "19",
+   "−12",
+   "−7",
+   "17"
+  ],
+  "answerIndex": 2,
+  "solution": "Put 1 − x for x: f(1 − x) + 2f(x) = 4(1 − x) + 7. Eliminating f(1 − x) gives 3f(x) = 15 − 12x, so f(x) = 5 − (4)x and f(3) = −7.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "functional-equation"
+  ],
+  "check": {
+   "kind": "funcEq",
+   "a": 4,
+   "b": 7,
+   "k": 3
+  }
+ },
+ {
+  "id": "srf-fun-u179",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 8.39,
+  "c": 0.25,
+  "stem": "f(x) + 2f(1 − x) = 2x + 8 for all real x. Find f(−1).",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "2"
+  ],
+  "answerIndex": 1,
+  "solution": "Put 1 − x for x: f(1 − x) + 2f(x) = 2(1 − x) + 8. Eliminating f(1 − x) gives 3f(x) = 12 − 6x, so f(x) = 4 − (2)x and f(−1) = 6.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "functional-equation"
+  ],
+  "check": {
+   "kind": "funcEq",
+   "a": 2,
+   "b": 8,
+   "k": -1
+  }
+ },
+ {
+  "id": "srf-fun-u180",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 8.31,
+  "c": 0.25,
+  "stem": "f(x) + 2f(1 − x) = −3x − 3 for all real x. Find f(−3).",
+  "options": [
+   "−9",
+   "−12",
+   "6",
+   "−11"
+  ],
+  "answerIndex": 1,
+  "solution": "Put 1 − x for x: f(1 − x) + 2f(x) = −3(1 − x) − 3. Eliminating f(1 − x) gives 3f(x) = −9 − -9x, so f(x) = −3 − (−3)x and f(−3) = −12.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "functional-equation"
+  ],
+  "check": {
+   "kind": "funcEq",
+   "a": -3,
+   "b": -3,
+   "k": -3
+  }
+ },
+ {
+  "id": "srf-fun-u181",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 8.51,
+  "c": 0.25,
+  "stem": "f(x) + 2f(1 − x) = 5x − 7 for all real x. Find f(−1).",
+  "options": [
+   "6",
+   "−12",
+   "−4",
+   "5"
+  ],
+  "answerIndex": 0,
+  "solution": "Put 1 − x for x: f(1 − x) + 2f(x) = 5(1 − x) − 7. Eliminating f(1 − x) gives 3f(x) = 3 − 15x, so f(x) = 1 − (5)x and f(−1) = 6.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "functional-equation"
+  ],
+  "check": {
+   "kind": "funcEq",
+   "a": 5,
+   "b": -7,
+   "k": -1
+  }
+ },
+ {
+  "id": "srf-fun-u182",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 8.41,
+  "c": 0.25,
+  "stem": "f(x) + 2f(1 − x) = −3x + 9 for all real x. Find f(1).",
+  "options": [
+   "−2",
+   "6",
+   "4",
+   "3"
+  ],
+  "answerIndex": 2,
+  "solution": "Put 1 − x for x: f(1 − x) + 2f(x) = −3(1 − x) + 9. Eliminating f(1 − x) gives 3f(x) = 3 − -9x, so f(x) = 1 − (−3)x and f(1) = 4.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "functional-equation"
+  ],
+  "check": {
+   "kind": "funcEq",
+   "a": -3,
+   "b": 9,
+   "k": 1
+  }
+ },
+ {
+  "id": "srf-fun-u183",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 8.53,
+  "c": 0.25,
+  "stem": "f(x) + 2f(1 − x) = −4x + 8 for all real x. Find f(2).",
+  "options": [
+   "8",
+   "0",
+   "9",
+   "−8"
+  ],
+  "answerIndex": 0,
+  "solution": "Put 1 − x for x: f(1 − x) + 2f(x) = −4(1 − x) + 8. Eliminating f(1 − x) gives 3f(x) = 0 − -12x, so f(x) = 0 − (−4)x and f(2) = 8.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "functional-equation"
+  ],
+  "check": {
+   "kind": "funcEq",
+   "a": -4,
+   "b": 8,
+   "k": 2
+  }
+ },
+ {
+  "id": "srf-fun-u184",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 8.68,
+  "c": 0.25,
+  "stem": "f(x) + 2f(1 − x) = x + 4 for all real x. Find f(2).",
+  "options": [
+   "−2",
+   "4",
+   "6",
+   "0"
+  ],
+  "answerIndex": 3,
+  "solution": "Put 1 − x for x: f(1 − x) + 2f(x) = 1(1 − x) + 4. Eliminating f(1 − x) gives 3f(x) = 6 − 3x, so f(x) = 2 − (1)x and f(2) = 0.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "functional-equation"
+  ],
+  "check": {
+   "kind": "funcEq",
+   "a": 1,
+   "b": 4,
+   "k": 2
+  }
+ },
+ {
+  "id": "srf-fun-u185",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 8.56,
+  "c": 0.25,
+  "stem": "f(x) + 2f(1 − x) = 5x − 1 for all real x. Find f(−3).",
+  "options": [
+   "15",
+   "−12",
+   "18",
+   "−16"
+  ],
+  "answerIndex": 2,
+  "solution": "Put 1 − x for x: f(1 − x) + 2f(x) = 5(1 − x) − 1. Eliminating f(1 − x) gives 3f(x) = 9 − 15x, so f(x) = 3 − (5)x and f(−3) = 18.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "functional-equation"
+  ],
+  "check": {
+   "kind": "funcEq",
+   "a": 5,
+   "b": -1,
+   "k": -3
+  }
+ },
+ {
+  "id": "srf-fun-u186",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 8.5,
+  "c": 0.25,
+  "stem": "f(x) + 2f(1 − x) = 3x − 6 for all real x. Find f(1).",
+  "options": [
+   "−2",
+   "3",
+   "−3",
+   "−4"
+  ],
+  "answerIndex": 2,
+  "solution": "Put 1 − x for x: f(1 − x) + 2f(x) = 3(1 − x) − 6. Eliminating f(1 − x) gives 3f(x) = 0 − 9x, so f(x) = 0 − (3)x and f(1) = −3.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "functional-equation"
+  ],
+  "check": {
+   "kind": "funcEq",
+   "a": 3,
+   "b": -6,
+   "k": 1
+  }
+ },
+ {
+  "id": "srf-fun-u187",
+  "subTopicId": "fun",
+  "a": 1.7,
+  "b": 8.36,
+  "c": 0.25,
+  "stem": "f(x) + 2f(1 − x) = −x − 4 for all real x. Find f(5).",
+  "options": [
+   "−7",
+   "3",
+   "−9",
+   "5"
+  ],
+  "answerIndex": 1,
+  "solution": "Put 1 − x for x: f(1 − x) + 2f(x) = −1(1 − x) − 4. Eliminating f(1 − x) gives 3f(x) = −6 − -3x, so f(x) = −2 − (−1)x and f(5) = 3.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "functional-equation"
+  ],
+  "check": {
+   "kind": "funcEq",
+   "a": -1,
+   "b": -4,
+   "k": 5
+  }
+ },
+ {
+  "id": "srf-onto-u188",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 6,
+  "c": 0.25,
+  "stem": "How many functions are there from a set with 4 elements to a set with 3 elements?",
+  "options": [
+   "4096",
+   "12",
+   "64",
+   "81"
+  ],
+  "answerIndex": 3,
+  "solution": "Each of the 4 inputs chooses one of 3 outputs: 3^4 = 81.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-functions"
+  ],
+  "check": {
+   "kind": "functions",
+   "m": 4,
+   "n": 3
+  }
+ },
+ {
+  "id": "srf-onto-u189",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 6.33,
+  "c": 0.25,
+  "stem": "How many functions are there from a set with 3 elements to a set with 4 elements?",
+  "options": [
+   "4096",
+   "64",
+   "81",
+   "12"
+  ],
+  "answerIndex": 1,
+  "solution": "Each of the 3 inputs chooses one of 4 outputs: 4^3 = 64.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-functions"
+  ],
+  "check": {
+   "kind": "functions",
+   "m": 3,
+   "n": 4
+  }
+ },
+ {
+  "id": "srf-onto-u190",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 6.28,
+  "c": 0.25,
+  "stem": "How many functions are there from a set with 4 elements to a set with 4 elements?",
+  "options": [
+   "256",
+   "65536",
+   "257",
+   "16"
+  ],
+  "answerIndex": 0,
+  "solution": "Each of the 4 inputs chooses one of 4 outputs: 4^4 = 256.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-functions"
+  ],
+  "check": {
+   "kind": "functions",
+   "m": 4,
+   "n": 4
+  }
+ },
+ {
+  "id": "srf-onto-u191",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 6.04,
+  "c": 0.25,
+  "stem": "How many functions are there from a set with 5 elements to a set with 3 elements?",
+  "options": [
+   "15",
+   "32768",
+   "125",
+   "243"
+  ],
+  "answerIndex": 3,
+  "solution": "Each of the 5 inputs chooses one of 3 outputs: 3^5 = 243.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-functions"
+  ],
+  "check": {
+   "kind": "functions",
+   "m": 5,
+   "n": 3
+  }
+ },
+ {
+  "id": "srf-onto-u192",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 6.28,
+  "c": 0.25,
+  "stem": "How many functions are there from a set with 3 elements to a set with 2 elements?",
+  "options": [
+   "8",
+   "9",
+   "64",
+   "6"
+  ],
+  "answerIndex": 0,
+  "solution": "Each of the 3 inputs chooses one of 2 outputs: 2^3 = 8.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-functions"
+  ],
+  "check": {
+   "kind": "functions",
+   "m": 3,
+   "n": 2
+  }
+ },
+ {
+  "id": "srf-onto-u193",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 6.14,
+  "c": 0.25,
+  "stem": "How many functions are there from a set with 4 elements to a set with 2 elements?",
+  "options": [
+   "8",
+   "17",
+   "256",
+   "16"
+  ],
+  "answerIndex": 3,
+  "solution": "Each of the 4 inputs chooses one of 2 outputs: 2^4 = 16.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-functions"
+  ],
+  "check": {
+   "kind": "functions",
+   "m": 4,
+   "n": 2
+  }
+ },
+ {
+  "id": "srf-onto-u194",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 6.01,
+  "c": 0.25,
+  "stem": "How many functions are there from a set with 2 elements to a set with 4 elements?",
+  "options": [
+   "256",
+   "8",
+   "16",
+   "17"
+  ],
+  "answerIndex": 2,
+  "solution": "Each of the 2 inputs chooses one of 4 outputs: 4^2 = 16.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-functions"
+  ],
+  "check": {
+   "kind": "functions",
+   "m": 2,
+   "n": 4
+  }
+ },
+ {
+  "id": "srf-onto-u195",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 6.26,
+  "c": 0.25,
+  "stem": "How many functions are there from a set with 2 elements to a set with 3 elements?",
+  "options": [
+   "64",
+   "6",
+   "9",
+   "8"
+  ],
+  "answerIndex": 2,
+  "solution": "Each of the 2 inputs chooses one of 3 outputs: 3^2 = 9.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-functions"
+  ],
+  "check": {
+   "kind": "functions",
+   "m": 2,
+   "n": 3
+  }
+ },
+ {
+  "id": "srf-onto-u196",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 6.3,
+  "c": 0.25,
+  "stem": "How many functions are there from a set with 5 elements to a set with 2 elements?",
+  "options": [
+   "1024",
+   "32",
+   "10",
+   "25"
+  ],
+  "answerIndex": 1,
+  "solution": "Each of the 5 inputs chooses one of 2 outputs: 2^5 = 32.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-functions"
+  ],
+  "check": {
+   "kind": "functions",
+   "m": 5,
+   "n": 2
+  }
+ },
+ {
+  "id": "srf-onto-u197",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 6.19,
+  "c": 0.25,
+  "stem": "How many functions are there from a set with 2 elements to a set with 2 elements?",
+  "options": [
+   "16",
+   "4",
+   "5",
+   "3"
+  ],
+  "answerIndex": 1,
+  "solution": "Each of the 2 inputs chooses one of 2 outputs: 2^2 = 4.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-functions"
+  ],
+  "check": {
+   "kind": "functions",
+   "m": 2,
+   "n": 2
+  }
+ },
+ {
+  "id": "srf-onto-u198",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 6.28,
+  "c": 0.25,
+  "stem": "How many functions are there from a set with 3 elements to a set with 3 elements?",
+  "options": [
+   "9",
+   "512",
+   "28",
+   "27"
+  ],
+  "answerIndex": 3,
+  "solution": "Each of the 3 inputs chooses one of 3 outputs: 3^3 = 27.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-functions"
+  ],
+  "check": {
+   "kind": "functions",
+   "m": 3,
+   "n": 3
+  }
+ },
+ {
+  "id": "srf-onto-u199",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 6.29,
+  "c": 0.25,
+  "stem": "How many functions are there from a set with 5 elements to a set with 4 elements?",
+  "options": [
+   "20",
+   "1048576",
+   "625",
+   "1024"
+  ],
+  "answerIndex": 3,
+  "solution": "Each of the 5 inputs chooses one of 4 outputs: 4^5 = 1024.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "counting-functions"
+  ],
+  "check": {
+   "kind": "functions",
+   "m": 5,
+   "n": 4
+  }
+ },
+ {
+  "id": "srf-onto-u200",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 7.05,
+  "c": 0.25,
+  "stem": "How many one-one functions are there from a set with 3 elements to a set with 5 elements?",
+  "options": [
+   "125",
+   "6",
+   "10",
+   "60"
+  ],
+  "answerIndex": 3,
+  "solution": "The first input has 5 choices, the next 4, and so on: 5P3 = 60.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "one-one"
+  ],
+  "check": {
+   "kind": "injections",
+   "m": 3,
+   "n": 5
+  }
+ },
+ {
+  "id": "srf-onto-u201",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 6.81,
+  "c": 0.25,
+  "stem": "How many one-one functions are there from a set with 4 elements to a set with 7 elements?",
+  "options": [
+   "840",
+   "35",
+   "2401",
+   "24"
+  ],
+  "answerIndex": 0,
+  "solution": "The first input has 7 choices, the next 6, and so on: 7P4 = 840.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "one-one"
+  ],
+  "check": {
+   "kind": "injections",
+   "m": 4,
+   "n": 7
+  }
+ },
+ {
+  "id": "srf-onto-u202",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 6.87,
+  "c": 0.25,
+  "stem": "How many one-one functions are there from a set with 2 elements to a set with 4 elements?",
+  "options": [
+   "12",
+   "16",
+   "2",
+   "6"
+  ],
+  "answerIndex": 0,
+  "solution": "The first input has 4 choices, the next 3, and so on: 4P2 = 12.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "one-one"
+  ],
+  "check": {
+   "kind": "injections",
+   "m": 2,
+   "n": 4
+  }
+ },
+ {
+  "id": "srf-onto-u203",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 7.01,
+  "c": 0.25,
+  "stem": "How many one-one functions are there from a set with 2 elements to a set with 3 elements?",
+  "options": [
+   "6",
+   "3",
+   "2",
+   "9"
+  ],
+  "answerIndex": 0,
+  "solution": "The first input has 3 choices, the next 2, and so on: 3P2 = 6.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "one-one"
+  ],
+  "check": {
+   "kind": "injections",
+   "m": 2,
+   "n": 3
+  }
+ },
+ {
+  "id": "srf-onto-u204",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 7.04,
+  "c": 0.25,
+  "stem": "How many one-one functions are there from a set with 3 elements to a set with 4 elements?",
+  "options": [
+   "4",
+   "24",
+   "64",
+   "6"
+  ],
+  "answerIndex": 1,
+  "solution": "The first input has 4 choices, the next 3, and so on: 4P3 = 24.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "one-one"
+  ],
+  "check": {
+   "kind": "injections",
+   "m": 3,
+   "n": 4
+  }
+ },
+ {
+  "id": "srf-onto-u205",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 6.84,
+  "c": 0.25,
+  "stem": "How many one-one functions are there from a set with 4 elements to a set with 5 elements?",
+  "options": [
+   "24",
+   "5",
+   "120",
+   "625"
+  ],
+  "answerIndex": 2,
+  "solution": "The first input has 5 choices, the next 4, and so on: 5P4 = 120.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "one-one"
+  ],
+  "check": {
+   "kind": "injections",
+   "m": 4,
+   "n": 5
+  }
+ },
+ {
+  "id": "srf-onto-u206",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 6.85,
+  "c": 0.25,
+  "stem": "How many one-one functions are there from a set with 4 elements to a set with 4 elements?",
+  "options": [
+   "256",
+   "24",
+   "1",
+   "25"
+  ],
+  "answerIndex": 1,
+  "solution": "The first input has 4 choices, the next 3, and so on: 4P4 = 24.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "one-one"
+  ],
+  "check": {
+   "kind": "injections",
+   "m": 4,
+   "n": 4
+  }
+ },
+ {
+  "id": "srf-onto-u207",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 7.19,
+  "c": 0.25,
+  "stem": "How many one-one functions are there from a set with 3 elements to a set with 6 elements?",
+  "options": [
+   "6",
+   "216",
+   "20",
+   "120"
+  ],
+  "answerIndex": 3,
+  "solution": "The first input has 6 choices, the next 5, and so on: 6P3 = 120.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "one-one"
+  ],
+  "check": {
+   "kind": "injections",
+   "m": 3,
+   "n": 6
+  }
+ },
+ {
+  "id": "srf-onto-u208",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 6.99,
+  "c": 0.25,
+  "stem": "How many one-one functions are there from a set with 4 elements to a set with 6 elements?",
+  "options": [
+   "1296",
+   "24",
+   "15",
+   "360"
+  ],
+  "answerIndex": 3,
+  "solution": "The first input has 6 choices, the next 5, and so on: 6P4 = 360.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "one-one"
+  ],
+  "check": {
+   "kind": "injections",
+   "m": 4,
+   "n": 6
+  }
+ },
+ {
+  "id": "srf-onto-u209",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 8.53,
+  "c": 0.25,
+  "stem": "How many onto functions are there from a set with 3 elements to a set with 3 elements?",
+  "options": [
+   "27",
+   "6",
+   "3",
+   "7"
+  ],
+  "answerIndex": 1,
+  "solution": "Inclusion and exclusion: 3^3 − 3·2^3 + 3 = 27 − 24 + 3 = 6.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "onto"
+  ],
+  "check": {
+   "kind": "surjections",
+   "m": 3,
+   "n": 3
+  }
+ },
+ {
+  "id": "srf-onto-u210",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 7.67,
+  "c": 0.25,
+  "stem": "How many onto functions are there from a set with 6 elements to a set with 2 elements?",
+  "options": [
+   "63",
+   "62",
+   "64",
+   "12"
+  ],
+  "answerIndex": 1,
+  "solution": "All functions 2^6 = 64, minus the 2 constant functions: 62.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "onto"
+  ],
+  "check": {
+   "kind": "surjections",
+   "m": 6,
+   "n": 2
+  }
+ },
+ {
+  "id": "srf-onto-u211",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 8.61,
+  "c": 0.25,
+  "stem": "How many onto functions are there from a set with 4 elements to a set with 3 elements?",
+  "options": [
+   "36",
+   "33",
+   "81",
+   "24"
+  ],
+  "answerIndex": 0,
+  "solution": "Inclusion and exclusion: 3^4 − 3·2^4 + 3 = 81 − 48 + 3 = 36.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "onto"
+  ],
+  "check": {
+   "kind": "surjections",
+   "m": 4,
+   "n": 3
+  }
+ },
+ {
+  "id": "srf-onto-u212",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 7.96,
+  "c": 0.25,
+  "stem": "How many onto functions are there from a set with 3 elements to a set with 2 elements?",
+  "options": [
+   "5",
+   "8",
+   "7",
+   "6"
+  ],
+  "answerIndex": 3,
+  "solution": "All functions 2^3 = 8, minus the 2 constant functions: 6.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "onto"
+  ],
+  "check": {
+   "kind": "surjections",
+   "m": 3,
+   "n": 2
+  }
+ },
+ {
+  "id": "srf-onto-u213",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 8.59,
+  "c": 0.25,
+  "stem": "How many onto functions are there from a set with 5 elements to a set with 3 elements?",
+  "options": [
+   "120",
+   "243",
+   "150",
+   "147"
+  ],
+  "answerIndex": 2,
+  "solution": "Inclusion and exclusion: 3^5 − 3·2^5 + 3 = 243 − 96 + 3 = 150.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "onto"
+  ],
+  "check": {
+   "kind": "surjections",
+   "m": 5,
+   "n": 3
+  }
+ },
+ {
+  "id": "srf-onto-u214",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 7.82,
+  "c": 0.25,
+  "stem": "How many onto functions are there from a set with 4 elements to a set with 2 elements?",
+  "options": [
+   "14",
+   "15",
+   "8",
+   "16"
+  ],
+  "answerIndex": 0,
+  "solution": "All functions 2^4 = 16, minus the 2 constant functions: 14.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "onto"
+  ],
+  "check": {
+   "kind": "surjections",
+   "m": 4,
+   "n": 2
+  }
+ },
+ {
+  "id": "srf-onto-u215",
+  "subTopicId": "onto",
+  "a": 1.7,
+  "b": 7.7,
+  "c": 0.25,
+  "stem": "How many onto functions are there from a set with 5 elements to a set with 2 elements?",
+  "options": [
+   "30",
+   "32",
+   "10",
+   "31"
+  ],
+  "answerIndex": 0,
+  "solution": "All functions 2^5 = 32, minus the 2 constant functions: 30.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "onto"
+  ],
+  "check": {
+   "kind": "surjections",
+   "m": 5,
+   "n": 2
+  }
+ },
+ {
+  "id": "srf-comp-u216",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 6.09,
+  "c": 0.25,
+  "stem": "f(x) = −3x + 1 and g(x) = 3x + 6. Find (f ∘ g)(0).",
+  "options": [
+   "−17",
+   "7",
+   "6",
+   "9"
+  ],
+  "answerIndex": 0,
+  "solution": "g(0) = 6, then f(6) = −17. Note: g first, then f.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeLinear",
+   "a": -3,
+   "b": 1,
+   "c": 3,
+   "e": 6,
+   "k": 0
+  }
+ },
+ {
+  "id": "srf-comp-u217",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 6.09,
+  "c": 0.25,
+  "stem": "f(x) = 5x + 4 and g(x) = −4x. Find (f ∘ g)(2).",
+  "options": [
+   "−112",
+   "6",
+   "−36",
+   "−56"
+  ],
+  "answerIndex": 2,
+  "solution": "g(2) = −8, then f(−8) = −36. Note: g first, then f.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeLinear",
+   "a": 5,
+   "b": 4,
+   "c": -4,
+   "e": 0,
+   "k": 2
+  }
+ },
+ {
+  "id": "srf-comp-u218",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 6.27,
+  "c": 0.25,
+  "stem": "f(x) = 3x + 5 and g(x) = −4x − 3. Find (f ∘ g)(−1).",
+  "options": [
+   "2",
+   "8",
+   "3",
+   "−11"
+  ],
+  "answerIndex": 1,
+  "solution": "g(−1) = 1, then f(1) = 8. Note: g first, then f.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeLinear",
+   "a": 3,
+   "b": 5,
+   "c": -4,
+   "e": -3,
+   "k": -1
+  }
+ },
+ {
+  "id": "srf-comp-u219",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 6.11,
+  "c": 0.25,
+  "stem": "f(x) = −x and g(x) = −4x − 2. Find (f ∘ g)(−2).",
+  "options": [
+   "8",
+   "12",
+   "−10",
+   "−6"
+  ],
+  "answerIndex": 3,
+  "solution": "g(−2) = 6, then f(6) = −6. Note: g first, then f.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeLinear",
+   "a": -1,
+   "b": 0,
+   "c": -4,
+   "e": -2,
+   "k": -2
+  }
+ },
+ {
+  "id": "srf-comp-u220",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 6.06,
+  "c": 0.25,
+  "stem": "f(x) = −x + 2 and g(x) = −3x − 3. Find (f ∘ g)(2).",
+  "options": [
+   "−9",
+   "−3",
+   "11",
+   "0"
+  ],
+  "answerIndex": 2,
+  "solution": "g(2) = −9, then f(−9) = 11. Note: g first, then f.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeLinear",
+   "a": -1,
+   "b": 2,
+   "c": -3,
+   "e": -3,
+   "k": 2
+  }
+ },
+ {
+  "id": "srf-comp-u221",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 6.08,
+  "c": 0.25,
+  "stem": "f(x) = 5x − 6 and g(x) = x − 2. Find (f ∘ g)(−3).",
+  "options": [
+   "−26",
+   "105",
+   "−23",
+   "−31"
+  ],
+  "answerIndex": 3,
+  "solution": "g(−3) = −5, then f(−5) = −31. Note: g first, then f.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeLinear",
+   "a": 5,
+   "b": -6,
+   "c": 1,
+   "e": -2,
+   "k": -3
+  }
+ },
+ {
+  "id": "srf-comp-u222",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 6.14,
+  "c": 0.25,
+  "stem": "f(x) = −3x − 4 and g(x) = −4x − 2. Find (f ∘ g)(2).",
+  "options": [
+   "100",
+   "26",
+   "38",
+   "−20"
+  ],
+  "answerIndex": 1,
+  "solution": "g(2) = −10, then f(−10) = 26. Note: g first, then f.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeLinear",
+   "a": -3,
+   "b": -4,
+   "c": -4,
+   "e": -2,
+   "k": 2
+  }
+ },
+ {
+  "id": "srf-comp-u223",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 6.27,
+  "c": 0.25,
+  "stem": "f(x) = 3x − 3 and g(x) = −2x + 4. Find (f ∘ g)(2).",
+  "options": [
+   "−2",
+   "−3",
+   "3",
+   "0"
+  ],
+  "answerIndex": 1,
+  "solution": "g(2) = 0, then f(0) = −3. Note: g first, then f.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeLinear",
+   "a": 3,
+   "b": -3,
+   "c": -2,
+   "e": 4,
+   "k": 2
+  }
+ },
+ {
+  "id": "srf-comp-u224",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 6.14,
+  "c": 0.25,
+  "stem": "f(x) = 3x − 4 and g(x) = −3x + 1. Find (f ∘ g)(3).",
+  "options": [
+   "−28",
+   "−3",
+   "−14",
+   "−40"
+  ],
+  "answerIndex": 0,
+  "solution": "g(3) = −8, then f(−8) = −28. Note: g first, then f.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeLinear",
+   "a": 3,
+   "b": -4,
+   "c": -3,
+   "e": 1,
+   "k": 3
+  }
+ },
+ {
+  "id": "srf-comp-u225",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 6.36,
+  "c": 0.25,
+  "stem": "f(x) = 5x − 6 and g(x) = 2x. Find (f ∘ g)(3).",
+  "options": [
+   "18",
+   "24",
+   "15",
+   "54"
+  ],
+  "answerIndex": 1,
+  "solution": "g(3) = 6, then f(6) = 24. Note: g first, then f.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeLinear",
+   "a": 5,
+   "b": -6,
+   "c": 2,
+   "e": 0,
+   "k": 3
+  }
+ },
+ {
+  "id": "srf-comp-u226",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 6.36,
+  "c": 0.25,
+  "stem": "f(x) = −2x − 1 and g(x) = 2x + 1. Find (f ∘ g)(−3).",
+  "options": [
+   "−25",
+   "0",
+   "9",
+   "11"
+  ],
+  "answerIndex": 2,
+  "solution": "g(−3) = −5, then f(−5) = 9. Note: g first, then f.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeLinear",
+   "a": -2,
+   "b": -1,
+   "c": 2,
+   "e": 1,
+   "k": -3
+  }
+ },
+ {
+  "id": "srf-comp-u227",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 6.28,
+  "c": 0.25,
+  "stem": "f(x) = 5x + 5 and g(x) = 3x − 5. Find (f ∘ g)(−2).",
+  "options": [
+   "55",
+   "−20",
+   "−50",
+   "−16"
+  ],
+  "answerIndex": 2,
+  "solution": "g(−2) = −11, then f(−11) = −50. Note: g first, then f.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeLinear",
+   "a": 5,
+   "b": 5,
+   "c": 3,
+   "e": -5,
+   "k": -2
+  }
+ },
+ {
+  "id": "srf-comp-u228",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 6.33,
+  "c": 0.25,
+  "stem": "f(x) = −2x + 4 and g(x) = 5x + 5. Find (f ∘ g)(3).",
+  "options": [
+   "−36",
+   "−40",
+   "18",
+   "−5"
+  ],
+  "answerIndex": 0,
+  "solution": "g(3) = 20, then f(20) = −36. Note: g first, then f.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeLinear",
+   "a": -2,
+   "b": 4,
+   "c": 5,
+   "e": 5,
+   "k": 3
+  }
+ },
+ {
+  "id": "srf-comp-u229",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 6.36,
+  "c": 0.25,
+  "stem": "f(x) = −2x + 2 and g(x) = 2x − 4. Find (f ∘ g)(−1).",
+  "options": [
+   "−2",
+   "14",
+   "−24",
+   "4"
+  ],
+  "answerIndex": 1,
+  "solution": "g(−1) = −6, then f(−6) = 14. Note: g first, then f.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeLinear",
+   "a": -2,
+   "b": 2,
+   "c": 2,
+   "e": -4,
+   "k": -1
+  }
+ },
+ {
+  "id": "srf-comp-u230",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 7.63,
+  "c": 0.25,
+  "stem": "f(x) = x² + 1 and g(x) = x + 2. Find f(g(2)) − g(f(2)).",
+  "options": [
+   "10",
+   "17",
+   "24",
+   "−10"
+  ],
+  "answerIndex": 0,
+  "solution": "f(g(2)) = (4)² + 1 = 17 and g(f(2)) = 5 + 2 = 7; difference 10.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeSquare",
+   "p": 1,
+   "q": 2,
+   "k": 2
+  }
+ },
+ {
+  "id": "srf-comp-u231",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 6.89,
+  "c": 0.25,
+  "stem": "f(x) = −5x − 1. Find f⁻¹(9).",
+  "options": [
+   "2",
+   "−2",
+   "−1",
+   "−46"
+  ],
+  "answerIndex": 1,
+  "solution": "Solve −5y − 1 = 9: y = (9 + 1) ÷ −5 = −2.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "inverse"
+  ],
+  "check": {
+   "kind": "inverseLinear",
+   "a": -5,
+   "b": -1,
+   "k": 9
+  }
+ },
+ {
+  "id": "srf-comp-u232",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 7.63,
+  "c": 0.25,
+  "stem": "f(x) = x² − 2 and g(x) = x − 4. Find f(g(2)) − g(f(2)).",
+  "options": [
+   "4",
+   "2",
+   "0",
+   "−4"
+  ],
+  "answerIndex": 0,
+  "solution": "f(g(2)) = (−2)² − 2 = 2 and g(f(2)) = 2 − 4 = −2; difference 4.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeSquare",
+   "p": -2,
+   "q": -4,
+   "k": 2
+  }
+ },
+ {
+  "id": "srf-comp-u233",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 7.07,
+  "c": 0.25,
+  "stem": "f(x) = −4x − 3. Find f⁻¹(−11).",
+  "options": [
+   "2",
+   "−2",
+   "3",
+   "41"
+  ],
+  "answerIndex": 0,
+  "solution": "Solve −4y − 3 = −11: y = (−11 + 3) ÷ −4 = 2.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "inverse"
+  ],
+  "check": {
+   "kind": "inverseLinear",
+   "a": -4,
+   "b": -3,
+   "k": -11
+  }
+ },
+ {
+  "id": "srf-comp-u234",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 7.67,
+  "c": 0.25,
+  "stem": "f(x) = x² − 5 and g(x) = x + 1. Find f(g(3)) − g(f(3)).",
+  "options": [
+   "−6",
+   "16",
+   "11",
+   "6"
+  ],
+  "answerIndex": 3,
+  "solution": "f(g(3)) = (4)² − 5 = 11 and g(f(3)) = 4 + 1 = 5; difference 6.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeSquare",
+   "p": -5,
+   "q": 1,
+   "k": 3
+  }
+ },
+ {
+  "id": "srf-comp-u235",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 7.11,
+  "c": 0.25,
+  "stem": "f(x) = 4x. Find f⁻¹(−12).",
+  "options": [
+   "−2",
+   "3",
+   "−48",
+   "−3"
+  ],
+  "answerIndex": 3,
+  "solution": "Solve 4y = −12: y = (−12) ÷ 4 = −3.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "inverse"
+  ],
+  "check": {
+   "kind": "inverseLinear",
+   "a": 4,
+   "b": 0,
+   "k": -12
+  }
+ },
+ {
+  "id": "srf-comp-u236",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 7.65,
+  "c": 0.25,
+  "stem": "f(x) = x² + 5 and g(x) = x + 3. Find f(g(3)) − g(f(3)).",
+  "options": [
+   "58",
+   "41",
+   "24",
+   "−24"
+  ],
+  "answerIndex": 2,
+  "solution": "f(g(3)) = (6)² + 5 = 41 and g(f(3)) = 14 + 3 = 17; difference 24.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeSquare",
+   "p": 5,
+   "q": 3,
+   "k": 3
+  }
+ },
+ {
+  "id": "srf-comp-u237",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 7.02,
+  "c": 0.25,
+  "stem": "f(x) = 3x − 9. Find f⁻¹(−18).",
+  "options": [
+   "−2",
+   "−3",
+   "3",
+   "−63"
+  ],
+  "answerIndex": 1,
+  "solution": "Solve 3y − 9 = −18: y = (−18 + 9) ÷ 3 = −3.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "inverse"
+  ],
+  "check": {
+   "kind": "inverseLinear",
+   "a": 3,
+   "b": -9,
+   "k": -18
+  }
+ },
+ {
+  "id": "srf-comp-u238",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 7.62,
+  "c": 0.25,
+  "stem": "f(x) = x² + 1 and g(x) = x − 3. Find f(g(2)) − g(f(2)).",
+  "options": [
+   "0",
+   "2",
+   "1",
+   "4"
+  ],
+  "answerIndex": 0,
+  "solution": "f(g(2)) = (−1)² + 1 = 2 and g(f(2)) = 5 − 3 = 2; difference 0.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeSquare",
+   "p": 1,
+   "q": -3,
+   "k": 2
+  }
+ },
+ {
+  "id": "srf-comp-u239",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 7.14,
+  "c": 0.25,
+  "stem": "f(x) = −4x. Find f⁻¹(−20).",
+  "options": [
+   "80",
+   "5",
+   "−5",
+   "6"
+  ],
+  "answerIndex": 1,
+  "solution": "Solve −4y = −20: y = (−20) ÷ −4 = 5.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "inverse"
+  ],
+  "check": {
+   "kind": "inverseLinear",
+   "a": -4,
+   "b": 0,
+   "k": -20
+  }
+ },
+ {
+  "id": "srf-comp-u240",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 7.66,
+  "c": 0.25,
+  "stem": "f(x) = x² and g(x) = x + 3. Find f(g(−2)) − g(f(−2)).",
+  "options": [
+   "1",
+   "6",
+   "−6",
+   "8"
+  ],
+  "answerIndex": 2,
+  "solution": "f(g(−2)) = (1)² = 1 and g(f(−2)) = 4 + 3 = 7; difference −6.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeSquare",
+   "p": 0,
+   "q": 3,
+   "k": -2
+  }
+ },
+ {
+  "id": "srf-comp-u241",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 7.18,
+  "c": 0.25,
+  "stem": "f(x) = 5x − 4. Find f⁻¹(36).",
+  "options": [
+   "9",
+   "176",
+   "−8",
+   "8"
+  ],
+  "answerIndex": 3,
+  "solution": "Solve 5y − 4 = 36: y = (36 + 4) ÷ 5 = 8.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "inverse"
+  ],
+  "check": {
+   "kind": "inverseLinear",
+   "a": 5,
+   "b": -4,
+   "k": 36
+  }
+ },
+ {
+  "id": "srf-comp-u242",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 7.48,
+  "c": 0.25,
+  "stem": "f(x) = x² + 5 and g(x) = x − 1. Find f(g(1)) − g(f(1)).",
+  "options": [
+   "5",
+   "10",
+   "1",
+   "0"
+  ],
+  "answerIndex": 3,
+  "solution": "f(g(1)) = (0)² + 5 = 5 and g(f(1)) = 6 − 1 = 5; difference 0.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "composeSquare",
+   "p": 5,
+   "q": -1,
+   "k": 1
+  }
+ },
+ {
+  "id": "srf-comp-u243",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 6.82,
+  "c": 0.25,
+  "stem": "f(x) = 5x − 3. Find f⁻¹(37).",
+  "options": [
+   "9",
+   "182",
+   "−8",
+   "8"
+  ],
+  "answerIndex": 3,
+  "solution": "Solve 5y − 3 = 37: y = (37 + 3) ÷ 5 = 8.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "inverse"
+  ],
+  "check": {
+   "kind": "inverseLinear",
+   "a": 5,
+   "b": -3,
+   "k": 37
+  }
+ },
+ {
+  "id": "srf-comp-u244",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 8.58,
+  "c": 0.25,
+  "stem": "f(x) = 3x + 1. Find f(f(f(0))).",
+  "options": [
+   "3",
+   "13",
+   "14",
+   "1"
+  ],
+  "answerIndex": 1,
+  "solution": "f(f(f(x))) = a³x + b(a² + a + 1) = 27(0) + 1(13) = 13.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "tripleCompose",
+   "a": 3,
+   "b": 1,
+   "k": 0
+  }
+ },
+ {
+  "id": "srf-comp-u245",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 8.76,
+  "c": 0.25,
+  "stem": "f(x) = 2x − 1. Find f(f(f(2))).",
+  "options": [
+   "9",
+   "15",
+   "10",
+   "13"
+  ],
+  "answerIndex": 0,
+  "solution": "f(f(f(x))) = a³x + b(a² + a + 1) = 8(2) + −1(7) = 9.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "tripleCompose",
+   "a": 2,
+   "b": -1,
+   "k": 2
+  }
+ },
+ {
+  "id": "srf-comp-u246",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 8.55,
+  "c": 0.25,
+  "stem": "f(x) = 2x + 2. Find f(f(f(−1))).",
+  "options": [
+   "−2",
+   "6",
+   "0",
+   "−6"
+  ],
+  "answerIndex": 1,
+  "solution": "f(f(f(x))) = a³x + b(a² + a + 1) = 8(−1) + 2(7) = 6.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "tripleCompose",
+   "a": 2,
+   "b": 2,
+   "k": -1
+  }
+ },
+ {
+  "id": "srf-comp-u247",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 8.4,
+  "c": 0.25,
+  "stem": "f(x) = −2x − 2. Find f(f(f(3))).",
+  "options": [
+   "−29",
+   "−24",
+   "−26",
+   "−30"
+  ],
+  "answerIndex": 3,
+  "solution": "f(f(f(x))) = a³x + b(a² + a + 1) = −8(3) + −2(3) = −30.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "tripleCompose",
+   "a": -2,
+   "b": -2,
+   "k": 3
+  }
+ },
+ {
+  "id": "srf-comp-u248",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 8.44,
+  "c": 0.25,
+  "stem": "f(x) = 2x + 1. Find f(f(f(−2))).",
+  "options": [
+   "−9",
+   "−15",
+   "−8",
+   "−13"
+  ],
+  "answerIndex": 0,
+  "solution": "f(f(f(x))) = a³x + b(a² + a + 1) = 8(−2) + 1(7) = −9.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "tripleCompose",
+   "a": 2,
+   "b": 1,
+   "k": -2
+  }
+ },
+ {
+  "id": "srf-comp-u249",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 8.6,
+  "c": 0.25,
+  "stem": "f(x) = 3x + 4. Find f(f(f(−2))).",
+  "options": [
+   "−50",
+   "−42",
+   "−2",
+   "−6"
+  ],
+  "answerIndex": 2,
+  "solution": "f(f(f(x))) = a³x + b(a² + a + 1) = 27(−2) + 4(13) = −2.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "tripleCompose",
+   "a": 3,
+   "b": 4,
+   "k": -2
+  }
+ },
+ {
+  "id": "srf-comp-u250",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 8.52,
+  "c": 0.25,
+  "stem": "f(x) = 3x − 3. Find f(f(f(3))).",
+  "options": [
+   "42",
+   "78",
+   "72",
+   "18"
+  ],
+  "answerIndex": 0,
+  "solution": "f(f(f(x))) = a³x + b(a² + a + 1) = 27(3) + −3(13) = 42.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "tripleCompose",
+   "a": 3,
+   "b": -3,
+   "k": 3
+  }
+ },
+ {
+  "id": "srf-comp-u251",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 8.66,
+  "c": 0.25,
+  "stem": "f(x) = −3x − 1. Find f(f(f(−1))).",
+  "options": [
+   "6",
+   "24",
+   "26",
+   "20"
+  ],
+  "answerIndex": 3,
+  "solution": "f(f(f(x))) = a³x + b(a² + a + 1) = −27(−1) + −1(7) = 20.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "tripleCompose",
+   "a": -3,
+   "b": -1,
+   "k": -1
+  }
+ },
+ {
+  "id": "srf-comp-u252",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 8.77,
+  "c": 0.25,
+  "stem": "f(x) = 2x − 3. Find f(f(f(−1))).",
+  "options": [
+   "−29",
+   "−11",
+   "−15",
+   "−17"
+  ],
+  "answerIndex": 0,
+  "solution": "f(f(f(x))) = a³x + b(a² + a + 1) = 8(−1) + −3(7) = −29.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "tripleCompose",
+   "a": 2,
+   "b": -3,
+   "k": -1
+  }
+ },
+ {
+  "id": "srf-comp-u253",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 8.55,
+  "c": 0.25,
+  "stem": "f(x) = 2x + 4. Find f(f(f(0))).",
+  "options": [
+   "28",
+   "29",
+   "4",
+   "12"
+  ],
+  "answerIndex": 0,
+  "solution": "f(f(f(x))) = a³x + b(a² + a + 1) = 8(0) + 4(7) = 28.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "tripleCompose",
+   "a": 2,
+   "b": 4,
+   "k": 0
+  }
+ },
+ {
+  "id": "srf-comp-u254",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 8.77,
+  "c": 0.25,
+  "stem": "f(x) = −2x + 4. Find f(f(f(−2))).",
+  "options": [
+   "24",
+   "28",
+   "20",
+   "29"
+  ],
+  "answerIndex": 1,
+  "solution": "f(f(f(x))) = a³x + b(a² + a + 1) = −8(−2) + 4(3) = 28.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "tripleCompose",
+   "a": -2,
+   "b": 4,
+   "k": -2
+  }
+ },
+ {
+  "id": "srf-comp-u255",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 8.65,
+  "c": 0.25,
+  "stem": "f(x) = −2x + 2. Find f(f(f(3))).",
+  "options": [
+   "−18",
+   "−22",
+   "−17",
+   "−12"
+  ],
+  "answerIndex": 0,
+  "solution": "f(f(f(x))) = a³x + b(a² + a + 1) = −8(3) + 2(3) = −18.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "tripleCompose",
+   "a": -2,
+   "b": 2,
+   "k": 3
+  }
+ },
+ {
+  "id": "srf-comp-u256",
+  "subTopicId": "comp",
+  "a": 1.7,
+  "b": 8.41,
+  "c": 0.25,
+  "stem": "f(x) = 2x + 4. Find f(f(f(−2))).",
+  "options": [
+   "−4",
+   "0",
+   "12",
+   "−12"
+  ],
+  "answerIndex": 2,
+  "solution": "f(f(f(x))) = a³x + b(a² + a + 1) = 8(−2) + 4(7) = 12.",
+  "status": "approved",
+  "source": "claude_generated",
+  "tags": [
+   "composition"
+  ],
+  "check": {
+   "kind": "tripleCompose",
+   "a": 2,
+   "b": 4,
+   "k": -2
+  }
+ }
+]
