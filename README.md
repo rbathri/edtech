@@ -18,15 +18,16 @@ curriculum pack and questions, never changing engine code. Models decide the num
 | `content/packs/maths-srf/notes.json` | 37 lesson notes covering every step from Class 6 to JEE Advanced |
 | `content/packs/maths-srf/questions.foundation.json` | 127 Class 6 to 8 questions |
 | `content/packs/maths-srf/questions.upper.json` | 256 Class 9-10 to JEE Advanced questions |
+| `content/packs/maths-srf/questions.class9.json` | 28 more Class 9-10 questions: intervals, absolute value, two-set word problems |
 | `content/packs/maths-srf/questions.sample.json` | 3 hand-written examples of the format, including draft and in-review statuses |
 | `content/packs/maths-srf/spot-check.csv` | 10% sample of the bank for a person to skim |
-| `content/tools/build-foundation.mjs`, `build-upper.mjs` | Rebuild the question files (fixed seed, same output every time) |
+| `content/tools/build-foundation.mjs`, `build-upper.mjs`, `build-class9.mjs` | Rebuild the question files (fixed seed, same output every time) |
 | `content/tools/check-bank.mjs` | Automated checks: structure, 4 distinct options, level range, duplicates, and every computed answer solved again by separate brute-force code |
 | `admin/review.html` | Question review screen. Open it in a browser, load the question files, mark each one, export a CSV |
 | `db/schema.sql` | Postgres schema: curriculum graph, notes, question bank with review, users and parents, responses, ability, SWOT, plan, gates, reports |
 | `db/seed.mjs` | Turns a pack into SQL. Safe to re-run |
 | `packages/engine/` | The engine: curriculum, ability (3PL IRT), adaptive test, SWOT, planner, daily loop and mocks, reports. 10 tests |
-| `apps/web/` | Next.js student app: phone login with one-time code, onboarding with parent consent, adaptive diagnostic, SWOT with student review, study plan, daily tasks (learn, practise, step test, revise), topic, gate and full mocks, progress report with WhatsApp share. Server code in `apps/web/lib`, tests in `apps/web/test` |
+| `apps/web/` | Next.js student app: phone login with one-time code, onboarding with parent consent, adaptive diagnostic, SWOT with student review, study plan, daily tasks (learn, practise, step test, revise), topic, gate and full mocks, progress report with WhatsApp share, ratings and problem reports, privacy notice, and a team area (`/admin`: pilot dashboard and question review) for phones in `ADMIN_PHONES`. Server code in `apps/web/lib`, tests in `apps/web/test` |
 | `.github/workflows/ci.yml` | CI: question checks, engine tests, database load on Postgres 16, web app tests, type check and build |
 
 ## Run it
@@ -51,7 +52,7 @@ Until an SMS provider is set up, the login code is shown on the screen. That hap
 
 ## Still to build (see the Phase 1 plan doc)
 
-- Admin review screen inside the app, and a parent login
+- A parent login
 - SMS provider for login codes (DLT registration in India)
 - `workers/intelligence`: Python IRT calibration job once real responses arrive
 - Move the review screen into the app, with student flags feeding it

@@ -38,6 +38,13 @@ const solve = {
   // build the four Venn regions and read the answer off them
   atLeastOne: c => (c.a - c.c) + (c.b - c.c) + c.c,
   neither: c => c.N - ((c.a - c.c) + (c.b - c.c) + c.c),
+  // Class 9-10 additions (build-class9.mjs)
+  intervalIntersect: c => upto(-100, 100).filter(x => (c.lo1 === '[' ? x >= c.a : x > c.a) && (c.hi1 === ']' ? x <= c.b : x < c.b)
+    && (c.lo2 === '[' ? x >= c.c : x > c.c) && (c.hi2 === ']' ? x <= c.d : x < c.d)).length,
+  absWithin: c => upto(-100, 100).filter(x => (c.strict ? Math.abs(x - c.p) < c.q : Math.abs(x - c.p) <= c.q)).length,
+  onlyA: c => { const both = c.a + c.b - c.u; return c.a - both; },
+  bothFromUnion: c => { for (let x = 0; x <= Math.min(c.a, c.b); x++) if ((c.a - x) + (c.b - x) + x === c.u) return x; throw new Error('no overlap fits'); },
+  exactlyOne: c => (c.a - c.c) + (c.b - c.c),
   onlyFirst: c => c.a - c.c,
   pairEquality: c => { let x = -100, y = -100; for (let t = -100; t <= 100; t++) { if (t + c.a === c.c) x = t; if (t - c.b === c.d) y = t; } return x + y; },
   quadrant: c => ['Third quadrant', 'Second quadrant', 'Fourth quadrant', 'First quadrant'][(c.p > 0 ? 2 : 0) + (c.q > 0 ? 1 : 0)],

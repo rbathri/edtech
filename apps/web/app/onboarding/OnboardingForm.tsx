@@ -46,7 +46,7 @@ export function OnboardingForm({ classes, exams, initial }: { classes: string[];
         <div className="field"><label htmlFor="parentPhone">Parent&apos;s mobile</label><input id="parentPhone" name="parentPhone" type="tel" inputMode="tel" />{err('parentPhone')}</div>
       </div>
       <div className="field"><label><input type="checkbox" name="whatsappOptIn" defaultChecked /> Send my parent a weekly progress report on WhatsApp</label></div>
-      {!adult || consent === 'parent' ? <p className="small mute">By continuing, you confirm that your parent or guardian has agreed to you using this app.</p> : null}
+      {!adult || consent === 'parent' ? <p className="small mute">By continuing, you confirm that your parent or guardian has read the <a href="/privacy" target="_blank">privacy notice</a> and agreed to you using this app.</p> : <p className="small mute">By continuing, you agree to the <a href="/privacy" target="_blank">privacy notice</a>.</p>}
       <button className="pri" disabled={pending}>{pending ? 'Saving…' : 'Save and start the assessment'}</button>
     </form>
   );

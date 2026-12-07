@@ -262,3 +262,18 @@ alter table test_session
 create index test_session_student on test_session (student_id, started_at desc);
 create index study_log_student on study_log (student_id, day);
 alter table response add column choice smallint;   -- option picked, for the answer review
+
+-- ---------- pilot feedback and team view (week 8) ----------
+alter table swot_snapshot add column accuracy_rating smallint check (accuracy_rating between 1 and 5);  -- "my SWOT is accurate"
+create table step_rating (
+  student_id   uuid references app_user(id) on delete cascade,
+  sub_topic_id text references sub_topic(id),
+  level        smallint not null,
+  rating       smallint not null check (rating between 1 and 5),   -- how good the notes and questions were
+  comment      text,
+  created_at   timestamptz not null default now(),
+  primary key (student_id, sub_topic_id, level)
+);
+-- Student flags go into item_review with verdict 'student_flag', reviewer = the student, notes = reason.
+alter table item_review add column resolved_at timestamptz;
+create index item_review_open on item_review (item_id) where resolved_at is null;
