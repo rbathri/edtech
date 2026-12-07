@@ -56,4 +56,5 @@ Until an SMS provider is set up, the login code is shown on the screen. That hap
 - SMS provider for login codes (DLT registration in India)
 - `workers/intelligence`: Python IRT calibration job once real responses arrive
 - Move the review screen into the app, with student flags feeding it
+- Parent message in 9 Indian languages: Claude rewrites the wording only, every number is checked against the template (needs `ANTHROPIC_API_KEY`; English template otherwise). Built.
 - Automatic WhatsApp sending for parent reports (WhatsApp Business API). Until then the student shares the report with one tap (wa.me link)

@@ -2,11 +2,11 @@
 import { useState, useTransition } from 'react';
 import { shareReportAction } from '../actions';
 
-export function ShareReport({ period, hasPhone }: { period: number; hasPhone: boolean }) {
+export function ShareReport({ period, lang, hasPhone }: { period: number; lang: string; hasPhone: boolean }) {
   const [done, setDone] = useState<string | null>(null);
   const [pending, start] = useTransition();
   const share = (open: boolean) => start(async () => {
-    const r = await shareReportAction(period);
+    const r = await shareReportAction(period, lang);
     try { await navigator.clipboard.writeText(r.text); } catch { /* clipboard may be blocked; WhatsApp link still works */ }
     setDone(open ? 'Opening WhatsApp…' : 'Copied. Paste it into WhatsApp.');
     if (open) window.open(r.link, '_blank', 'noopener');

@@ -119,3 +119,14 @@ test('report: numbers, status and parent text', async () => {
   assert.equal(lazy.rag, 'red');
   assert.equal(lazy.concern, 'No study logged for 4 days.');
 });
+
+test('parent message guard: only numbers from the template, Indian digits included', async () => {
+  const { sameNumbersOnly, toAsciiDigits, parentRewritePrompt } = await import('../src/index.js');
+  const src = 'Effort: studied 5 h 40 min of 6 h 40 min planned (85%). Progress: level 5.3 → 5.8 of the 8 needed. (7 Dec 2026)';
+  assert.equal(sameNumbersOnly('Asha studied 5 h 40 min, 85% of the plan, and is at level 5.8 of 8.', src), true);
+  assert.equal(sameNumbersOnly('Asha studied 340 minutes.', src), false);
+  assert.equal(toAsciiDigits('८५%'), '85%');
+  assert.equal(sameNumbersOnly('आशा ने योजना का ८५% पढ़ा।', src), true);
+  assert.equal(sameNumbersOnly('आशा ने योजना का ९०% पढ़ा।', src), false);
+  assert.match(parentRewritePrompt(src, 'Hindi').system, /Write in Hindi/);
+});
