@@ -1,0 +1,830 @@
+[
+  {
+    "subTopicId": "venn",
+    "level": 3,
+    "title": "Complement, difference and counting with Venn diagrams",
+    "intro": "Imagine a class of 40 students where some like cricket, some like football, and some like both. How many like neither? How many like only cricket? Venn diagrams answer such questions in a few seconds. Today we add two new operations, complement and difference, and learn the most important counting rule of this unit.",
+    "sections": [
+      {
+        "heading": "Complement: A′",
+        "body": [
+          "The complement of A, written A′, is everything in the universal set U that is not in A.",
+          "So A and A′ together make up U, and they never overlap: A ∪ A′ = U and A ∩ A′ = ∅.",
+          "For counting, n(A′) = n(U) − n(A). If 40 students are in the class and 25 like cricket, 15 do not."
+        ],
+        "diagram": {
+          "type": "venn1",
+          "label": "A",
+          "inside": "A",
+          "outside": "A′",
+          "shade": [
+            "out"
+          ],
+          "caption": "The shaded area outside the circle, but inside U, is the complement A′."
+        }
+      },
+      {
+        "heading": "Difference: A − B",
+        "body": [
+          "A − B contains the elements of A that are not in B. In a Venn diagram it is the part of circle A outside circle B, often called “only A”.",
+          "Order matters: A − B and B − A are different sets. A − B is “only A”; B − A is “only B”.",
+          "For counting, n(A − B) = n(A) − n(A ∩ B)."
+        ],
+        "diagram": {
+          "type": "venn2",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "regions": {
+            "a": "A − B",
+            "ab": "A ∩ B",
+            "b": "B − A"
+          },
+          "shade": [
+            "a"
+          ],
+          "caption": "The shaded crescent is A − B: inside A but outside B."
+        }
+      },
+      {
+        "heading": "The counting rule for two sets",
+        "body": [
+          "If we add n(A) and n(B), the students in the overlap are counted twice, once in each circle. So we subtract the overlap once:",
+          "n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+          "Then: only A = n(A) − n(A ∩ B), only B = n(B) − n(A ∩ B), and neither = n(U) − n(A ∪ B). Always fill the overlap first, then the “only” parts, then the outside."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Cricket and football",
+        "problem": "In a class of 40 students, 25 like cricket, 18 like football and 10 like both. How many like at least one game? How many like neither? How many like only cricket?",
+        "diagram": {
+          "type": "venn2",
+          "labels": [
+            "Cricket",
+            "Football"
+          ],
+          "regions": {
+            "a": "15",
+            "ab": "10",
+            "b": "8",
+            "out": "7"
+          },
+          "universe": "Class: 40",
+          "caption": "Overlap 10 first, then only cricket 25 − 10 = 15, only football 18 − 10 = 8, and outside 40 − 33 = 7."
+        },
+        "steps": [
+          "Put the overlap in first: 10 like both.",
+          "Only cricket = 25 − 10 = 15. Only football = 18 − 10 = 8.",
+          "At least one = 15 + 10 + 8 = 33, which matches 25 + 18 − 10 = 33.",
+          "Neither = 40 − 33 = 7."
+        ],
+        "answer": "At least one: 33. Neither: 7. Only cricket: 15.",
+        "check": {
+          "kind": "neither",
+          "N": 40,
+          "a": 25,
+          "b": 18,
+          "c": 10,
+          "expect": 7
+        }
+      },
+      {
+        "title": "Difference of sets",
+        "problem": "A = {1, 2, 3, 4, 5, 6} and B = {4, 5, 6, 7, 8}. Find A − B and B − A.",
+        "steps": [
+          "A − B: go through A and remove anything that is also in B. Remove 4, 5, 6.",
+          "So A − B = {1, 2, 3}.",
+          "B − A: go through B and remove 4, 5, 6. So B − A = {7, 8}."
+        ],
+        "answer": "A − B = {1, 2, 3} and B − A = {7, 8}.",
+        "check": {
+          "kind": "difference",
+          "A": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "B": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "expect": "{1, 2, 3}"
+        }
+      },
+      {
+        "title": "Complement",
+        "problem": "U = {1, 2, …, 20}. A is the set of multiples of 3 in U. How many elements does A′ have?",
+        "steps": [
+          "Multiples of 3 up to 20: ⌊20 ÷ 3⌋ = 6. They are 3, 6, 9, 12, 15, 18.",
+          "n(A′) = n(U) − n(A) = 20 − 6.",
+          "So n(A′) = 14."
+        ],
+        "answer": "n(A′) = 14.",
+        "check": {
+          "kind": "complementCount",
+          "N": 20,
+          "k": 3,
+          "expect": 14
+        }
+      }
+    ],
+    "keyNotes": [
+      "A′ = everything in U outside A; n(A′) = n(U) − n(A).",
+      "A − B = only A; n(A − B) = n(A) − n(A ∩ B).",
+      "n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+      "Neither = n(U) − n(A ∪ B).",
+      "Fill a Venn diagram from the inside out: overlap, then only parts, then outside."
+    ],
+    "applications": [
+      {
+        "title": "Surveys",
+        "text": "Newspapers report results like “60% read Hindi papers, 50% English papers, 25% both”. The union rule tells how many read at least one."
+      },
+      {
+        "title": "Exam results",
+        "text": "A school can find how many students passed neither Maths nor Science from the pass lists, without checking every name."
+      }
+    ],
+    "mistakes": [
+      "Adding n(A) + n(B) and forgetting to subtract the overlap.",
+      "Writing the total of A inside the “only A” part of the diagram.",
+      "Treating A − B and B − A as the same."
+    ]
+  },
+  {
+    "subTopicId": "venn",
+    "level": 4,
+    "title": "The union formula and finding the missing number",
+    "intro": "The union formula connects four numbers: n(A), n(B), n(A ∩ B) and n(A ∪ B). If you know any three, you can find the fourth. Class 9 and 10 questions, and many quick CUET questions, are exactly this. Today we practise using the formula in every direction.",
+    "sections": [
+      {
+        "heading": "Why we subtract the overlap",
+        "body": [
+          "Picture the two circles. When you count everyone in A and then everyone in B, the people in the middle are counted twice.",
+          "So n(A) + n(B) is too big by exactly n(A ∩ B). Subtracting it once gives the true count: n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+          "If A and B are disjoint, the overlap is 0 and the union is simply n(A) + n(B)."
+        ],
+        "diagram": {
+          "type": "venn2",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "regions": {
+            "a": "n(A) − x",
+            "ab": "x",
+            "b": "n(B) − x"
+          },
+          "caption": "With x in the overlap, the three parts are n(A) − x, x and n(B) − x. Adding them gives n(A) + n(B) − x."
+        }
+      },
+      {
+        "heading": "Using the formula backwards",
+        "body": [
+          "Rearranged: n(A ∩ B) = n(A) + n(B) − n(A ∪ B). This finds the overlap from the totals.",
+          "Also: n(A) = n(A ∪ B) − n(B) + n(A ∩ B), and similarly for n(B).",
+          "A useful check: the overlap can never be bigger than the smaller set, and the union can never be smaller than the bigger set."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Find the union",
+        "problem": "n(A) = 26, n(B) = 16 and n(A ∩ B) = 9. Find n(A ∪ B).",
+        "steps": [
+          "Use n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+          "Substitute: 26 + 16 − 9.",
+          "= 33."
+        ],
+        "answer": "n(A ∪ B) = 33.",
+        "check": {
+          "kind": "atLeastOne",
+          "a": 26,
+          "b": 16,
+          "c": 9,
+          "expect": 33
+        }
+      },
+      {
+        "title": "Find the overlap",
+        "problem": "In a group of 50 people, 35 speak Hindi and 25 speak English, and everyone speaks at least one of the two. How many speak both?",
+        "diagram": {
+          "type": "venn2",
+          "labels": [
+            "Hindi",
+            "English"
+          ],
+          "regions": {
+            "a": "25",
+            "ab": "10",
+            "b": "15",
+            "out": "0"
+          },
+          "universe": "50 people",
+          "caption": "Both = 35 + 25 − 50 = 10, so only Hindi is 25 and only English is 15."
+        },
+        "steps": [
+          "Everyone speaks at least one, so n(H ∪ E) = 50.",
+          "n(H ∩ E) = n(H) + n(E) − n(H ∪ E) = 35 + 25 − 50.",
+          "= 10."
+        ],
+        "answer": "10 people speak both.",
+        "check": {
+          "kind": "bothFromUnion",
+          "a": 35,
+          "b": 25,
+          "u": 50,
+          "expect": 10
+        }
+      },
+      {
+        "title": "Only one set",
+        "problem": "n(A) = 30, n(B) = 22 and n(A ∪ B) = 40. Find n(A − B).",
+        "steps": [
+          "First the overlap: n(A ∩ B) = 30 + 22 − 40 = 12.",
+          "Only A = n(A) − n(A ∩ B) = 30 − 12.",
+          "= 18."
+        ],
+        "answer": "n(A − B) = 18.",
+        "check": {
+          "kind": "onlyA",
+          "a": 30,
+          "b": 22,
+          "u": 40,
+          "expect": 18
+        }
+      }
+    ],
+    "keyNotes": [
+      "n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+      "n(A ∩ B) = n(A) + n(B) − n(A ∪ B).",
+      "Disjoint sets: n(A ∪ B) = n(A) + n(B).",
+      "n(A − B) = n(A) − n(A ∩ B) = n(A ∪ B) − n(B).",
+      "Check: overlap ≤ smaller set; union ≥ bigger set."
+    ],
+    "applications": [
+      {
+        "title": "Event planning",
+        "text": "If 120 people registered for the dance and 80 for the drama, and 30 for both, the organisers need seats for 170, not 200."
+      },
+      {
+        "title": "Mobile networks",
+        "text": "A survey of phones with Jio or Airtel SIMs uses the overlap to avoid counting dual-SIM users twice."
+      }
+    ],
+    "mistakes": [
+      "Adding the overlap instead of subtracting it.",
+      "Using the total group size as n(A ∪ B) when some people are in neither set.",
+      "Getting an overlap larger than one of the sets and not noticing."
+    ]
+  },
+  {
+    "subTopicId": "venn",
+    "level": 5,
+    "title": "Complements, differences and De Morgan’s laws",
+    "intro": "In Class 11 the set algebra becomes more powerful. De Morgan’s laws tell us how a complement acts on a union or an intersection, and they turn hard-looking questions such as n(A′ ∩ B′) into one-line answers. Today we see the laws in Venn diagrams, and use them to count.",
+    "sections": [
+      {
+        "heading": "De Morgan’s laws",
+        "body": [
+          "First law: (A ∪ B)′ = A′ ∩ B′. Outside the union means outside A and outside B, which is the region outside both circles.",
+          "Second law: (A ∩ B)′ = A′ ∪ B′. Not in both means missing from at least one of them.",
+          "A memory trick: the complement flips ∪ into ∩ and ∩ into ∪, and puts a dash on each set."
+        ],
+        "diagram": {
+          "type": "venn2",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "shade": [
+            "out"
+          ],
+          "caption": "The shaded area outside both circles is (A ∪ B)′, which is the same as A′ ∩ B′."
+        }
+      },
+      {
+        "heading": "The complement of an intersection",
+        "body": [
+          "(A ∩ B)′ is everything except the overlap. That is the two crescents and the outside together.",
+          "So n((A ∩ B)′) = n(U) − n(A ∩ B) = n(A′ ∪ B′)."
+        ],
+        "diagram": {
+          "type": "venn2",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "shade": [
+            "a",
+            "b",
+            "out"
+          ],
+          "caption": "Everything except the overlap is shaded: (A ∩ B)′ = A′ ∪ B′."
+        }
+      },
+      {
+        "heading": "Useful identities",
+        "body": [
+          "A − B = A ∩ B′: in A and not in B.",
+          "n(A − B) = n(A) − n(A ∩ B), and n(A − B) + n(A ∩ B) + n(B − A) = n(A ∪ B).",
+          "Symmetric difference: (A − B) ∪ (B − A) holds the elements in exactly one of the sets, and its size is n(A) + n(B) − 2n(A ∩ B)."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Neither set, by De Morgan",
+        "problem": "n(U) = 89, n(A) = 48, n(B) = 33 and n(A ∩ B) = 15. Find n(A′ ∩ B′).",
+        "steps": [
+          "By De Morgan, A′ ∩ B′ = (A ∪ B)′.",
+          "n(A ∪ B) = 48 + 33 − 15 = 66.",
+          "n(A′ ∩ B′) = n(U) − n(A ∪ B) = 89 − 66 = 23."
+        ],
+        "answer": "n(A′ ∩ B′) = 23.",
+        "check": {
+          "kind": "neither",
+          "N": 89,
+          "a": 48,
+          "b": 33,
+          "c": 15,
+          "expect": 23
+        }
+      },
+      {
+        "title": "Complement of an intersection",
+        "problem": "n(U) = 60, n(A) = 30, n(B) = 25, n(A ∪ B) = 45. Find n(A′ ∪ B′).",
+        "steps": [
+          "By De Morgan, A′ ∪ B′ = (A ∩ B)′.",
+          "n(A ∩ B) = 30 + 25 − 45 = 10.",
+          "n(A′ ∪ B′) = 60 − 10 = 50."
+        ],
+        "answer": "n(A′ ∪ B′) = 50.",
+        "check": {
+          "kind": "compute",
+          "expr": "60 - (30 + 25 - 45)",
+          "expect": 50
+        }
+      },
+      {
+        "title": "Exactly one of two sets",
+        "problem": "n(A) = 40, n(B) = 35 and n(A ∩ B) = 12. How many elements are in exactly one of A and B?",
+        "steps": [
+          "Only A = 40 − 12 = 28. Only B = 35 − 12 = 23.",
+          "Exactly one = 28 + 23 = 51.",
+          "Formula check: n(A) + n(B) − 2n(A ∩ B) = 75 − 24 = 51."
+        ],
+        "answer": "51 elements.",
+        "check": {
+          "kind": "exactlyOne",
+          "a": 40,
+          "b": 35,
+          "c": 12,
+          "expect": 51
+        }
+      }
+    ],
+    "keyNotes": [
+      "(A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′.",
+      "n(A′ ∩ B′) = n(U) − n(A ∪ B): the “neither” count.",
+      "n(A′ ∪ B′) = n(U) − n(A ∩ B).",
+      "A − B = A ∩ B′.",
+      "Exactly one of A, B: n(A) + n(B) − 2n(A ∩ B)."
+    ],
+    "applications": [
+      {
+        "title": "Search engines",
+        "text": "Searching for pages with neither “ads” nor “spam” is the set (Ads ∪ Spam)′ = Ads′ ∩ Spam′, De Morgan in action."
+      },
+      {
+        "title": "Logic circuits",
+        "text": "Computer chips use De Morgan’s laws to build every logic gate from NAND gates alone."
+      }
+    ],
+    "mistakes": [
+      "Writing (A ∪ B)′ = A′ ∪ B′. The union must flip to an intersection.",
+      "Forgetting n(U) when finding a complement.",
+      "Using n(A) + n(B) − n(A ∩ B) for “exactly one”; that is “at least one”."
+    ]
+  },
+  {
+    "subTopicId": "venn",
+    "level": 6,
+    "title": "Two-set survey problems with the region method",
+    "intro": "Board exams love long word problems: surveys of students, readers or customers, with numbers given in a mixed-up order. The safest way is the region method: give each part of the Venn diagram its own number, write one equation per fact, and solve. Today we master that method for two sets.",
+    "sections": [
+      {
+        "heading": "Four regions, four unknowns",
+        "body": [
+          "Two sets split U into four regions: only A, both, only B, and neither. Call them p, x, q and r.",
+          "Every fact in a question is a sum of some of these: n(A) = p + x, n(B) = x + q, n(A ∪ B) = p + x + q, n(U) = p + x + q + r.",
+          "Write each fact as an equation, then find the regions one at a time, starting with the overlap."
+        ],
+        "diagram": {
+          "type": "venn2",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "regions": {
+            "a": "p",
+            "ab": "x",
+            "b": "q",
+            "out": "r"
+          },
+          "caption": "The four regions: p = only A, x = both, q = only B, r = neither."
+        }
+      },
+      {
+        "heading": "Reading the wording",
+        "body": [
+          "“A” or “like A” means the whole circle: p + x. “Only A” means p.",
+          "“At least one” means p + x + q. “Exactly one” means p + q. “Neither” or “none” means r.",
+          "Percentages work exactly the same way: treat the whole group as 100."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "A newspaper survey",
+        "problem": "In a survey of 600 students, 150 drink tea, 225 drink coffee and 100 drink both. How many drink neither?",
+        "diagram": {
+          "type": "venn2",
+          "labels": [
+            "Tea",
+            "Coffee"
+          ],
+          "regions": {
+            "a": "50",
+            "ab": "100",
+            "b": "125",
+            "out": "325"
+          },
+          "universe": "600 students",
+          "caption": "Both 100, only tea 50, only coffee 125, neither 600 − 275 = 325."
+        },
+        "steps": [
+          "Both: x = 100.",
+          "Only tea: p = 150 − 100 = 50. Only coffee: q = 225 − 100 = 125.",
+          "At least one: 50 + 100 + 125 = 275.",
+          "Neither: r = 600 − 275 = 325."
+        ],
+        "answer": "325 students drink neither.",
+        "check": {
+          "kind": "neither",
+          "N": 600,
+          "a": 150,
+          "b": 225,
+          "c": 100,
+          "expect": 325
+        }
+      },
+      {
+        "title": "With percentages",
+        "problem": "In a town, 65% of families read paper A, 40% read paper B and 20% read both. What percentage read only one of the two papers?",
+        "steps": [
+          "Only A = 65 − 20 = 45%.",
+          "Only B = 40 − 20 = 20%.",
+          "Exactly one = 45 + 20 = 65%."
+        ],
+        "answer": "65% read exactly one paper.",
+        "check": {
+          "kind": "exactlyOne",
+          "a": 65,
+          "b": 40,
+          "c": 20,
+          "expect": 65
+        }
+      },
+      {
+        "title": "Working backwards",
+        "problem": "In a class of 35, 24 like maths, 16 like science and 2 like neither. How many like both?",
+        "steps": [
+          "At least one = 35 − 2 = 33.",
+          "Both = 24 + 16 − 33 = 7.",
+          "Check: only maths 17, both 7, only science 9, neither 2. Total 35."
+        ],
+        "answer": "7 students like both.",
+        "check": {
+          "kind": "bothFromUnion",
+          "a": 24,
+          "b": 16,
+          "u": 33,
+          "expect": 7
+        }
+      }
+    ],
+    "keyNotes": [
+      "Name the four regions: only A, both, only B, neither.",
+      "Fill the overlap first, then the only parts, then the outside.",
+      "“A” = whole circle; “only A” = crescent.",
+      "At least one = only A + both + only B. Exactly one = only A + only B.",
+      "Always check that the four regions add up to n(U)."
+    ],
+    "applications": [
+      {
+        "title": "Market research",
+        "text": "A company asks 1000 customers whether they use its app, its website or both. The region method shows how many it reaches only through the app."
+      },
+      {
+        "title": "Hospital records",
+        "text": "Counting patients with diabetes, high blood pressure, both or neither helps a hospital plan its clinics."
+      }
+    ],
+    "mistakes": [
+      "Putting the total for a set into its “only” region.",
+      "Forgetting the people outside both circles.",
+      "Mixing “at least one” with “exactly one”."
+    ]
+  },
+  {
+    "subTopicId": "venn",
+    "level": 7,
+    "title": "Three sets and the inclusion-exclusion principle",
+    "intro": "With three sets, there are eight regions instead of four, and the union formula gets one more twist. Today we derive the three-set formula, see why the centre is added back, and practise filling a three-circle Venn diagram from the centre outward. This is standard for CUET, CA Foundation and JEE Main.",
+    "sections": [
+      {
+        "heading": "The formula",
+        "body": [
+          "n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A ∩ B) − n(B ∩ C) − n(C ∩ A) + n(A ∩ B ∩ C).",
+          "Add the singles, subtract the pairs, add the triple. This pattern is called inclusion-exclusion.",
+          "Why add back the centre? It is counted 3 times in the singles and removed 3 times in the pairs, so after those steps it is counted 0 times. Adding it once fixes that."
+        ],
+        "diagram": {
+          "type": "venn3",
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "regions": {
+            "abc": "centre"
+          },
+          "shade": [
+            "abc"
+          ],
+          "caption": "The centre: counted in A, B and C (3 times), removed in A ∩ B, B ∩ C, C ∩ A (3 times), so it must be added back once."
+        }
+      },
+      {
+        "heading": "Filling the eight regions",
+        "body": [
+          "Start in the centre with n(A ∩ B ∩ C).",
+          "Then each “exactly two” region: for example only A and B = n(A ∩ B) − n(A ∩ B ∩ C).",
+          "Then each “only one” region: only A = n(A) − (the two A-pair regions) − centre. Finally, outside = n(U) − n(A ∪ B ∪ C)."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "The union of three sets",
+        "problem": "n(A) = 20, n(B) = 18, n(C) = 15, n(A ∩ B) = 7, n(B ∩ C) = 6, n(C ∩ A) = 5 and n(A ∩ B ∩ C) = 3. Find n(A ∪ B ∪ C).",
+        "diagram": {
+          "type": "venn3",
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "regions": {
+            "abc": "3",
+            "ab": "4",
+            "bc": "3",
+            "ca": "2",
+            "a": "11",
+            "b": "8",
+            "c": "7"
+          },
+          "caption": "Centre 3; pairs-only 7 − 3 = 4, 6 − 3 = 3, 5 − 3 = 2; only A = 20 − 4 − 2 − 3 = 11, only B = 8, only C = 7."
+        },
+        "steps": [
+          "Add the singles: 20 + 18 + 15 = 53.",
+          "Subtract the pairs: 7 + 6 + 5 = 18, so 53 − 18 = 35.",
+          "Add the triple: 35 + 3 = 38.",
+          "Check with the regions: 11 + 8 + 7 + 4 + 3 + 2 + 3 = 38."
+        ],
+        "answer": "n(A ∪ B ∪ C) = 38.",
+        "check": {
+          "kind": "threeUnion",
+          "A": 20,
+          "B": 18,
+          "C": 15,
+          "AB": 7,
+          "BC": 6,
+          "CA": 5,
+          "ABC": 3,
+          "expect": 38
+        }
+      },
+      {
+        "title": "Only one subject",
+        "problem": "In a group, 20 study physics (P), 18 chemistry (C), 15 maths (M); 7 study P and C, 6 study C and M, 5 study M and P, and 3 study all three. How many study only maths?",
+        "steps": [
+          "Only M and C = 6 − 3 = 3. Only M and P = 5 − 3 = 2.",
+          "Only M = 15 − 3 − 2 − 3.",
+          "= 7."
+        ],
+        "answer": "7 study only maths.",
+        "check": {
+          "kind": "compute",
+          "expr": "15 - (6 - 3) - (5 - 3) - 3",
+          "expect": 7
+        }
+      },
+      {
+        "title": "Find the centre",
+        "problem": "n(A ∪ B ∪ C) = 50, n(A) = 25, n(B) = 22, n(C) = 20, n(A ∩ B) = 8, n(B ∩ C) = 7 and n(C ∩ A) = 6. Find n(A ∩ B ∩ C).",
+        "steps": [
+          "Use the formula with the centre as x: 50 = 25 + 22 + 20 − 8 − 7 − 6 + x.",
+          "50 = 46 + x.",
+          "x = 4."
+        ],
+        "answer": "n(A ∩ B ∩ C) = 4.",
+        "check": {
+          "kind": "threeUnion",
+          "A": 25,
+          "B": 22,
+          "C": 20,
+          "AB": 8,
+          "BC": 7,
+          "CA": 6,
+          "ABC": 4,
+          "expect": 50,
+          "silent": true
+        }
+      }
+    ],
+    "keyNotes": [
+      "n(A ∪ B ∪ C) = Σn(A) − Σn(A ∩ B) + n(A ∩ B ∩ C).",
+      "Singles in, pairs out, triple back in.",
+      "Fill the diagram from the centre outward.",
+      "Only A = n(A) − n(A ∩ B) − n(A ∩ C) + n(A ∩ B ∩ C).",
+      "The seven inside regions add up to the union."
+    ],
+    "applications": [
+      {
+        "title": "Course planning",
+        "text": "A coaching centre with physics, chemistry and maths batches uses the three-set formula to know how many different students it teaches."
+      },
+      {
+        "title": "Online streaming",
+        "text": "A survey of who watches on three platforms needs inclusion-exclusion so that people with several subscriptions are counted once."
+      }
+    ],
+    "mistakes": [
+      "Forgetting to add back n(A ∩ B ∩ C).",
+      "Putting n(A ∩ B) into the “only A and B” region without removing the centre.",
+      "Starting from the outside instead of the centre."
+    ]
+  },
+  {
+    "subTopicId": "venn",
+    "level": 8,
+    "title": "Exactly one, exactly two, and the largest and smallest overlap",
+    "intro": "JEE Main asks two kinds of harder Venn questions. The first asks for the number in exactly one or exactly two sets. The second gives percentages and asks for the smallest or largest possible overlap. Today we build formulas for both, and learn the reasoning that makes them easy.",
+    "sections": [
+      {
+        "heading": "Exactly two and exactly one",
+        "body": [
+          "Exactly two of A, B, C = Σn(A ∩ B) − 3·n(A ∩ B ∩ C). Each pair count includes the centre once, and there are three pairs.",
+          "Exactly one = Σn(A) − 2·Σn(A ∩ B) + 3·n(A ∩ B ∩ C).",
+          "Check: exactly one + exactly two + all three = n(A ∪ B ∪ C)."
+        ],
+        "diagram": {
+          "type": "venn3",
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "regions": {
+            "a": "1",
+            "b": "1",
+            "c": "1",
+            "ab": "2",
+            "bc": "2",
+            "ca": "2",
+            "abc": "3"
+          },
+          "caption": "Each region is labelled with how many of the sets it lies in: 1 for exactly one, 2 for exactly two, 3 for the centre."
+        }
+      },
+      {
+        "heading": "Smallest and largest overlap",
+        "body": [
+          "For two sets inside a group of size N: the overlap is at most the smaller of n(A) and n(B), because it sits inside both.",
+          "It is at least n(A) + n(B) − N, because the union can never be bigger than N. If that number is negative, the smallest overlap is 0.",
+          "So max(0, n(A) + n(B) − N) ≤ n(A ∩ B) ≤ min(n(A), n(B))."
+        ],
+        "diagram": {
+          "type": "numberLine",
+          "min": 0,
+          "max": 100,
+          "step": 10,
+          "intervals": [
+            {
+              "from": 0,
+              "to": 70,
+              "lo": "[",
+              "hi": "]",
+              "label": "A: 70%"
+            },
+            {
+              "from": 50,
+              "to": 100,
+              "lo": "[",
+              "hi": "]",
+              "label": "B: 50% pushed right"
+            }
+          ],
+          "caption": "Push A to the left and B to the right: they must still overlap from 50 to 70, so at least 20% are in both."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "title": "Exactly one paper",
+        "problem": "In a survey, 20 read paper A, 18 read B, 15 read C; 7 read A and B, 6 read B and C, 5 read C and A, and 3 read all three. How many read exactly one paper? Exactly two?",
+        "steps": [
+          "Σn(A) = 53, Σn(A ∩ B) = 18, n(A ∩ B ∩ C) = 3.",
+          "Exactly two = 18 − 3 × 3 = 9.",
+          "Exactly one = 53 − 2 × 18 + 3 × 3 = 53 − 36 + 9 = 26.",
+          "Check: 26 + 9 + 3 = 38 = n(A ∪ B ∪ C)."
+        ],
+        "answer": "Exactly one: 26. Exactly two: 9.",
+        "check": {
+          "kind": "threeExactlyOne",
+          "A": 20,
+          "B": 18,
+          "C": 15,
+          "AB": 7,
+          "BC": 6,
+          "CA": 5,
+          "ABC": 3,
+          "expect": 26
+        }
+      },
+      {
+        "title": "Smallest overlap",
+        "problem": "In a city, 70% of people like tea and 50% like coffee. What is the smallest possible percentage who like both?",
+        "steps": [
+          "The union cannot be more than 100%.",
+          "So both ≥ 70 + 50 − 100 = 20.",
+          "This is reached when everyone likes at least one drink."
+        ],
+        "answer": "At least 20%.",
+        "check": {
+          "kind": "compute",
+          "expr": "Math.min(...range(0, 50).filter(x => 70 + 50 - x <= 100))",
+          "expect": 20
+        }
+      },
+      {
+        "title": "Range of the overlap",
+        "problem": "In a class of 60, 42 play cricket and 35 play football. Between which values must the number who play both lie?",
+        "steps": [
+          "Largest: the overlap fits inside the smaller set, so at most 35.",
+          "Smallest: 42 + 35 − 60 = 17.",
+          "So the number who play both is from 17 to 35."
+        ],
+        "answer": "From 17 to 35.",
+        "check": {
+          "kind": "compute",
+          "expr": "(() => { const ok = range(0, 35).filter(x => 42 + 35 - x <= 60); return ok[0] + ' to ' + ok[ok.length - 1]; })()",
+          "expect": "17 to 35"
+        }
+      }
+    ],
+    "keyNotes": [
+      "Exactly two = Σn(A ∩ B) − 3n(A ∩ B ∩ C).",
+      "Exactly one = Σn(A) − 2Σn(A ∩ B) + 3n(A ∩ B ∩ C).",
+      "Exactly one + exactly two + all three = union.",
+      "max(0, n(A) + n(B) − N) ≤ n(A ∩ B) ≤ min(n(A), n(B)).",
+      "For least overlap, make the union as big as possible."
+    ],
+    "applications": [
+      {
+        "title": "Polls",
+        "text": "If 70% support plan A and 50% support plan B, a reporter can say for sure that at least 20% support both, without asking anyone again."
+      },
+      {
+        "title": "Quality checks",
+        "text": "If 95% of phones pass test 1 and 92% pass test 2, at least 87% pass both, which is the minimum a factory can promise."
+      }
+    ],
+    "mistakes": [
+      "Subtracting the centre only once in “exactly two”.",
+      "Forgetting the 0 floor when n(A) + n(B) is less than N.",
+      "Taking the largest overlap as n(A) + n(B) instead of the smaller set."
+    ]
+  }
+]

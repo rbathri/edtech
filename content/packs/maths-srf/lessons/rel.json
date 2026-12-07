@@ -1,0 +1,389 @@
+[
+  {
+    "subTopicId": "rel",
+    "level": 5,
+    "title": "What a relation is",
+    "intro": "“Is the father of”, “is less than”, “divides”: these all link one object to another. In mathematics such a link is called a relation, and it is defined in a very simple way, as a set of ordered pairs. Today we learn that definition, how to list a relation from a rule, and how to find its domain and range. This is the bridge from sets to functions.",
+    "sections": [
+      {
+        "heading": "A relation is a set of pairs",
+        "body": [
+          "A relation R from a set A to a set B is any subset of A × B. When (a, b) ∈ R, we say a is related to b and write a R b.",
+          "Usually a rule tells us which pairs to take. For example, from A = {1, 2, 3, 4, 5} to itself, R = {(a, b) : b = a + 2} takes the pairs where the second entry is 2 more than the first.",
+          "Since R ⊆ A × B, a relation can be empty, or it can be all of A × B, or anything in between."
+        ]
+      },
+      {
+        "heading": "Domain, range and co-domain",
+        "body": [
+          "The domain of R is the set of first entries that actually appear. The range is the set of second entries that actually appear.",
+          "The co-domain is the whole set B, whether or not every element is used. So range ⊆ co-domain.",
+          "An arrow diagram shows this clearly: arrows start from the domain and land in the range."
+        ],
+        "diagram": { "type": "mapping", "from": { "label": "A", "items": ["1", "2", "3", "4", "5"] }, "to": { "label": "A", "items": ["1", "2", "3", "4", "5"] }, "arrows": [[0, 2], [1, 3], [2, 4]], "rule": "b = a + 2", "caption": "R = {(1, 3), (2, 4), (3, 5)}. Arrows leave 1, 2, 3 (the domain) and land on 3, 4, 5 (the range)." }
+      },
+      {
+        "heading": "Listing a relation from a rule",
+        "body": [
+          "Take each a in A in turn, and find every b in B that fits the rule.",
+          "Write the pairs in order of a, so that none are missed.",
+          "Then read off the domain and the range from the list."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "List the pairs",
+        "problem": "A = {1, 2, 3, 4, 5} and R = {(a, b) : a, b ∈ A, b = a + 2}. List R, and give its domain and range.",
+        "steps": [
+          "a = 1 gives b = 3; a = 2 gives 4; a = 3 gives 5.",
+          "a = 4 gives 6 and a = 5 gives 7, which are not in A, so no pairs.",
+          "R = {(1, 3), (2, 4), (3, 5)}. Domain {1, 2, 3}, range {3, 4, 5}."
+        ],
+        "answer": "R = {(1, 3), (2, 4), (3, 5)}; domain {1, 2, 3}; range {3, 4, 5}. R has 3 pairs.",
+        "check": { "kind": "shiftPairs", "A": [1, 2, 3, 4, 5], "k": 2, "expect": 3 }
+      },
+      {
+        "title": "Divides",
+        "problem": "On A = {1, 2, 3, 4, 5, 6}, R = {(a, b) : a divides b}. How many pairs does R have?",
+        "steps": [
+          "a = 1 divides all 6 numbers: 6 pairs. a = 2 divides 2, 4, 6: 3 pairs.",
+          "a = 3 divides 3, 6: 2 pairs. a = 4, 5, 6 divide only themselves: 1 pair each.",
+          "Total: 6 + 3 + 2 + 1 + 1 + 1 = 14."
+        ],
+        "answer": "14 pairs.",
+        "check": { "kind": "dividesPairs", "m": 6, "expect": 14 }
+      },
+      {
+        "title": "Domain and range from a list",
+        "problem": "R = {(1, a), (2, a), (3, c)} is a relation from {1, 2, 3, 4} to {a, b, c}. Find the domain, range and co-domain.",
+        "steps": [
+          "First entries that appear: 1, 2, 3. So the domain is {1, 2, 3}. Note that 4 is not in it.",
+          "Second entries that appear: a, c. So the range is {a, c}.",
+          "The co-domain is the whole set {a, b, c}."
+        ],
+        "answer": "Domain {1, 2, 3}, range {a, c}, co-domain {a, b, c}."
+      }
+    ],
+    "keyNotes": [
+      "A relation from A to B is any subset of A × B.",
+      "a R b means (a, b) ∈ R.",
+      "Domain = first entries used; range = second entries used; co-domain = B.",
+      "Range ⊆ co-domain.",
+      "List a relation by going through A one element at a time."
+    ],
+    "applications": [
+      { "title": "Family trees", "text": "“Is a parent of” is a relation on the set of people in a family. Each arrow in a family tree is one pair." },
+      { "title": "Social networks", "text": "“Follows” on Instagram is a relation: (you, a cricketer) is in it, but (the cricketer, you) may not be." }
+    ],
+    "mistakes": [
+      "Including pairs whose second entry is outside B.",
+      "Calling the co-domain the range.",
+      "Writing pairs in the wrong order, such as (b, a)."
+    ]
+  },
+  {
+    "subTopicId": "rel",
+    "level": 6,
+    "title": "Counting the pairs in a relation",
+    "intro": "Board and CUET questions often ask how many pairs a rule-based relation has, for sets too big to list comfortably. The trick is to fix the first entry, count the second entries that work, and add. Today we practise that method on sum and difference rules, and learn to spot the extreme pairs quickly.",
+    "sections": [
+      {
+        "heading": "Fix a, count b",
+        "body": [
+          "For a relation such as {(a, b) : a + b = s} on {1, 2, …, n}, fix a and solve for b = s − a.",
+          "The pair counts only if b is also in the set, that is 1 ≤ s − a ≤ n.",
+          "So a runs over a range of values, and the count is the number of values in that range."
+        ],
+        "diagram": { "type": "grid", "min": 0, "max": 12, "points": [ { "x": 2, "y": 12, "label": "(2, 12)" }, { "x": 4, "y": 10 }, { "x": 6, "y": 8 }, { "x": 8, "y": 6 }, { "x": 10, "y": 4 }, { "x": 12, "y": 2, "label": "(12, 2)" } ], "caption": "Pairs with a + b = 14 on {1, …, 12} lie on a straight line from (2, 12) to (12, 2). Every second one is shown; there are 11 in all." }
+      },
+      {
+        "heading": "Extreme pairs first",
+        "body": [
+          "Find the smallest a that works and the largest a that works. Each step in between gives one pair.",
+          "For a + b = 14 on {1, …, 12}: the smallest a is 2 (b = 12) and the largest is 12 (b = 2). So a = 2, 3, …, 12 gives 11 pairs.",
+          "For b − a = k on {1, …, n}: a runs from 1 to n − k, so there are n − k pairs."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "A sum rule",
+        "problem": "On A = {1, 2, …, 12}, R = {(a, b) : a + b = 14}. How many pairs are in R?",
+        "steps": [
+          "b = 14 − a must be between 1 and 12.",
+          "b ≤ 12 gives a ≥ 2, and b ≥ 1 gives a ≤ 13, but a ≤ 12 anyway.",
+          "So a = 2, 3, …, 12: that is 11 values, so 11 pairs."
+        ],
+        "answer": "11 pairs.",
+        "check": { "kind": "sumPairs", "m": 12, "s": 14, "expect": 11 }
+      },
+      {
+        "title": "A difference rule",
+        "problem": "On A = {1, 2, 3, …, 10}, R = {(a, b) : b = a + 3}. How many pairs does R have?",
+        "steps": [
+          "b = a + 3 must be at most 10, so a ≤ 7.",
+          "a can be 1, 2, …, 7.",
+          "So there are 7 pairs: (1, 4), (2, 5), …, (7, 10)."
+        ],
+        "answer": "7 pairs.",
+        "check": { "kind": "shiftPairs", "A": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], "k": 3, "expect": 7 }
+      },
+      {
+        "title": "Small sums",
+        "problem": "On A = {1, 2, …, 8}, how many pairs are in R = {(a, b) : a + b = 6}?",
+        "steps": [
+          "a = 1 gives b = 5, and the largest a is 5, giving b = 1.",
+          "a = 6 would need b = 0, which is not in A.",
+          "So a = 1, …, 5: 5 pairs."
+        ],
+        "answer": "5 pairs.",
+        "check": { "kind": "sumPairs", "m": 8, "s": 6, "expect": 5 }
+      }
+    ],
+    "keyNotes": [
+      "Fix the first entry, count the second entries, add up.",
+      "a + b = s on {1, …, n}: a goes from max(1, s − n) to min(n, s − 1).",
+      "b = a + k on {1, …, n}: n − k pairs.",
+      "Find the extreme pairs first, then count the steps between them.",
+      "Check with a quick list when the numbers are small."
+    ],
+    "applications": [
+      { "title": "Dice", "text": "Pairs of dice showing a total of 8 form a relation on {1, …, 6}: (2, 6), (3, 5), (4, 4), (5, 3), (6, 2). That is 5 ways." },
+      { "title": "Booking slots", "text": "Pairs of (start hour, end hour) with a fixed 3-hour gap in a 10-hour day are counted with the difference rule." }
+    ],
+    "mistakes": [
+      "Letting b go outside the set.",
+      "Counting (a, b) and (b, a) as one pair. They are different pairs.",
+      "Off-by-one errors: count the values from first to last as last − first + 1."
+    ]
+  },
+  {
+    "subTopicId": "rel",
+    "level": 7,
+    "title": "Divisibility relations and how many relations exist",
+    "intro": "Two counting questions come up again and again: how many pairs are in “a divides b”, and how many different relations can be defined on a set at all. Today we answer both. The second answer grows astonishingly fast, and the reason is the power set you already know.",
+    "sections": [
+      {
+        "heading": "Counting “a divides b”",
+        "body": [
+          "On {1, 2, …, n}, fix a. The b values that a divides are the multiples of a up to n, and there are ⌊n ÷ a⌋ of them.",
+          "So the number of pairs is ⌊n ÷ 1⌋ + ⌊n ÷ 2⌋ + … + ⌊n ÷ n⌋.",
+          "Every a divides itself, so the relation always contains the n pairs (a, a)."
+        ]
+      },
+      {
+        "heading": "How many relations?",
+        "body": [
+          "A relation from A to B is any subset of A × B. If n(A) = m and n(B) = n, then A × B has mn pairs, and so 2^(mn) subsets.",
+          "So there are 2^(mn) relations from A to B, and 2^(n²) relations on a single n-element set.",
+          "Even a 3-element set has 2⁹ = 512 relations. A 4-element set has 2¹⁶ = 65536."
+        ],
+        "diagram": { "type": "table", "head": ["n(A)", "pairs in A × A", "relations on A"], "rows": [ ["1", "1", "2"], ["2", "4", "16"], ["3", "9", "512"], ["4", "16", "65536"] ], "caption": "Relations on A are subsets of A × A, so their number is 2 raised to n(A)²." }
+      }
+    ],
+    "examples": [
+      {
+        "title": "Divides on 1 to 10",
+        "problem": "On A = {1, 2, …, 10}, R = {(a, b) : a divides b}. How many pairs does R have?",
+        "steps": [
+          "⌊10/1⌋ = 10, ⌊10/2⌋ = 5, ⌊10/3⌋ = 3, ⌊10/4⌋ = 2, ⌊10/5⌋ = 2.",
+          "⌊10/6⌋ = ⌊10/7⌋ = ⌊10/8⌋ = ⌊10/9⌋ = ⌊10/10⌋ = 1, so 5 more.",
+          "Total: 10 + 5 + 3 + 2 + 2 + 5 = 27."
+        ],
+        "answer": "27 pairs.",
+        "check": { "kind": "dividesPairs", "m": 10, "expect": 27 }
+      },
+      {
+        "title": "Relations from A to B",
+        "problem": "n(A) = 2 and n(B) = 3. How many relations are there from A to B?",
+        "steps": [
+          "A × B has 2 × 3 = 6 pairs.",
+          "Each relation is a subset of these 6 pairs.",
+          "2⁶ = 64."
+        ],
+        "answer": "64 relations.",
+        "check": { "kind": "relationsAB", "m": 2, "n": 3, "expect": 64 }
+      },
+      {
+        "title": "Relations on a set",
+        "problem": "How many relations are there on A = {a, b, c}?",
+        "steps": [
+          "A × A has 3 × 3 = 9 pairs.",
+          "A relation on A is any subset of A × A.",
+          "2⁹ = 512."
+        ],
+        "answer": "512 relations.",
+        "check": { "kind": "relationsOn", "m": 3, "expect": 512 }
+      }
+    ],
+    "keyNotes": [
+      "a divides b on {1, …, n}: Σ ⌊n ÷ a⌋ pairs.",
+      "Relations from an m-set to an n-set: 2^(mn).",
+      "Relations on an n-set: 2^(n²).",
+      "The empty relation and the whole A × A both count.",
+      "Big counts come from 2 to the power of the number of pairs."
+    ],
+    "applications": [
+      { "title": "Scheduling", "text": "“Task a must finish before task b” is a relation on a set of tasks. Project tools draw it as arrows." },
+      { "title": "Number theory", "text": "The divides relation organises numbers into a lattice, used in cryptography and computer science." }
+    ],
+    "mistakes": [
+      "Using 2^(m + n) instead of 2^(mn).",
+      "Forgetting the pairs (a, a) in “a divides b”.",
+      "Rounding ⌊n ÷ a⌋ up instead of down."
+    ]
+  },
+  {
+    "subTopicId": "rel",
+    "level": 8,
+    "title": "Relations with a fixed number of pairs, and inverse relations",
+    "intro": "JEE Main likes relations with a condition on their size, such as exactly 2 pairs or at most 3 pairs, and questions about the inverse of a relation. Both use ideas you have met: choosing pairs uses C(n, k), and the inverse simply turns every arrow around. Today we put them together.",
+    "sections": [
+      {
+        "heading": "Relations with exactly k pairs",
+        "body": [
+          "A × B has mn pairs. A relation with exactly k pairs chooses k of them, so there are C(mn, k) such relations.",
+          "At most k pairs: add C(mn, 0) + C(mn, 1) + … + C(mn, k). At least k pairs: subtract the smaller cases from 2^(mn).",
+          "Read the wording carefully: “non-empty” removes the one relation with 0 pairs."
+        ]
+      },
+      {
+        "heading": "The inverse relation",
+        "body": [
+          "The inverse R⁻¹ swaps every pair: (b, a) ∈ R⁻¹ exactly when (a, b) ∈ R.",
+          "So the domain of R⁻¹ is the range of R, and the range of R⁻¹ is the domain of R. The number of pairs stays the same.",
+          "In an arrow diagram, R⁻¹ is R with every arrow reversed."
+        ],
+        "diagram": { "type": "mapping", "from": { "label": "B", "items": ["x", "y", "z"] }, "to": { "label": "A", "items": ["1", "2", "3"] }, "arrows": [[0, 0], [0, 1], [2, 2]], "rule": "R⁻¹", "caption": "If R = {(1, x), (2, x), (3, z)}, then R⁻¹ = {(x, 1), (x, 2), (z, 3)}: the same arrows, turned around." }
+      }
+    ],
+    "examples": [
+      {
+        "title": "Exactly two pairs",
+        "problem": "n(A) = 3 and n(B) = 2. How many relations from A to B have exactly 2 pairs?",
+        "steps": [
+          "A × B has 3 × 2 = 6 pairs.",
+          "Choose 2 of them: C(6, 2).",
+          "C(6, 2) = 6 × 5 ÷ 2 = 15."
+        ],
+        "answer": "15 relations.",
+        "check": { "kind": "relationsExactly", "m": 3, "n": 2, "t": 2, "expect": 15 }
+      },
+      {
+        "title": "At most two pairs",
+        "problem": "On A = {1, 2}, how many relations have at most 2 pairs?",
+        "steps": [
+          "A × A has 4 pairs.",
+          "0 pairs: C(4, 0) = 1. 1 pair: C(4, 1) = 4. 2 pairs: C(4, 2) = 6.",
+          "Total: 1 + 4 + 6 = 11."
+        ],
+        "answer": "11 relations.",
+        "check": { "kind": "compute", "expr": "power(cart([1,2],[1,2])).filter(R => R.length <= 2).length", "expect": 11 }
+      },
+      {
+        "title": "Domain of the inverse",
+        "problem": "R = {(a, b) : b = 2a + 1} on A = {1, 2, 3, 4, 5, 6, 7}. Find R⁻¹ and its domain.",
+        "steps": [
+          "R: a = 1 gives 3, a = 2 gives 5, a = 3 gives 7; a = 4 gives 9, which is outside A.",
+          "So R = {(1, 3), (2, 5), (3, 7)} and R⁻¹ = {(3, 1), (5, 2), (7, 3)}.",
+          "Domain of R⁻¹ = range of R = {3, 5, 7}."
+        ],
+        "answer": "R⁻¹ = {(3, 1), (5, 2), (7, 3)}, with domain {3, 5, 7}.",
+        "check": { "kind": "compute", "expr": "fmt(cart(range(1,7), range(1,7)).filter(([a, b]) => b === 2 * a + 1).map(([a, b]) => b))", "expect": "{3, 5, 7}" }
+      }
+    ],
+    "keyNotes": [
+      "Exactly k pairs from A to B: C(mn, k).",
+      "At most k pairs: C(mn, 0) + … + C(mn, k).",
+      "R⁻¹ = {(b, a) : (a, b) ∈ R}.",
+      "Domain of R⁻¹ = range of R, and range of R⁻¹ = domain of R.",
+      "R and R⁻¹ have the same number of pairs."
+    ],
+    "applications": [
+      { "title": "Translation tables", "text": "If R pairs English words with Hindi words, R⁻¹ pairs the Hindi words back with the English ones." },
+      { "title": "Contacts and numbers", "text": "A phone book relates names to numbers; caller ID uses the inverse relation from numbers back to names." }
+    ],
+    "mistakes": [
+      "Using C(m + n, k) instead of C(mn, k).",
+      "Swapping the pairs but forgetting to swap the domain and range.",
+      "Counting the empty relation when the question says non-empty."
+    ]
+  },
+  {
+    "subTopicId": "rel",
+    "level": 9,
+    "title": "Relations at JEE Advanced depth: closure and composition",
+    "intro": "JEE Advanced questions often ask what must be added to a relation to give it a property, or what happens when two relations are chained together. Today we learn to find the smallest reflexive, symmetric or transitive relation that contains given pairs, and to compose relations step by step with arrow diagrams.",
+    "sections": [
+      {
+        "heading": "Closures: the fewest pairs to add",
+        "body": [
+          "Reflexive closure: add every missing pair (a, a).",
+          "Symmetric closure: for every (a, b) in R, add (b, a) if it is missing.",
+          "Transitive closure: whenever (a, b) and (b, c) are in R, add (a, c), and repeat until nothing new appears. Chains can be long, so repeat carefully."
+        ],
+        "diagram": { "type": "arrow", "nodes": ["1", "2", "3", "4"], "edges": [[0, 1], [1, 2], [2, 3]], "caption": "R = {(1, 2), (2, 3), (3, 4)}. Its transitive closure also needs (1, 3), (2, 4) and then (1, 4), following every chain of arrows." }
+      },
+      {
+        "heading": "Composition of relations",
+        "body": [
+          "If R goes from A to B and S goes from B to C, then S ∘ R goes from A to C: (a, c) ∈ S ∘ R when there is some b with (a, b) ∈ R and (b, c) ∈ S.",
+          "Follow an arrow of R, then an arrow of S. Every complete two-step path gives one pair.",
+          "Different paths can give the same pair; count that pair only once."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Transitive closure",
+        "problem": "On A = {1, 2, 3, 4}, R = {(1, 2), (2, 3), (3, 4)}. How many pairs does the smallest transitive relation containing R have?",
+        "steps": [
+          "Two-step chains: 1 → 2 → 3 gives (1, 3); 2 → 3 → 4 gives (2, 4).",
+          "Now 1 → 3 → 4 gives (1, 4). No further chains give new pairs.",
+          "Pairs: (1, 2), (2, 3), (3, 4), (1, 3), (2, 4), (1, 4). That is 6."
+        ],
+        "answer": "6 pairs.",
+        "check": { "kind": "compute", "expr": "(() => { let R = [[1,2],[2,3],[3,4]]; for (;;) { const add = R.flatMap(([a,b]) => R.filter(([c]) => c === b).map(([,d]) => [a,d])).filter(p => !R.some(q => q[0] === p[0] && q[1] === p[1])); if (!add.length) return R.length; R = union(R, add); } })()", "expect": 6 }
+      },
+      {
+        "title": "Reflexive and symmetric closure",
+        "problem": "On A = {1, 2, 3}, R = {(1, 2), (2, 3)}. What is the smallest number of pairs to add so that R becomes reflexive and symmetric?",
+        "steps": [
+          "Reflexive: add (1, 1), (2, 2), (3, 3). That is 3 pairs.",
+          "Symmetric: add (2, 1) and (3, 2). That is 2 pairs.",
+          "Total added: 3 + 2 = 5."
+        ],
+        "answer": "5 pairs must be added.",
+        "check": { "kind": "compute", "expr": "union([[1,2],[2,3]], [[1,1],[2,2],[3,3]], [[2,1],[3,2]]).length - 2", "expect": 5 }
+      },
+      {
+        "title": "Composing two relations",
+        "problem": "R = {(1, a), (2, b), (3, a)} from {1, 2, 3} to {a, b}, and S = {(a, x), (a, y), (b, y)} from {a, b} to {x, y}. List S ∘ R.",
+        "steps": [
+          "1 → a → x and 1 → a → y give (1, x) and (1, y).",
+          "2 → b → y gives (2, y).",
+          "3 → a → x and 3 → a → y give (3, x) and (3, y). So S ∘ R has 5 pairs."
+        ],
+        "answer": "S ∘ R = {(1, x), (1, y), (2, y), (3, x), (3, y)}, with 5 pairs.",
+        "check": { "kind": "compute", "expr": "union([[1,'a'],[2,'b'],[3,'a']].flatMap(([p,q]) => [['a','x'],['a','y'],['b','y']].filter(([r]) => r === q).map(([,s]) => [p,s]))).length", "expect": 5 }
+      }
+    ],
+    "keyNotes": [
+      "Reflexive closure: add all (a, a).",
+      "Symmetric closure: add (b, a) for every (a, b).",
+      "Transitive closure: add (a, c) for every chain a → b → c, and repeat.",
+      "S ∘ R: follow R first, then S.",
+      "Count each resulting pair once, even if several paths lead to it."
+    ],
+    "applications": [
+      { "title": "Flight routes", "text": "If R is “has a direct flight to”, its transitive closure is “can be reached by some sequence of flights”." },
+      { "title": "Friend suggestions", "text": "Social apps compose “is a friend of” with itself to suggest friends of friends." }
+    ],
+    "mistakes": [
+      "Stopping the transitive closure after one round.",
+      "Composing in the wrong order: S ∘ R means R first.",
+      "Counting a composed pair twice."
+    ]
+  }
+]

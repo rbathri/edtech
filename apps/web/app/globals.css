@@ -64,3 +64,44 @@ pre.msg { white-space: pre-wrap; font: inherit; background: #f3f5f9; border-radi
 .tabs a { border: 1px solid var(--line); border-radius: 20px; padding: 6px 14px; text-decoration: none; color: var(--ink); background: #fff; }
 .tabs a.on { background: var(--ink); color: #fff; border-color: var(--ink); }
 .big { font-size: 32px; font-weight: 700; }
+
+/* ---------- lessons ---------- */
+.lesson { display: grid; gap: 14px; }
+.lesson .blk { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; transition: box-shadow .2s, border-color .2s; scroll-margin: 90px; }
+.lesson .blk.speaking { border-color: var(--brand); box-shadow: 0 0 0 3px rgba(36,70,216,.18); }
+.lesson h2 { margin: 0 0 8px; } .lesson h3 { margin: 0 0 8px; }
+.lesson h2.part { margin: 14px 0 0; }
+.lesson .lead { font-size: 18px; }
+.lesson p { margin: 8px 0; }
+.narrator { position: sticky; top: 0; z-index: 5; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; background: var(--bg); padding: 8px 0; }
+.narrator select { width: auto; min-height: 40px; padding: 6px 10px; }
+.ear { background: none; border: 0; cursor: pointer; font-size: 16px; padding: 2px 6px; vertical-align: middle; opacity: .7; }
+.ear:hover { opacity: 1; }
+figure.diagram { margin: 12px 0 4px; text-align: center; }
+figure.diagram svg { width: 100%; max-width: 460px; height: auto; }
+figure.diagram figcaption { font-size: 14px; color: var(--mute); margin-top: 4px; }
+.dtable { width: auto; margin: 0 auto; border: 1px solid var(--line); }
+.dtable th { background: #f3f5f9; text-align: center; } .dtable td { text-align: center; }
+.dtable td.hl { background: #e1f3e8; font-weight: 700; color: var(--ok); }
+.example .problem { font-size: 17px; background: #f3f5f9; border-radius: 8px; padding: 10px 14px; }
+.example ol.steps { padding-left: 22px; margin: 10px 0; }
+.example ol.steps li { padding: 6px 8px; border-radius: 6px; margin-bottom: 4px; }
+.example ol.steps li.now { background: #eef1fd; }
+.example .answer { background: #e9f6ee; border-radius: 8px; padding: 10px 14px; }
+.lesson .keys { border-left: 5px solid var(--brand); }
+.lesson .keys li { margin-bottom: 6px; }
+.lesson .mistakes { border-left: 5px solid var(--pen); }
+.apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.apps .app { background: #f3f5f9; border-radius: 10px; padding: 12px 14px; }
+.apps .app p { margin: 4px 0 0; font-size: 15px; }
+.tiers { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.tiers button.tier { text-align: left; background: #fff; border: 1px solid var(--line); border-left: 5px solid var(--c); border-radius: 10px; padding: 12px 14px; font: inherit; cursor: pointer; display: grid; gap: 4px; }
+.tiers button.tier:hover { box-shadow: 0 0 0 2px var(--c) inset; }
+.tiers small { color: var(--mute); }
+.tier.t0 { --c: #1f8a4c; } .tier.t1 { --c: #2446d8; } .tier.t2 { --c: #b36b00; } .tier.t3 { --c: #c93a2b; } .tier.t4 { --c: #6b2bc9; }
+.sheet { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 18px; margin-bottom: 10px; }
+.sheet summary { font-weight: 700; cursor: pointer; font-size: 17px; }
+.sheet h4 { margin: 14px 0 4px; color: var(--brand); }
+.ftable td { border-bottom: 1px solid var(--line); }
+.ftable td.f { font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 17px; white-space: normal; width: 55%; }
+@media print { header.top, footer, .narrator, .ear, .acts, form { display: none !important; } .sheet { break-inside: avoid; border: 0; } details.sheet > summary { list-style: none; } }

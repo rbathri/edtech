@@ -1,0 +1,409 @@
+[
+  {
+    "subTopicId": "fun",
+    "level": 5,
+    "title": "Functions and linear rules",
+    "intro": "A function is a machine: you put in an input, and exactly one output comes out. A vending machine, a calculator’s square button, and the rule “marks to grade” are all functions. Today we learn the precise definition, how to recognise a function from an arrow diagram, and how to find a linear function from two of its values.",
+    "sections": [
+      {
+        "heading": "Exactly one output for every input",
+        "body": [
+          "A function f from A to B, written f : A → B, is a relation in which every element of A has exactly one image in B.",
+          "Two things can go wrong: an input with no arrow, or an input with two arrows. Either one means it is not a function.",
+          "It is fine for two inputs to share an output, and it is fine for some elements of B to receive no arrow."
+        ],
+        "diagram": { "type": "mapping", "from": { "label": "A", "items": ["1", "2", "3", "4"] }, "to": { "label": "B", "items": ["a", "b", "c"] }, "arrows": [[0, 0], [1, 0], [2, 1], [3, 2]], "caption": "A function: each of 1, 2, 3, 4 sends exactly one arrow. Two inputs sharing the output a is allowed." }
+      },
+      {
+        "heading": "Domain, co-domain and range",
+        "body": [
+          "The domain is A, the set of inputs. The co-domain is B. The range is the set of outputs actually reached, which is a subset of B.",
+          "We write f(x) for the output of x. If f(x) = 2x + 1, then f(3) = 7, and 7 is called the image of 3."
+        ]
+      },
+      {
+        "heading": "Linear functions",
+        "body": [
+          "A linear function has the form f(x) = ax + b. Its graph is a straight line with slope a, crossing the y-axis at b.",
+          "Two values fix the line. From f(x₁) and f(x₂): a = [f(x₂) − f(x₁)] ÷ (x₂ − x₁), then b = f(x₁) − a·x₁.",
+          "Then you can find f at any other point."
+        ],
+        "diagram": { "type": "plot", "x": [-1, 4], "y": [-2, 26], "fns": [ { "expr": "6 * x + 1", "label": "f(x) = 6x + 1" } ], "vlines": [1, 2, 3], "caption": "The line through (1, 7) and (2, 13) has slope 6 and meets the y-axis at 1. At x = 3 it reaches 19." }
+      }
+    ],
+    "examples": [
+      {
+        "title": "Find the linear function",
+        "problem": "f is linear, f(1) = 7 and f(2) = 13. Find f(3).",
+        "steps": [
+          "Slope: a = (13 − 7) ÷ (2 − 1) = 6.",
+          "Intercept: b = f(1) − a × 1 = 7 − 6 = 1. So f(x) = 6x + 1.",
+          "f(3) = 6 × 3 + 1 = 19."
+        ],
+        "answer": "f(3) = 19.",
+        "check": { "kind": "linearValue", "u": 7, "v": 13, "k": 3, "expect": 19 }
+      },
+      {
+        "title": "Is it a function?",
+        "problem": "A = {1, 2, 3}, B = {4, 5}. Which of these are functions from A to B? R₁ = {(1, 4), (2, 5), (3, 4)}; R₂ = {(1, 4), (2, 5)}; R₃ = {(1, 4), (1, 5), (2, 4), (3, 5)}.",
+        "steps": [
+          "R₁: 1, 2, 3 each have exactly one image. A function.",
+          "R₂: 3 has no image. Not a function.",
+          "R₃: 1 has two images, 4 and 5. Not a function."
+        ],
+        "answer": "Only R₁ is a function.",
+        "check": { "kind": "compute", "expr": "[isFunction([1,2,3], [[1,4],[2,5],[3,4]]), isFunction([1,2,3], [[1,4],[2,5]]), isFunction([1,2,3], [[1,4],[1,5],[2,4],[3,5]])].join(',')", "expect": "true,false,false", "silent": true }
+      },
+      {
+        "title": "Range of a function",
+        "problem": "f : {−2, −1, 0, 1, 2} → Z with f(x) = x². Find the range.",
+        "steps": [
+          "f(−2) = 4, f(−1) = 1, f(0) = 0, f(1) = 1, f(2) = 4.",
+          "Collect the outputs, each once: 0, 1, 4.",
+          "So the range is {0, 1, 4}."
+        ],
+        "answer": "Range = {0, 1, 4}.",
+        "check": { "kind": "compute", "expr": "fmt(union([-2,-1,0,1,2].map(x => x * x)))", "expect": "{0, 1, 4}" }
+      }
+    ],
+    "keyNotes": [
+      "f : A → B gives each element of A exactly one image in B.",
+      "Inputs may share an output; some outputs may be unused.",
+      "Range ⊆ co-domain.",
+      "Linear f(x) = ax + b: a = [f(x₂) − f(x₁)] ÷ (x₂ − x₁), b = f(x₁) − a·x₁.",
+      "No arrow or two arrows from an input: not a function."
+    ],
+    "applications": [
+      { "title": "Taxi fares", "text": "A fare of ₹50 plus ₹15 per km is the linear function f(x) = 15x + 50." },
+      { "title": "Mobile recharge", "text": "Each plan code gives exactly one price: a function from plan codes to prices." }
+    ],
+    "mistakes": [
+      "Thinking two inputs cannot share an output.",
+      "Calling the co-domain the range.",
+      "Swapping x₁ and x₂ in only one part of the slope formula."
+    ]
+  },
+  {
+    "subTopicId": "fun",
+    "level": 6,
+    "title": "The domain of a function given by a formula",
+    "intro": "When a function is given only by a formula, its domain is every real number for which the formula makes sense. Two things can break a formula: a negative number under a square root, and a zero in a denominator. Today we learn to find domains by ruling these out, using number lines to see the answer.",
+    "sections": [
+      {
+        "heading": "What can go wrong",
+        "body": [
+          "Under a square root the expression must be ≥ 0, since a real square root of a negative number does not exist.",
+          "A denominator must not be 0, since division by zero has no meaning.",
+          "So to find the domain, write these conditions as inequalities and solve them."
+        ]
+      },
+      {
+        "heading": "Square roots of c − x²",
+        "body": [
+          "√(c − x²) needs c − x² ≥ 0, that is x² ≤ c, so −√c ≤ x ≤ √c.",
+          "For example √(25 − x²) has domain [−5, 5].",
+          "On a graph, the curve only exists between −√c and √c."
+        ],
+        "diagram": { "type": "plot", "x": [-6, 6], "y": [-1, 6], "fns": [ { "expr": "Math.sqrt(25 - x * x)", "label": "y = √(25 − x²)", "from": -5, "to": 5 } ], "vlines": [-5, 5], "caption": "The graph of √(25 − x²) is a half circle that exists only for −5 ≤ x ≤ 5." }
+      },
+      {
+        "heading": "Denominators",
+        "body": [
+          "f(x) = 1 ÷ (x − 3) is defined for every real x except 3. Its domain is R − {3}.",
+          "For 1 ÷ (x² − 4), remove both roots: R − {−2, 2}.",
+          "If a root and a denominator appear together, apply both conditions."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Integers in a domain",
+        "problem": "How many integers are in the domain of f(x) = √(23 − x²)?",
+        "steps": [
+          "Need 23 − x² ≥ 0, so x² ≤ 23.",
+          "4² = 16 ≤ 23 but 5² = 25 > 23, so x is an integer from −4 to 4.",
+          "That is 9 integers."
+        ],
+        "answer": "9 integers.",
+        "check": { "kind": "domainCircle", "c": 23, "expect": 9 }
+      },
+      {
+        "title": "Root and denominator",
+        "problem": "Find the domain of f(x) = √(x − 2) ÷ (x − 5).",
+        "diagram": { "type": "numberLine", "min": 0, "max": 9, "intervals": [ { "from": 2, "to": 9, "lo": "[", "hi": ")" } ], "points": [ { "x": 5, "label": "x ≠ 5", "filled": false } ], "caption": "x ≥ 2 from the root, with the single point 5 removed by the denominator." },
+        "steps": [
+          "The root needs x − 2 ≥ 0, so x ≥ 2.",
+          "The denominator needs x − 5 ≠ 0, so x ≠ 5.",
+          "Together: [2, ∞) with 5 removed, that is [2, 5) ∪ (5, ∞)."
+        ],
+        "answer": "Domain = [2, 5) ∪ (5, ∞)."
+      },
+      {
+        "title": "Two roots",
+        "problem": "How many integers are in the domain of f(x) = √(x + 3) + √(4 − x)?",
+        "steps": [
+          "√(x + 3) needs x ≥ −3. √(4 − x) needs x ≤ 4.",
+          "Both together: −3 ≤ x ≤ 4.",
+          "Integers from −3 to 4: 8."
+        ],
+        "answer": "8 integers.",
+        "check": { "kind": "compute", "expr": "range(-20, 20).filter(x => x + 3 >= 0 && 4 - x >= 0).length", "expect": 8 }
+      }
+    ],
+    "keyNotes": [
+      "Domain = all real x where the formula gives a real number.",
+      "Under a square root: expression ≥ 0.",
+      "Denominator ≠ 0.",
+      "√(c − x²): −√c ≤ x ≤ √c.",
+      "Several conditions: the domain is where all of them hold."
+    ],
+    "applications": [
+      { "title": "Physics formulas", "text": "The time to fall from height h is √(2h ÷ g). The domain h ≥ 0 says a negative height makes no sense." },
+      { "title": "Spreadsheets", "text": "A #DIV/0! error in Excel is a value outside the domain of a formula." }
+    ],
+    "mistakes": [
+      "Using x² < c instead of x² ≤ c when the root can be 0.",
+      "Forgetting the negative side: x² ≤ 23 also allows −4.",
+      "Removing the root of a denominator but forgetting the root condition, or the other way round."
+    ]
+  },
+  {
+    "subTopicId": "fun",
+    "level": 7,
+    "title": "Domains from products and quotients",
+    "intro": "When the expression under a root is a product or a fraction, we need its sign on the whole number line. The sign chart method handles this in a few lines: mark the roots, test one point in each part, and read off the answer. Today we learn it, because CUET and JEE Main domain questions depend on it.",
+    "sections": [
+      {
+        "heading": "The sign chart",
+        "body": [
+          "Mark the points where each factor is zero on a number line. They split the line into parts.",
+          "In each part, every factor keeps its sign, so the product keeps its sign. Test one number in each part.",
+          "Pick the parts where the sign is what you need, and decide whether the end points are allowed."
+        ],
+        "diagram": { "type": "plot", "x": [-5, 8], "y": [-25, 25], "fns": [ { "expr": "(x + 3) * (6 - x)", "label": "y = (x + 3)(6 − x)" } ], "hlines": [0], "vlines": [-3, 6], "caption": "(x + 3)(6 − x) is above the axis only between −3 and 6, so √((x + 3)(6 − x)) needs −3 ≤ x ≤ 6." }
+      },
+      {
+        "heading": "Products (x − p)(q − x)",
+        "body": [
+          "With p < q, (x − p)(q − x) ≥ 0 exactly when p ≤ x ≤ q.",
+          "Write the factors so that the leading signs are clear before you start, because (x − p)(x − q) ≥ 0 gives the outside parts instead: x ≤ p or x ≥ q."
+        ]
+      },
+      {
+        "heading": "Fractions under a root",
+        "body": [
+          "For √((x − p) ÷ (x − q)), the fraction must be ≥ 0 and the denominator must not be 0.",
+          "So the root of the denominator is always removed, even if the sign chart would allow it."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "A product under a root",
+        "problem": "How many integers are in the domain of f(x) = √((x + 3)(6 − x))?",
+        "steps": [
+          "Roots: x = −3 and x = 6.",
+          "Test x = 0: (3)(6) = 18 > 0, so the middle part is positive. Outside, one factor is negative, so the product is negative.",
+          "Domain: −3 ≤ x ≤ 6. Integers: 6 − (−3) + 1 = 10."
+        ],
+        "answer": "10 integers.",
+        "check": { "kind": "domainProduct", "p": -3, "q": 6, "expect": 10 }
+      },
+      {
+        "title": "A fraction under a root",
+        "problem": "Find the domain of f(x) = √((x − 1) ÷ (x − 4)).",
+        "diagram": { "type": "numberLine", "min": -2, "max": 7, "intervals": [ { "from": -2, "to": 1, "lo": "(", "hi": "]", "label": "x ≤ 1" }, { "from": 4, "to": 7, "lo": "(", "hi": ")", "label": "x > 4" } ], "caption": "Positive for x ≤ 1 and for x > 4. The point 4 is excluded because the denominator is zero there." },
+        "steps": [
+          "Roots of the factors: 1 (top) and 4 (bottom).",
+          "Test x = 0: (−1) ÷ (−4) > 0. Test x = 2: (1) ÷ (−2) < 0. Test x = 5: (4) ÷ (1) > 0.",
+          "Allowed: x ≤ 1 (x = 1 gives 0, fine) or x > 4 (x = 4 is excluded). Domain: (−∞, 1] ∪ (4, ∞)."
+        ],
+        "answer": "Domain = (−∞, 1] ∪ (4, ∞)."
+      },
+      {
+        "title": "Outside parts",
+        "problem": "How many integers in [−10, 10] are in the domain of √((x − 2)(x − 7))?",
+        "steps": [
+          "(x − 2)(x − 7) ≥ 0 holds for x ≤ 2 or x ≥ 7.",
+          "Integers from −10 to 2: 13. Integers from 7 to 10: 4.",
+          "Total: 13 + 4 = 17."
+        ],
+        "answer": "17 integers.",
+        "check": { "kind": "compute", "expr": "range(-10, 10).filter(x => (x - 2) * (x - 7) >= 0).length", "expect": 17 }
+      }
+    ],
+    "keyNotes": [
+      "Sign chart: mark roots, test one point per part.",
+      "(x − p)(q − x) ≥ 0 ⇔ p ≤ x ≤ q (p < q).",
+      "(x − p)(x − q) ≥ 0 ⇔ x ≤ p or x ≥ q.",
+      "The root of a denominator is always excluded.",
+      "Check the end points one by one."
+    ],
+    "applications": [
+      { "title": "Profit ranges", "text": "If profit is (x − 20)(80 − x) for x items, the business is profitable only for 20 ≤ x ≤ 80: the same sign chart." },
+      { "title": "Safe speeds", "text": "Engineers find the speeds where a formula for stopping distance gives a real answer with exactly this method." }
+    ],
+    "mistakes": [
+      "Including the root of the denominator.",
+      "Mixing up (x − p)(q − x) with (x − p)(x − q).",
+      "Testing only one part of the number line."
+    ]
+  },
+  {
+    "subTopicId": "fun",
+    "level": 8,
+    "title": "Functional equations",
+    "intro": "Sometimes a function is not given by a formula, but by an equation it must satisfy, such as f(x) + 2f(1 − x) = 4x − 2. Such functional equations look strange at first, but a simple substitution trick turns them into ordinary simultaneous equations. JEE Main asks one of these almost every year.",
+    "sections": [
+      {
+        "heading": "The substitution trick",
+        "body": [
+          "When f(x) and f(1 − x) appear together, replace x by 1 − x everywhere. This gives a second equation with the same two unknowns, f(x) and f(1 − x).",
+          "Now solve the two equations like any pair of simultaneous equations.",
+          "The same idea works for f(x) and f(1/x): replace x by 1/x. Or for f(x) and f(−x): replace x by −x."
+        ],
+        "diagram": { "type": "flow", "nodes": ["f(x) + 2f(1 − x) = 4x − 2", "f(1 − x) + 2f(x) = 2 − 4x", "solve the pair"], "edges": ["x → 1 − x", "eliminate"], "caption": "Replacing x by 1 − x gives a second equation; the pair is solved for f(x)." }
+      },
+      {
+        "heading": "Always check",
+        "body": [
+          "Substitute your answer back into the original equation and check for two or three values of x.",
+          "This catches sign slips, which are very common in these questions."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "f(x) and f(1 − x)",
+        "problem": "f(x) + 2f(1 − x) = 4x − 2 for all real x. Find f(−3).",
+        "steps": [
+          "Replace x by 1 − x: f(1 − x) + 2f(x) = 4(1 − x) − 2 = 2 − 4x.",
+          "Let P = f(x), Q = f(1 − x). Then P + 2Q = 4x − 2 and 2P + Q = 2 − 4x.",
+          "Double the second and subtract the first: 3P = 4 − 8x − 4x + 2 = 6 − 12x, so P = 2 − 4x.",
+          "So f(x) = −4x + 2, and f(−3) = 12 + 2 = 14."
+        ],
+        "answer": "f(−3) = 14.",
+        "check": { "kind": "funcEq", "a": 4, "b": -2, "k": -3, "expect": 14 }
+      },
+      {
+        "title": "f(x) and f(1/x)",
+        "problem": "2f(x) + f(1/x) = 3x for all x ≠ 0. Find f(2).",
+        "steps": [
+          "Put x = 2: 2f(2) + f(1/2) = 6.",
+          "Put x = 1/2: 2f(1/2) + f(2) = 3/2.",
+          "Let p = f(2), q = f(1/2): 2p + q = 6 and p + 2q = 1.5. Multiply the first by 2 and subtract: 3p = 12 − 1.5 = 10.5, so p = 3.5."
+        ],
+        "answer": "f(2) = 7/2.",
+        "check": { "kind": "compute", "expr": "(() => { const p = (2 * 6 - 1.5) / 3, q = 6 - 2 * p; return Math.abs(2 * q + p - 1.5) < 1e-9 ? p : NaN; })()", "expect": 3.5, "silent": true }
+      },
+      {
+        "title": "Check the answer",
+        "problem": "Check that f(x) = −4x + 2 satisfies f(x) + 2f(1 − x) = 4x − 2 at x = 0 and x = 1.",
+        "steps": [
+          "x = 0: f(0) + 2f(1) = 2 + 2(−2) = −2, and 4(0) − 2 = −2. Correct.",
+          "x = 1: f(1) + 2f(0) = −2 + 2(2) = 2, and 4(1) − 2 = 2. Correct.",
+          "Both checks pass."
+        ],
+        "answer": "Both sides match at x = 0 and x = 1, so the answer is correct.",
+        "check": { "kind": "compute", "expr": "[0, 1].every(x => { const f = t => -4 * t + 2; return f(x) + 2 * f(1 - x) === 4 * x - 2; })", "expect": true, "silent": true }
+      }
+    ],
+    "keyNotes": [
+      "f(x) with f(1 − x): replace x by 1 − x.",
+      "f(x) with f(1/x): replace x by 1/x. f(x) with f(−x): replace x by −x.",
+      "Treat f(x) and the partner as two unknowns and solve.",
+      "For one value, substitute the two linked numbers directly.",
+      "Always check the answer in the original equation."
+    ],
+    "applications": [
+      { "title": "Symmetry in physics", "text": "Equations linking a quantity at time t and at time T − t appear in wave and circuit problems; the same substitution solves them." },
+      { "title": "Computer graphics", "text": "Reflections of a picture use maps like x → 1 − x on a unit square." }
+    ],
+    "mistakes": [
+      "Replacing x by 1 − x on one side only.",
+      "Forgetting that 4(1 − x) − 2 = 2 − 4x, not 4x − 2.",
+      "Not checking the final formula."
+    ]
+  },
+  {
+    "subTopicId": "fun",
+    "level": 9,
+    "title": "Range of a function and the greatest integer function",
+    "intro": "JEE Advanced goes beyond domains to ranges: which outputs can actually appear? Today we learn two reliable ways to find a range, by solving y = f(x) for x and by completing the square, and we meet the greatest integer function ⌊x⌋, whose step-shaped graph appears in many tricky questions.",
+    "sections": [
+      {
+        "heading": "Range by solving for x",
+        "body": [
+          "Write y = f(x) and try to solve for x in terms of y. The range is every y for which a valid x exists in the domain.",
+          "For y = (x + 1) ÷ (x − 2): y(x − 2) = x + 1, so x(y − 1) = 2y + 1 and x = (2y + 1) ÷ (y − 1). This works for every y except 1. Range: R − {1}."
+        ]
+      },
+      {
+        "heading": "Range by completing the square",
+        "body": [
+          "x² − 4x + 7 = (x − 2)² + 3. A square is at least 0, so the value is at least 3, and every value from 3 upward is reached. Range: [3, ∞).",
+          "For a fraction like 1 ÷ (x² + 1), the bottom is at least 1, so the value is in (0, 1]."
+        ]
+      },
+      {
+        "heading": "The greatest integer function",
+        "body": [
+          "⌊x⌋ is the greatest integer that is less than or equal to x. ⌊2.7⌋ = 2, ⌊5⌋ = 5, and ⌊−1.2⌋ = −2 (not −1).",
+          "Its graph is a staircase: flat steps, with a jump at each integer.",
+          "Equations like ⌊x⌋ = 3 mean 3 ≤ x < 4."
+        ],
+        "diagram": { "type": "plot", "x": [-3, 4], "y": [-3, 4], "fns": [ { "expr": "Math.floor(x)", "label": "y = ⌊x⌋" } ], "caption": "The staircase graph of ⌊x⌋: each step includes its left end and stops just before the next integer." }
+      }
+    ],
+    "examples": [
+      {
+        "title": "Range of a quadratic",
+        "problem": "Find the range of f(x) = x² − 4x + 7, x ∈ R.",
+        "steps": [
+          "Complete the square: x² − 4x + 7 = (x − 2)² + 3.",
+          "(x − 2)² ≥ 0, so f(x) ≥ 3, with f(2) = 3.",
+          "As x grows, f(x) grows without bound. Range: [3, ∞)."
+        ],
+        "answer": "Range = [3, ∞); the smallest value is 3.",
+        "check": { "kind": "compute", "expr": "Math.min(...range(-50, 50).map(x => x * x - 4 * x + 7))", "expect": 3 }
+      },
+      {
+        "title": "Range of a fraction",
+        "problem": "Find the range of f(x) = (x + 1) ÷ (x − 2), x ≠ 2.",
+        "steps": [
+          "Set y = (x + 1) ÷ (x − 2) and solve: xy − 2y = x + 1.",
+          "x(y − 1) = 2y + 1, so x = (2y + 1) ÷ (y − 1).",
+          "This needs y ≠ 1. Range: R − {1}."
+        ],
+        "answer": "Range = R − {1}."
+      },
+      {
+        "title": "Greatest integer equation",
+        "problem": "How many integers n from 1 to 100 satisfy ⌊√n⌋ = 5?",
+        "steps": [
+          "⌊√n⌋ = 5 means 5 ≤ √n < 6.",
+          "Squaring: 25 ≤ n < 36.",
+          "n = 25, 26, …, 35: that is 11 integers."
+        ],
+        "answer": "11 integers.",
+        "check": { "kind": "compute", "expr": "range(1, 100).filter(n => Math.floor(Math.sqrt(n)) === 5).length", "expect": 11 }
+      }
+    ],
+    "keyNotes": [
+      "Range: solve y = f(x) for x and see which y work.",
+      "Complete the square: a(x − h)² + k has range [k, ∞) when a > 0.",
+      "⌊x⌋ = greatest integer ≤ x; ⌊−1.2⌋ = −2.",
+      "⌊x⌋ = n ⇔ n ≤ x < n + 1.",
+      "The range is always inside the co-domain."
+    ],
+    "applications": [
+      { "title": "Billing", "text": "Mobile data billed per full GB uses the greatest integer function; parking charged per started hour uses the ceiling instead." },
+      { "title": "Projectile height", "text": "The range of a height formula h(t) = −5t² + 20t gives the highest point a ball reaches: completing the square shows it is 20 m." }
+    ],
+    "mistakes": [
+      "Writing ⌊−1.2⌋ = −1.",
+      "Assuming the range is all of R without checking.",
+      "Forgetting to remove values of y where solving for x divides by zero."
+    ]
+  }
+]

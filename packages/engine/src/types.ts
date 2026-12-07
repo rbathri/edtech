@@ -30,7 +30,11 @@ export interface CurriculumPack {
   classStartLevel: Record<string, number>;
   subTopics: SubTopic[];
   exams: ExamBlueprint[];
+  tiers?: Tier[];
 }
+
+/** A question tier shown to students (board, topic-wise, JEE Main, ...). maxB bands items by difficulty; a tier without it is set by hand. */
+export interface Tier { id: string; name: string; short: string; maxB?: number; about?: string }
 
 export type ItemStatus = 'draft' | 'in_review' | 'approved' | 'retired';
 
@@ -48,6 +52,7 @@ export interface Item {
   status: ItemStatus;
   source: string;
   tags?: string[];
+  tier?: string | null;
 }
 
 export type Confidence = 'sure' | 'unsure' | 'guess';

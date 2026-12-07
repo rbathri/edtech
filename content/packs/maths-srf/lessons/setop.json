@@ -1,0 +1,163 @@
+[
+  {
+    "subTopicId": "setop",
+    "level": 2,
+    "title": "Subsets, union and intersection",
+    "intro": "Once we have sets, we want to combine them. Which students play cricket or football? Which play both? Today we learn three ideas that answer such questions: subset, union and intersection. We will draw each one as a Venn diagram, because a picture makes these ideas almost impossible to forget.",
+    "sections": [
+      {
+        "heading": "Subsets and the universal set",
+        "body": [
+          "A is a subset of B, written A ⊆ B, when every element of A is also an element of B. For example {2, 4} ⊆ {1, 2, 3, 4}.",
+          "Two facts always hold: the empty set ∅ is a subset of every set, and every set is a subset of itself.",
+          "The universal set U contains everything we are talking about in a problem. If the problem is about digits, U = {0, 1, 2, …, 9}. In a Venn diagram, U is the rectangle and the sets are circles inside it."
+        ],
+        "diagram": { "type": "venn2", "labels": ["B", "A"], "subset": true, "regions": { "a": "1, 3", "b": "2, 4" }, "universe": "U", "caption": "A = {2, 4} lies completely inside B = {1, 2, 3, 4}, so A ⊆ B." }
+      },
+      {
+        "heading": "Union: A ∪ B",
+        "body": [
+          "The union A ∪ B contains every element that is in A, or in B, or in both. Each element is written only once.",
+          "Read ∪ as “or”. In the Venn diagram, the union is both circles together, overlap included."
+        ],
+        "diagram": { "type": "venn2", "labels": ["A", "B"], "regions": { "a": "1, 2", "ab": "3, 4", "b": "5" }, "shade": ["a", "ab", "b"], "caption": "A = {1, 2, 3, 4} and B = {3, 4, 5}. The shaded part is A ∪ B = {1, 2, 3, 4, 5}." }
+      },
+      {
+        "heading": "Intersection: A ∩ B",
+        "body": [
+          "The intersection A ∩ B contains only the elements that are in both A and B. Read ∩ as “and”.",
+          "If two sets have nothing in common, A ∩ B = ∅ and the sets are called disjoint. Their circles do not overlap at all."
+        ],
+        "diagram": { "type": "venn2", "labels": ["A", "B"], "regions": { "a": "1, 2", "ab": "3, 4", "b": "5" }, "shade": ["ab"], "caption": "Only the overlap is shaded: A ∩ B = {3, 4}." }
+      }
+    ],
+    "examples": [
+      {
+        "title": "Union and intersection",
+        "problem": "A = {1, 2, 3, 4} and B = {3, 4, 5}. Find A ∪ B and A ∩ B.",
+        "steps": [
+          "For the union, write all of A, then add the elements of B not yet written: 1, 2, 3, 4, then 5.",
+          "So A ∪ B = {1, 2, 3, 4, 5}.",
+          "For the intersection, keep only the elements found in both: 3 and 4. So A ∩ B = {3, 4}."
+        ],
+        "answer": "A ∪ B = {1, 2, 3, 4, 5} and A ∩ B = {3, 4}.",
+        "check": { "kind": "compute", "expr": "fmt(union([1,2,3,4],[3,4,5])) + ' ' + fmt(inter([1,2,3,4],[3,4,5]))", "expect": "{1, 2, 3, 4, 5} {3, 4}", "silent": true }
+      },
+      {
+        "title": "Counting a union",
+        "problem": "A = {2, 4, 6, 8, 10} and B = {3, 6, 9}. How many elements does A ∪ B have?",
+        "steps": [
+          "Write A: 2, 4, 6, 8, 10.",
+          "Add the new elements of B: 3 and 9. The 6 is already there.",
+          "A ∪ B = {2, 3, 4, 6, 8, 9, 10}, which has 7 elements."
+        ],
+        "answer": "7 elements.",
+        "check": { "kind": "unionCount", "A": [2, 4, 6, 8, 10], "B": [3, 6, 9], "expect": 7 }
+      },
+      {
+        "title": "Is it a subset?",
+        "problem": "Is {1, 5} a subset of {1, 2, 3, 4}? Is ∅ a subset of it?",
+        "steps": [
+          "Check each element of {1, 5}: 1 is in {1, 2, 3, 4}, but 5 is not.",
+          "One element is missing, so {1, 5} is not a subset.",
+          "The empty set has no elements that could be missing, so ∅ is a subset of every set."
+        ],
+        "answer": "{1, 5} is not a subset; ∅ is a subset.",
+        "check": { "kind": "compute", "expr": "subset([1,5],[1,2,3,4]) === false && subset([],[1,2,3,4])", "expect": true, "silent": true }
+      }
+    ],
+    "keyNotes": [
+      "A ⊆ B: every element of A is in B.",
+      "∅ ⊆ every set, and every set ⊆ itself.",
+      "A ∪ B: in A or B or both (each element written once).",
+      "A ∩ B: in both A and B. Disjoint sets have A ∩ B = ∅.",
+      "In a Venn diagram, U is the rectangle and the sets are circles."
+    ],
+    "applications": [
+      { "title": "Class WhatsApp groups", "text": "If A is the cricket group and B the music group, A ∪ B is everyone who gets at least one of the messages, and A ∩ B is the students in both groups." },
+      { "title": "Common free time", "text": "To plan a group study, list the free hours of each friend. The intersection is when everyone is free." }
+    ],
+    "mistakes": [
+      "Writing common elements twice in a union.",
+      "Mixing up ∪ (or, everything) and ∩ (and, only the common part).",
+      "Saying ∅ is not a subset of a set."
+    ]
+  },
+  {
+    "subTopicId": "setop",
+    "level": 3,
+    "title": "Subset rules and common multiples",
+    "intro": "Today we see what union and intersection do when one set sits inside another, and then use intersection to count numbers that are multiples of two numbers at once. This idea of counting with sets is exactly what Venn diagram problems in Class 8 to Class 11 are built on.",
+    "sections": [
+      {
+        "heading": "When A is inside B",
+        "body": [
+          "If A ⊆ B, every element of A is already in B. So A ∪ B adds nothing new to B: A ∪ B = B.",
+          "And the common part of A and B is all of A: A ∩ B = A.",
+          "These two facts are often the quickest way to solve a question that says “given A ⊆ B”."
+        ],
+        "diagram": { "type": "venn2", "labels": ["B", "A"], "subset": true, "regions": { "a": "B only", "b": "A" }, "shade": ["b"], "caption": "When A sits inside B, A ∩ B is the whole of A, and A ∪ B is the whole of B." }
+      },
+      {
+        "heading": "Multiples of two numbers at once",
+        "body": [
+          "Let A be the multiples of 4 and B the multiples of 6, up to 100. A number in A ∩ B is a multiple of both 4 and 6.",
+          "A number is a multiple of both p and q exactly when it is a multiple of their lowest common multiple, lcm(p, q). Here lcm(4, 6) = 12.",
+          "So n(A ∩ B) = ⌊100 ÷ 12⌋ = 8. Watch out: the lcm is not always p × q. For 4 and 6 the product is 24, which would miss 12, 36, 60 and 84."
+        ],
+        "diagram": { "type": "venn2", "labels": ["Multiples of 4", "Multiples of 6"], "regions": { "a": "4, 8, 16, …", "ab": "12, 24, 36, …", "b": "6, 18, 30, …" }, "universe": "1 to 100", "caption": "The overlap holds the multiples of 12, the lcm of 4 and 6." }
+      }
+    ],
+    "examples": [
+      {
+        "title": "Common multiples",
+        "problem": "How many numbers from 1 to 100 are multiples of both 4 and 6?",
+        "steps": [
+          "Multiples of both 4 and 6 are multiples of lcm(4, 6) = 12.",
+          "Multiples of 12 up to 100: 100 ÷ 12 = 8.33…, so 8 of them.",
+          "They are 12, 24, 36, 48, 60, 72, 84, 96."
+        ],
+        "answer": "8 numbers.",
+        "check": { "kind": "multiplesBoth", "N": 100, "p": 4, "q": 6, "expect": 8 }
+      },
+      {
+        "title": "Using A ⊆ B",
+        "problem": "A = {x : x is a multiple of 6, x ≤ 30} and B = {x : x is a multiple of 3, x ≤ 30}. Find A ∩ B and n(A ∪ B).",
+        "steps": [
+          "Every multiple of 6 is a multiple of 3, so A ⊆ B.",
+          "Then A ∩ B = A = {6, 12, 18, 24, 30}.",
+          "And A ∪ B = B = {3, 6, 9, …, 30}, which has 30 ÷ 3 = 10 elements."
+        ],
+        "answer": "A ∩ B = {6, 12, 18, 24, 30} and n(A ∪ B) = 10.",
+        "check": { "kind": "compute", "expr": "n(union(range(1,30).filter(x => x % 6 === 0), range(1,30).filter(x => x % 3 === 0)))", "expect": 10 }
+      },
+      {
+        "title": "Intersection by listing",
+        "problem": "A = {1, 3, 5, 7, 9, 11} and B = {3, 6, 9, 12}. Find n(A ∩ B).",
+        "steps": [
+          "Go through A and keep what is also in B.",
+          "3 is in B, 9 is in B; 1, 5, 7 and 11 are not.",
+          "A ∩ B = {3, 9}, so n(A ∩ B) = 2."
+        ],
+        "answer": "n(A ∩ B) = 2.",
+        "check": { "kind": "intersectionCount", "A": [1, 3, 5, 7, 9, 11], "B": [3, 6, 9, 12], "expect": 2 }
+      }
+    ],
+    "keyNotes": [
+      "If A ⊆ B, then A ∪ B = B and A ∩ B = A.",
+      "Multiples of both p and q are the multiples of lcm(p, q).",
+      "Multiples of k up to N: ⌊N ÷ k⌋.",
+      "lcm(p, q) = p × q only when p and q have no common factor.",
+      "Always check by listing a few elements."
+    ],
+    "applications": [
+      { "title": "Traffic lights", "text": "If one light turns green every 4 minutes and another every 6, both turn green together every lcm(4, 6) = 12 minutes." },
+      { "title": "School bells", "text": "Two bells that ring every 20 and 30 minutes ring together every 60 minutes: an intersection of two sets of times." }
+    ],
+    "mistakes": [
+      "Using p × q instead of lcm(p, q) when p and q share a factor.",
+      "Forgetting that A ∩ B = A when A ⊆ B.",
+      "Rounding ⌊100 ÷ 12⌋ up to 9."
+    ]
+  }
+]

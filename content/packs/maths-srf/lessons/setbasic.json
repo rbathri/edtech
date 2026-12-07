@@ -1,0 +1,383 @@
+[
+  {
+    "subTopicId": "setbasic",
+    "level": 1,
+    "title": "What a set is",
+    "intro": "Every day you sort things into groups: the books in your school bag, the players in your cricket team, the days of the week. In mathematics such a group is called a set. Today we learn what makes a group a proper set, how to write it down in two ways, and how to read the symbols ∈ and ∉. Everything else in this unit, from Venn diagrams to functions in JEE, is built on this one idea.",
+    "sections": [
+      {
+        "heading": "A well-defined collection",
+        "body": [
+          "A set is a well-defined collection of objects. Well-defined means that for any object, everyone agrees whether it belongs to the collection or not. There is no opinion involved.",
+          "“The vowels of the English alphabet” is a set: a, e, i, o, u, and nobody can argue about it. “The tall students in my class” is not a set, because tall is an opinion. Is 150 cm tall? One person says yes, another says no.",
+          "The objects inside a set are called its elements or members. We usually name sets with capital letters such as A, B, V and their elements with small letters or numbers."
+        ]
+      },
+      {
+        "heading": "Belongs to: the symbols ∈ and ∉",
+        "body": [
+          "If V is the set of vowels, then a belongs to V. We write a ∈ V and read it as “a belongs to V” or “a is an element of V”.",
+          "The letter b is not a vowel, so we write b ∉ V, read as “b does not belong to V”.",
+          "Think of a set as a closed bag. The symbol ∈ says the object is inside the bag; ∉ says it is outside."
+        ],
+        "diagram": {
+          "type": "venn1",
+          "label": "V (vowels)",
+          "inside": "a, e, i, o, u",
+          "outside": "b, c, d, …",
+          "universe": "Letters",
+          "caption": "The vowels sit inside the circle V, so a ∈ V. Letters such as b and c are outside, so b ∉ V."
+        }
+      },
+      {
+        "heading": "Two ways to write a set",
+        "body": [
+          "Roster form lists every element inside curly brackets, separated by commas: V = {a, e, i, o, u}. Each element is written only once, and the order does not matter, so {1, 2, 3} and {3, 1, 2} are the same set.",
+          "Set-builder form describes the elements by a rule instead of listing them: V = {x : x is a vowel of the English alphabet}. Read the colon as “such that”. So this says: V is the set of all x such that x is a vowel.",
+          "Roster form is best for small sets. Set-builder form is best for big sets or when the rule is easier to see than the list, such as {x : x is an even number less than 100}."
+        ]
+      },
+      {
+        "heading": "Empty, singleton, finite and infinite sets",
+        "body": [
+          "A set with no elements at all is the empty set, written ∅ or { }. For example, the set of months with 32 days is empty.",
+          "A set with exactly one element is a singleton, such as {0} or {Delhi}.",
+          "A finite set has elements that can be counted to an end, like the days of the week. An infinite set goes on for ever, like the natural numbers {1, 2, 3, …}."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Letters of a word",
+        "problem": "Write the set of letters of the word BANANA in roster form. How many elements does it have?",
+        "steps": [
+          "List the letters as they appear: B, A, N, A, N, A.",
+          "In a set each element is written only once, so remove the repeats: B, A, N.",
+          "Write it in curly brackets: {B, A, N}. Count the elements: 3."
+        ],
+        "answer": "{B, A, N}, which has 3 elements (not 6).",
+        "check": {
+          "kind": "distinctLetters",
+          "word": "BANANA",
+          "expect": 3
+        }
+      },
+      {
+        "title": "Set-builder to roster",
+        "problem": "Write A = {x : x is a natural number and x < 6} in roster form, and say whether 6 ∈ A.",
+        "steps": [
+          "Natural numbers start at 1: 1, 2, 3, 4, 5, 6, ….",
+          "The rule says x < 6, so we stop before 6: the elements are 1, 2, 3, 4, 5.",
+          "So A = {1, 2, 3, 4, 5}. The number 6 is not less than 6, so 6 ∉ A."
+        ],
+        "answer": "A = {1, 2, 3, 4, 5}, and 6 ∉ A. A has 5 elements.",
+        "check": {
+          "kind": "natLess",
+          "n": 6,
+          "expect": 5
+        }
+      },
+      {
+        "title": "Is it a set?",
+        "problem": "Which of these are sets? (i) the months whose names start with J, (ii) the good singers in your school, (iii) the prime numbers less than 10.",
+        "steps": [
+          "(i) Everyone agrees: January, June, July. Well-defined, so it is a set.",
+          "(ii) “Good” is an opinion, so we cannot say for sure who belongs. Not a set.",
+          "(iii) The primes less than 10 are 2, 3, 5, 7. Well-defined, so it is a set: {2, 3, 5, 7}."
+        ],
+        "answer": "(i) and (iii) are sets; (ii) is not. Set (iii) is {2, 3, 5, 7}, with 4 elements.",
+        "check": {
+          "kind": "compute",
+          "expr": "range(2, 9).filter(p => range(2, p - 1).every(d => p % d)).length",
+          "expect": 4
+        }
+      }
+    ],
+    "keyNotes": [
+      "A set is a well-defined collection: for every object you can say for sure if it belongs.",
+      "a ∈ A means a belongs to A; a ∉ A means it does not.",
+      "Roster form lists elements once each, in any order: {1, 2, 3} = {3, 2, 1}.",
+      "Set-builder form gives the rule: {x : rule about x}. The colon is read “such that”.",
+      "∅ has no elements, a singleton has one, a finite set can be counted, an infinite set cannot."
+    ],
+    "applications": [
+      {
+        "title": "Your school timetable",
+        "text": "The set of subjects you study on Monday is a finite set. Writing it in roster form is exactly what a timetable does."
+      },
+      {
+        "title": "Search filters",
+        "text": "When a shopping app shows “shoes, size 8, under ₹1000”, it is building a set with a rule, just like set-builder form."
+      }
+    ],
+    "mistakes": [
+      "Writing repeated elements: the letters of APPLE are {A, P, L, E}, not {A, P, P, L, E}.",
+      "Thinking order matters in a set: {1, 2} and {2, 1} are the same set.",
+      "Calling an opinion-based group a set, such as “clever students”."
+    ]
+  },
+  {
+    "subTopicId": "setbasic",
+    "level": 2,
+    "title": "Counting the elements of a set from its rule",
+    "intro": "When a set is written by a rule, such as all multiples of 3 between 10 and 40, writing every element out is slow and risky. Today we learn a quick and safe way to count the elements straight from the rule, and how to be careful at the two ends of a range. This skill comes back again and again, right up to JEE counting problems.",
+    "sections": [
+      {
+        "heading": "Reading the rule carefully",
+        "body": [
+          "In {x : x is a multiple of 3 and 10 ≤ x ≤ 40}, the symbol ≤ means the end values are allowed. If the rule said 10 < x < 40, the ends would be left out.",
+          "So before you count, ask two questions: what kind of number is x (natural, whole, even, multiple of k)? And are the two ends included or not?",
+          "Words matter too: “less than 20” leaves out 20; “at most 20” or “not more than 20” keeps 20."
+        ]
+      },
+      {
+        "heading": "Counting multiples with a formula",
+        "body": [
+          "How many multiples of k are there from 1 up to b? Exactly ⌊b ÷ k⌋, the whole-number part of b divided by k. For example, multiples of 3 up to 40: 40 ÷ 3 = 13.33…, so there are 13 (3, 6, …, 39).",
+          "To count multiples of k from a to b, count those up to b, then take away those that are below a, that is up to a − 1. The rule is ⌊b ÷ k⌋ − ⌊(a − 1) ÷ k⌋.",
+          "The diagram shows the multiples of 3 from 10 to 40 as dots on a number line. The first one is 12 and the last one is 39."
+        ],
+        "diagram": {
+          "type": "numberLine",
+          "min": 9,
+          "max": 41,
+          "step": 3,
+          "intervals": [
+            {
+              "from": 10,
+              "to": 40,
+              "lo": "[",
+              "hi": "]",
+              "label": "10 ≤ x ≤ 40"
+            }
+          ],
+          "points": [
+            {
+              "x": 12,
+              "label": "first: 12"
+            },
+            {
+              "x": 39,
+              "label": "last: 39"
+            }
+          ],
+          "caption": "Multiples of 3 between 10 and 40 run from 12 to 39."
+        }
+      },
+      {
+        "heading": "A second method: first, last and the gap",
+        "body": [
+          "Find the first and the last multiple in the range, then use (last − first) ÷ k + 1.",
+          "For multiples of 3 from 10 to 40: first is 12, last is 39, so (39 − 12) ÷ 3 + 1 = 9 + 1 = 10.",
+          "Both methods must give the same answer. Using one to check the other is a great habit in exams."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Multiples in a range",
+        "problem": "How many elements does {x : x is a multiple of 3, 10 ≤ x ≤ 40} have?",
+        "steps": [
+          "Multiples of 3 up to 40: ⌊40 ÷ 3⌋ = 13.",
+          "Multiples of 3 below 10, that is up to 9: ⌊9 ÷ 3⌋ = 3. These are 3, 6 and 9.",
+          "Subtract: 13 − 3 = 10. Check with first and last: (39 − 12) ÷ 3 + 1 = 10."
+        ],
+        "answer": "10 elements: 12, 15, 18, …, 39.",
+        "check": {
+          "kind": "multiplesInRange",
+          "a": 10,
+          "b": 40,
+          "k": 3,
+          "expect": 10
+        }
+      },
+      {
+        "title": "Even natural numbers",
+        "problem": "How many elements does {x : x is an even natural number and x < 25} have?",
+        "steps": [
+          "x < 25 means x can be at most 24.",
+          "Even natural numbers up to 24 are 2, 4, 6, …, 24.",
+          "Count: 24 ÷ 2 = 12."
+        ],
+        "answer": "12 elements.",
+        "check": {
+          "kind": "evenNatLess",
+          "n": 25,
+          "expect": 12
+        }
+      },
+      {
+        "title": "Whole numbers, ends included",
+        "problem": "How many elements does {x : x is a whole number and x ≤ 15} have?",
+        "steps": [
+          "Whole numbers start at 0, not 1.",
+          "x ≤ 15 includes 15, so the set is {0, 1, 2, …, 15}.",
+          "From 0 to 15 there are 15 + 1 = 16 numbers."
+        ],
+        "answer": "16 elements.",
+        "check": {
+          "kind": "wholeLeq",
+          "n": 15,
+          "expect": 16
+        }
+      }
+    ],
+    "keyNotes": [
+      "Read the ends: ≤ and “at most” include the end; < and “less than” leave it out.",
+      "Multiples of k from 1 to b: ⌊b ÷ k⌋.",
+      "Multiples of k from a to b: ⌊b ÷ k⌋ − ⌊(a − 1) ÷ k⌋.",
+      "Or use (last − first) ÷ k + 1 once you know the first and last multiples.",
+      "Whole numbers include 0; natural numbers start at 1."
+    ],
+    "applications": [
+      {
+        "title": "Bus timetables",
+        "text": "A bus every 15 minutes from 6:00 to 9:00 means counting multiples of 15 in a range: 180 ÷ 15 + 1 = 13 buses."
+      },
+      {
+        "title": "Roll numbers",
+        "text": "If every third roll number from 10 to 40 must sit in hall B, the counting rule tells the teacher how many chairs to put out."
+      }
+    ],
+    "mistakes": [
+      "Forgetting the +1 in (last − first) ÷ k + 1.",
+      "Starting whole numbers at 1 instead of 0.",
+      "Counting the end value when the rule says “less than”."
+    ]
+  },
+  {
+    "subTopicId": "setbasic",
+    "level": 3,
+    "title": "Types of sets: empty, finite, equal and equivalent",
+    "intro": "Two sets can look different and still be the same set, and two sets can have the same size without being the same. Today we sort sets into types and learn the difference between equal and equivalent sets. These ideas are tested directly in Class 8 and Class 11 exams, and they quietly support counting in JEE.",
+    "sections": [
+      {
+        "heading": "The empty set is not {0}",
+        "body": [
+          "The empty set ∅ = { } has no elements. The set {x : x is a real number and x² = −1} is empty, because no real number squared gives a negative answer.",
+          "Be careful: {0} is not empty. It has one element, the number 0. Likewise {∅} is not empty: it has one element, which happens to be the empty set.",
+          "So n(∅) = 0, n({0}) = 1 and n({∅}) = 1. The symbol n(A) means the number of elements of A."
+        ]
+      },
+      {
+        "heading": "Finite and infinite",
+        "body": [
+          "A set is finite if counting its elements comes to an end, even if the count is large, such as the people in India.",
+          "It is infinite if the counting never ends: the natural numbers, the points on a line, the multiples of 7.",
+          "A quick test: if you can write the last element, or the set is described as “less than” some number in a counting set, it is finite."
+        ]
+      },
+      {
+        "heading": "Equal and equivalent sets",
+        "body": [
+          "Two sets are equal, A = B, when they have exactly the same elements. Order and repetition do not matter, so {1, 2, 2, 3} = {3, 1, 2}.",
+          "Two finite sets are equivalent when they have the same number of elements, n(A) = n(B). {1, 2, 3} and {a, b, c} are equivalent but not equal.",
+          "Equivalent sets can be matched one to one, like pairing students with chairs. The diagram shows such a matching."
+        ],
+        "diagram": {
+          "type": "mapping",
+          "from": {
+            "label": "A",
+            "items": [
+              "1",
+              "2",
+              "3"
+            ]
+          },
+          "to": {
+            "label": "B",
+            "items": [
+              "a",
+              "b",
+              "c"
+            ]
+          },
+          "arrows": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "caption": "Each element of A pairs with exactly one element of B, so A and B are equivalent. They are not equal, because their elements are different."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "title": "Equal or not?",
+        "problem": "Are A = {x : x is a letter of the word FOLLOW} and B = {x : x is a letter of the word WOLF} equal?",
+        "steps": [
+          "Letters of FOLLOW, each once: {F, O, L, W}.",
+          "Letters of WOLF: {W, O, L, F}.",
+          "Both sets have the same four elements, only in a different order. Order does not matter in a set."
+        ],
+        "answer": "Yes, A = B = {F, O, L, W}. Each has 4 elements.",
+        "check": {
+          "kind": "compute",
+          "expr": "subset([...'FOLLOW'], [...'WOLF']) && subset([...'WOLF'], [...'FOLLOW']) ? n([...'FOLLOW']) : -1",
+          "expect": 4
+        }
+      },
+      {
+        "title": "Spot the empty set",
+        "problem": "Which of these is the empty set? (i) {x : x is a natural number and x < 1}, (ii) {0}, (iii) {x : x is an even prime}.",
+        "steps": [
+          "(i) The smallest natural number is 1, so no natural number is less than 1. This set is empty.",
+          "(ii) {0} has one element, the number 0. It is a singleton, not empty.",
+          "(iii) 2 is even and prime, so this set is {2}, a singleton."
+        ],
+        "answer": "Only (i) is the empty set: it has 0 elements.",
+        "check": {
+          "kind": "natLess",
+          "n": 1,
+          "expect": 0
+        }
+      },
+      {
+        "title": "Equivalent sets",
+        "problem": "A = {x : x is a whole number less than 4} and B = {p, q, r, s}. Are A and B equivalent? Are they equal?",
+        "steps": [
+          "Whole numbers less than 4: {0, 1, 2, 3}, so n(A) = 4.",
+          "n(B) = 4 as well.",
+          "Same number of elements, so they are equivalent. The elements are different, so they are not equal."
+        ],
+        "answer": "Equivalent (both have 4 elements) but not equal.",
+        "check": {
+          "kind": "wholeLeq",
+          "n": 3,
+          "expect": 4
+        }
+      }
+    ],
+    "keyNotes": [
+      "∅ has 0 elements; {0} and {∅} each have 1 element.",
+      "Finite: counting ends. Infinite: counting never ends.",
+      "Equal sets have exactly the same elements: A = B.",
+      "Equivalent sets have the same number of elements: n(A) = n(B).",
+      "Equal sets are always equivalent, but equivalent sets need not be equal."
+    ],
+    "applications": [
+      {
+        "title": "Seating plans",
+        "text": "If the set of students and the set of chairs are equivalent, everyone gets exactly one chair with none left over."
+      },
+      {
+        "title": "Data checks",
+        "text": "A database is checked for an empty result set before a report is printed, the same idea as checking whether a set is ∅."
+      }
+    ],
+    "mistakes": [
+      "Saying {0} is empty. It contains 0.",
+      "Mixing up equal (same elements) with equivalent (same count).",
+      "Counting repeated elements, which changes n(A)."
+    ]
+  }
+]

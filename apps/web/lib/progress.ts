@@ -2,18 +2,20 @@
 import {
   abilityBySubTopic, dailyMinutes, examOf, focusRung, fullMockWants, gateMockWants, pickItems, planStatus, practiceWants,
   revisionPick, rungKey, stepPassed, stepTestWants, subsForExam, topicMockWants, TASK_SHARE, overallLevel, GATE_PASS_PCT,
-  type Confidence, type Response, type Rung, type TaskKind, type Want,
+  type Confidence, type Item, type Response, type Rung, type TaskKind, type Want,
 } from '@edtech/engine';
 import type { Db } from './db';
 import { loadPack, type Note } from './curriculum';
 import { getStudent } from './students';
 import { activePlan } from './planning';
 
-export type Purpose = 'practice' | 'revise' | 'step_test' | 'topic_mock' | 'gate_mock' | 'full_mock' | 'final_mock';
-const KIND: Record<Purpose, string> = { practice: 'practice', revise: 'practice', step_test: 'topic_mock', topic_mock: 'topic_mock', gate_mock: 'gate_mock', full_mock: 'full_mock', final_mock: 'full_mock' };
+export type Purpose = 'practice' | 'revise' | 'step_test' | 'topic_mock' | 'gate_mock' | 'full_mock' | 'final_mock' | 'tier_practice';
+const KIND: Record<Purpose, string> = { practice: 'practice', revise: 'practice', step_test: 'topic_mock', topic_mock: 'topic_mock', gate_mock: 'gate_mock', full_mock: 'full_mock', final_mock: 'full_mock', tier_practice: 'practice' };
 export const PURPOSE_NAME: Record<Purpose, string> = {
-  practice: 'Practice', revise: 'Revision', step_test: 'Step test', topic_mock: 'Topic mock', gate_mock: 'Gate mock', full_mock: 'Full mock', final_mock: 'Final mock',
+  practice: 'Practice', revise: 'Revision', step_test: 'Step test', topic_mock: 'Topic mock', gate_mock: 'Gate mock', full_mock: 'Full mock', final_mock: 'Final mock', tier_practice: 'Practice by level',
 };
+/** Questions in one tier practice set. */
+export const TIER_SET = 5;
 const TASK_OF: Partial<Record<Purpose, TaskKind>> = { practice: 'practice', revise: 'revise', step_test: 'test' };
 
 export const todayIST = (d = new Date()) => new Date(d.getTime() + 5.5 * 3600e3).toISOString().slice(0, 10);
@@ -21,10 +23,10 @@ export const todayIST = (d = new Date()) => new Date(d.getTime() + 5.5 * 3600e3)
 async function context(q: Db, userId: string) {
   const student = await getStudent(q, userId);
   if (!student) throw new Error('profile missing');
-  const { pack, items, notes } = await loadPack(q, student.packId);
+  const { pack, items, allItems, notes } = await loadPack(q, student.packId);
   const exam = examOf(pack, student.examId), subs = subsForExam(pack, student.examId);
   const prior = pack.classStartLevel[student.className] ?? 1;
-  return { student, pack, items, notes, exam, subs, prior };
+  return { student, pack, items, allItems, notes, exam, subs, prior };
 }
 
 export async function latestTheta(q: Db, userId: string): Promise<Record<string, number>> {
@@ -96,6 +98,7 @@ export async function today(q: Db, userId: string, date = todayIST()): Promise<T
   const fi = focus ? ap.plan.rungs.indexOf(focus) : ap.plan.rungs.length;
   const nx = ap.plan.rungs[fi + 1];
   const note = focus ? noteFor(c.notes, focus.subTopicId, focus.level) : null;
+  const lesson = focus ? (await q.query(`select title from lesson where sub_topic_id = $1 and level <= $2 order by level desc limit 1`, [focus.subTopicId, focus.level])).rows[0] as { title: string } | undefined : undefined;
   let example: TodayView['example'] = null;
   if (focus) {
     const [it] = pickItems(c.items, [{ subTopicId: focus.subTopicId, level: focus.level }], new Set(), `${userId}:${date}:ex`);
@@ -107,7 +110,7 @@ export async function today(q: Db, userId: string, date = todayIST()): Promise<T
     focus: focus ? { ...focus, name: name(focus.subTopicId), levelLabel: c.pack.levels.find(l => l.level === focus.level)?.label ?? '' } : null,
     next: nx ? { name: name(nx.subTopicId), level: nx.level } : null,
     tasks: focus ? [
-      { kind: 'learn', minutes: m('learn'), done: doneToday.has('learn'), text: `${note?.title ?? 'Notes'}: notes and a worked example` },
+      { kind: 'learn', minutes: m('learn'), done: doneToday.has('learn'), text: `${lesson?.title ?? note?.title ?? 'Lesson'}: full lesson with diagrams, worked examples and teacher audio` },
       { kind: 'practice', minutes: m('practice'), done: doneToday.has('practice'), text: `5 questions at level ${focus.level}, with solutions` },
       { kind: 'test', minutes: m('test'), done: doneToday.has('test'), text: `8 questions, 12 minutes. ${GATE_PASS_PCT}% clears this step` },
       { kind: 'revise', minutes: m('revise'), done: doneToday.has('revise'), text: rv ? `${name(rv.subTopicId)}, level ${rv.level} (${rv.why}): 3 questions` : '3 questions' },
@@ -128,13 +131,26 @@ export async function markLearned(q: Db, userId: string, date = todayIST()) {
 }
 
 /** Starts a practice session, step test or mock. Returns the session id. */
-export async function startSession(q: Db, userId: string, purpose: Purpose, opts: { subTopicId?: string } = {}, date = todayIST()): Promise<string> {
+export async function startSession(q: Db, userId: string, purpose: Purpose, opts: { subTopicId?: string; tier?: string } = {}, date = todayIST()): Promise<string> {
   const c = await context(q, userId);
   const ap = await activePlan(q, userId);
   const [theta, done] = await Promise.all([latestTheta(q, userId), rungsDone(q, userId)]);
   const focus = ap ? focusRung(ap.plan, done) : null;
   const sub = (id: string) => { const s = c.subs.find(x => x.id === id); if (!s) throw new Error('unknown sub-topic'); return s; };
   let wants: Want[], level: number | null = null, subId: string | null = null, limit: number | null = null, feedback = false;
+  const seenR = await q.query(`select distinct item_id from response where student_id = $1`, [userId]);
+  const seen = new Set<string>(seenR.rows.map(x => x.item_id));
+  if (purpose === 'tier_practice') {
+    const s = sub(opts.subTopicId ?? ''), tier = (c.pack.tiers ?? []).find(t => t.id === opts.tier);
+    if (!tier) throw new Error('unknown tier');
+    const picked = tierPick(c.allItems, s.id, tier.id, seen, `${userId}:${tier.id}:${Date.now()}`);
+    if (!picked.length) throw new Error('no questions available');
+    const lv = Math.round(picked.reduce((a, i) => a + i.b, 0) / picked.length);
+    const r = await q.query<{ id: string }>(
+      `insert into test_session (student_id, kind, purpose, level, sub_topic_id, item_ids, feedback, time_limit_s, tier) values ($1, 'practice', 'tier_practice', $2, $3, $4, true, null, $5) returning id`,
+      [userId, lv, s.id, picked.map(i => i.id), tier.id]);
+    return r.rows[0].id;
+  }
   if (purpose === 'practice' || purpose === 'step_test') {
     if (!focus) throw new Error('every step is done');
     subId = focus.subTopicId; level = focus.level;
@@ -159,8 +175,7 @@ export async function startSession(q: Db, userId: string, purpose: Purpose, opts
   } else {
     level = c.exam.targetLevel; wants = fullMockWants(c.subs, c.exam); limit = wants.length * 90;
   }
-  const seenR = await q.query(`select distinct item_id from response where student_id = $1`, [userId]);
-  const picked = pickItems(c.items, wants, new Set(seenR.rows.map(x => x.item_id)), `${userId}:${purpose}:${Date.now()}`);
+  const picked = pickItems(c.items, wants, seen, `${userId}:${purpose}:${Date.now()}`);
   if (!picked.length) throw new Error('no questions available');
   const r = await q.query<{ id: string }>(
     `insert into test_session (student_id, kind, purpose, level, sub_topic_id, item_ids, feedback, time_limit_s) values ($1, $2, $3, $4, $5, $6, $7, $8) returning id`,
@@ -168,15 +183,30 @@ export async function startSession(q: Db, userId: string, purpose: Purpose, opts
   return r.rows[0].id;
 }
 
+/** Up to TIER_SET questions of one tier for a sub-topic: unseen ones first, otherwise in a fresh random order. */
+export function tierPick(bank: Item[], subTopicId: string, tier: string, seen: Set<string>, seed: string): Item[] {
+  let h = 0; for (const ch of seed) h = (Math.imul(h, 31) + ch.charCodeAt(0)) | 0;
+  const rnd = () => { h = (h + 0x6d2b79f5) | 0; let t = Math.imul(h ^ (h >>> 15), 1 | h); t ^= t + Math.imul(t ^ (t >>> 7), 61 | t); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  return bank.filter(i => i.subTopicId === subTopicId && i.tier === tier && i.status === 'approved')
+    .map(i => ({ i, k: (seen.has(i.id) ? 1 : 0) + rnd() * 0.9 })).sort((a, b) => a.k - b.k).slice(0, TIER_SET).map(x => x.i);
+}
+
+/** How many questions each tier has for each sub-topic (tiers with none are hidden from students). */
+export function tierCounts(bank: Item[]): Record<string, Record<string, number>> {
+  const out: Record<string, Record<string, number>> = {};
+  for (const i of bank) if (i.tier && i.status === 'approved') (out[i.subTopicId] ??= {})[i.tier] = (out[i.subTopicId]?.[i.tier] ?? 0) + 1;
+  return out;
+}
+
 export interface SessionView {
   id: string; purpose: Purpose; title: string; feedback: boolean; total: number; answered: number; secondsLeft: number | null;
-  finished: boolean; question: { itemId: string; stem: string; options: string[]; subTopic: string; level: number } | null;
+  finished: boolean; question: { itemId: string; stem: string; options: string[]; subTopic: string; level: number; tier: string | null } | null;
 }
 
 async function loadSession(q: Db, userId: string, id: string) {
   if (!/^[0-9a-f-]{36}$/i.test(id)) return null;
   const r = await q.query(
-    `select id, purpose, level, sub_topic_id, item_ids, feedback, time_limit_s, score_pct, finished_at, extract(epoch from now() - started_at)::int as age
+    `select id, purpose, level, sub_topic_id, item_ids, feedback, time_limit_s, score_pct, finished_at, tier, extract(epoch from now() - started_at)::int as age
      from test_session where id = $1 and student_id = $2 and purpose is not null`, [id, userId]);
   return r.rows[0] ?? null;
 }
@@ -187,15 +217,17 @@ export async function sessionView(q: Db, userId: string, id: string): Promise<Se
   const c = await context(q, userId);
   const a = await q.query(`select count(*)::int as n from response where session_id = $1`, [id]);
   const answered = a.rows[0].n, total = s.item_ids.length;
-  const item = !s.finished_at && answered < total ? c.items.find(i => i.id === s.item_ids[answered]) : null;
+  const item = !s.finished_at && answered < total ? c.allItems.find(i => i.id === s.item_ids[answered]) : null;
+  const tierName = (t?: string | null) => (c.pack.tiers ?? []).find(x => x.id === t)?.name ?? null;
   const name = (sid: string) => c.subs.find(x => x.id === sid)?.name ?? '';
   const title = s.purpose === 'gate_mock' ? `Level ${s.level} gate mock` : s.purpose === 'full_mock' ? `Full mock at ${c.exam.name} depth`
     : s.purpose === 'final_mock' ? `Final ${c.exam.name} mock`
+    : s.purpose === 'tier_practice' ? `${tierName(s.tier) ?? 'Practice'}: ${name(s.sub_topic_id)}`
     : `${PURPOSE_NAME[s.purpose as Purpose]}: ${name(s.sub_topic_id)}, level ${s.level}`;
   return {
     id, purpose: s.purpose, title, feedback: s.feedback, total, answered,
     secondsLeft: s.time_limit_s ? Math.max(0, s.time_limit_s - s.age) : null, finished: !!s.finished_at,
-    question: item ? { itemId: item.id, stem: item.stem, options: item.options, subTopic: name(item.subTopicId), level: Math.round(item.b) } : null,
+    question: item ? { itemId: item.id, stem: item.stem, options: item.options, subTopic: name(item.subTopicId), level: Math.min(c.pack.levels.length, Math.round(item.b)), tier: tierName(item.tier) } : null,
   };
 }
 

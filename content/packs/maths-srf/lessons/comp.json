@@ -1,0 +1,331 @@
+[
+  {
+    "subTopicId": "comp",
+    "level": 6,
+    "title": "Composition of functions",
+    "intro": "Many real processes happen in two steps: a shop adds 18% GST, then gives a ₹100 discount. Doing one function and then another is called composition. Today we learn the notation f ∘ g, why the order matters so much, and how to find the domain of a composite function.",
+    "sections": [
+      {
+        "heading": "Do g first, then f",
+        "body": [
+          "(f ∘ g)(x) = f(g(x)). Read it from the inside out: first apply g to x, then apply f to the result.",
+          "For f ∘ g to make sense, the outputs of g must be valid inputs for f.",
+          "A machine picture helps: x goes into machine g, its output goes into machine f."
+        ],
+        "diagram": { "type": "flow", "nodes": ["x = 2", "g(2) = 5", "f(5) = 25"], "edges": ["g: add 3", "f: square"], "caption": "With g(x) = x + 3 and f(x) = x², the input 2 becomes 5 after g, and 25 after f. So (f ∘ g)(2) = 25." }
+      },
+      {
+        "heading": "Order matters",
+        "body": [
+          "In general f ∘ g ≠ g ∘ f. With f(x) = x² and g(x) = x + 3: (f ∘ g)(x) = (x + 3)², but (g ∘ f)(x) = x² + 3.",
+          "At x = 2 these give 25 and 7: very different.",
+          "So always work from the inside out, and keep the order the question gives."
+        ]
+      },
+      {
+        "heading": "The general formula",
+        "body": [
+          "To find (f ∘ g)(x) as a formula, replace every x in f by the whole expression g(x).",
+          "For f(x) = 2x − 1 and g(x) = x² + 1: (f ∘ g)(x) = 2(x² + 1) − 1 = 2x² + 1.",
+          "For a single number, it is usually quicker to compute the inner value first."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Value of a composite",
+        "problem": "f(x) = −3x + 1 and g(x) = 3x + 6. Find (f ∘ g)(0).",
+        "steps": [
+          "Inside first: g(0) = 3 × 0 + 6 = 6.",
+          "Then f(6) = −3 × 6 + 1.",
+          "= −17."
+        ],
+        "answer": "(f ∘ g)(0) = −17.",
+        "check": { "kind": "composeLinear", "a": -3, "b": 1, "c": 3, "e": 6, "k": 0, "expect": -17 }
+      },
+      {
+        "title": "Both orders",
+        "problem": "f(x) = x² + 2 and g(x) = x − 1. Find (f ∘ g)(3) − (g ∘ f)(3).",
+        "steps": [
+          "(f ∘ g)(3): g(3) = 2, then f(2) = 4 + 2 = 6.",
+          "(g ∘ f)(3): f(3) = 9 + 2 = 11, then g(11) = 10.",
+          "Difference: 6 − 10 = −4."
+        ],
+        "answer": "−4.",
+        "check": { "kind": "composeSquare", "p": 2, "q": -1, "k": 3, "expect": -4 }
+      },
+      {
+        "title": "Formula of a composite",
+        "problem": "f(x) = 2x − 1 and g(x) = x² + 1. Find (f ∘ g)(x) and (g ∘ f)(x).",
+        "steps": [
+          "(f ∘ g)(x) = f(x² + 1) = 2(x² + 1) − 1 = 2x² + 1.",
+          "(g ∘ f)(x) = g(2x − 1) = (2x − 1)² + 1 = 4x² − 4x + 2.",
+          "They are different, as expected."
+        ],
+        "answer": "(f ∘ g)(x) = 2x² + 1 and (g ∘ f)(x) = 4x² − 4x + 2.",
+        "check": { "kind": "compute", "expr": "range(-5, 5).every(x => 2 * (x * x + 1) - 1 === 2 * x * x + 1 && (2 * x - 1) ** 2 + 1 === 4 * x * x - 4 * x + 2)", "expect": true, "silent": true }
+      }
+    ],
+    "keyNotes": [
+      "(f ∘ g)(x) = f(g(x)): g first, then f.",
+      "In general f ∘ g ≠ g ∘ f.",
+      "For a value, compute the inside number first.",
+      "For a formula, put the whole g(x) in place of x in f.",
+      "Outputs of g must lie in the domain of f."
+    ],
+    "applications": [
+      { "title": "Shopping bills", "text": "Price after GST, then after a discount, is a composite. Discount first, then GST gives a different bill." },
+      { "title": "Unit conversion", "text": "Kilometres to metres, then metres to centimetres, is a composition of two multiply-by functions." }
+    ],
+    "mistakes": [
+      "Applying f first in f ∘ g.",
+      "Replacing x by g(x) in only one place in f.",
+      "Assuming f ∘ g = g ∘ f."
+    ]
+  },
+  {
+    "subTopicId": "comp",
+    "level": 7,
+    "title": "Inverse functions",
+    "intro": "An inverse function undoes what a function does: if f turns 2 into 9, then f⁻¹ turns 9 back into 2. Not every function can be undone, and today we learn exactly which ones can, how to find the inverse formula, and how the graphs of f and f⁻¹ mirror each other.",
+    "sections": [
+      {
+        "heading": "When does an inverse exist?",
+        "body": [
+          "f has an inverse exactly when it is a bijection: one-one and onto.",
+          "One-one is needed so that every output comes from only one input; onto is needed so that every element of the co-domain has an input to go back to.",
+          "Then f⁻¹(y) = x exactly when f(x) = y, and f⁻¹(f(x)) = x, f(f⁻¹(y)) = y."
+        ],
+        "diagram": { "type": "mapping", "from": { "label": "A", "items": ["1", "2", "3"] }, "to": { "label": "B", "items": ["4", "7", "10"] }, "arrows": [[0, 0], [1, 1], [2, 2]], "rule": "f(x) = 3x + 1", "caption": "f is a bijection from A to B. Reversing every arrow gives f⁻¹, with f⁻¹(7) = 2." }
+      },
+      {
+        "heading": "Finding the inverse formula",
+        "body": [
+          "Write y = f(x), solve for x in terms of y, then swap the letter names.",
+          "For f(x) = ax + b with a ≠ 0: y = ax + b gives x = (y − b)/a, so f⁻¹(x) = (x − b)/a.",
+          "To find a single value f⁻¹(k), just solve f(x) = k."
+        ]
+      },
+      {
+        "heading": "Mirror graphs",
+        "body": [
+          "The graph of f⁻¹ is the mirror image of the graph of f in the line y = x, because every point (a, b) becomes (b, a)."
+        ],
+        "diagram": { "type": "plot", "x": [-2, 8], "y": [-2, 8], "fns": [ { "expr": "2 * x + 1", "label": "y = 2x + 1" }, { "expr": "(x - 1) / 2", "label": "y = (x − 1)/2" }, { "expr": "x", "label": "y = x", "color": "#5b6378" } ], "caption": "f(x) = 2x + 1 and its inverse (x − 1)/2 are mirror images in the line y = x." }
+      }
+    ],
+    "examples": [
+      {
+        "title": "A value of the inverse",
+        "problem": "f(x) = −5x − 1. Find f⁻¹(9).",
+        "steps": [
+          "f⁻¹(9) is the x with f(x) = 9.",
+          "−5x − 1 = 9, so −5x = 10.",
+          "x = −2."
+        ],
+        "answer": "f⁻¹(9) = −2.",
+        "check": { "kind": "inverseLinear", "a": -5, "b": -1, "k": 9, "expect": -2 }
+      },
+      {
+        "title": "The inverse formula",
+        "problem": "f : R → R, f(x) = 4x + 3. Find f⁻¹(x) and check that f(f⁻¹(5)) = 5.",
+        "steps": [
+          "y = 4x + 3, so x = (y − 3)/4.",
+          "So f⁻¹(x) = (x − 3)/4.",
+          "f⁻¹(5) = 2/4 = 1/2, and f(1/2) = 2 + 3 = 5. Correct."
+        ],
+        "answer": "f⁻¹(x) = (x − 3)/4.",
+        "check": { "kind": "compute", "expr": "range(-10, 10).every(x => 4 * ((x - 3) / 4) + 3 === x)", "expect": true, "silent": true }
+      },
+      {
+        "title": "No inverse",
+        "problem": "Does f : R → R, f(x) = x² have an inverse? What if the domain and co-domain are [0, ∞)?",
+        "steps": [
+          "On R, f(2) = f(−2) = 4, so f is not one-one. Also −1 has no input, so f is not onto. No inverse.",
+          "On [0, ∞) to [0, ∞), f is one-one (no negatives) and onto (every y ≥ 0 is √y squared).",
+          "So the restricted f has inverse f⁻¹(x) = √x."
+        ],
+        "answer": "Not on R; on [0, ∞) the inverse is √x."
+      }
+    ],
+    "keyNotes": [
+      "f⁻¹ exists ⇔ f is one-one and onto.",
+      "f⁻¹(k) = the x with f(x) = k.",
+      "f(x) = ax + b ⇒ f⁻¹(x) = (x − b)/a.",
+      "f⁻¹(f(x)) = x and f(f⁻¹(x)) = x.",
+      "Graphs of f and f⁻¹ mirror in y = x."
+    ],
+    "applications": [
+      { "title": "Temperature", "text": "F = 9C/5 + 32 converts Celsius to Fahrenheit; its inverse C = 5(F − 32)/9 converts back." },
+      { "title": "Encryption", "text": "A code that scrambles messages must be a bijection, so that the inverse can unscramble them." }
+    ],
+    "mistakes": [
+      "Writing f⁻¹(x) = 1/f(x). That is the reciprocal, not the inverse.",
+      "Finding an inverse for a function that is not one-one.",
+      "Forgetting to swap the letter names at the end."
+    ]
+  },
+  {
+    "subTopicId": "comp",
+    "level": 8,
+    "title": "Repeated composition",
+    "intro": "What happens when you apply the same function again and again: f(f(x)), then f(f(f(x)))? JEE Main loves such questions, especially for linear functions, where a neat pattern appears. Today we learn to compose step by step, find the pattern, and check it.",
+    "sections": [
+      {
+        "heading": "Step by step",
+        "body": [
+          "f(f(f(x))) means apply f three times. For a single value, work it out one application at a time.",
+          "For a formula, compose one step at a time and simplify after each step."
+        ],
+        "diagram": { "type": "flow", "nodes": ["−2", "0", "4", "12"], "edges": ["f", "f", "f"], "caption": "With f(x) = 2x + 4: −2 → 0 → 4 → 12. So f(f(f(−2))) = 12." }
+      },
+      {
+        "heading": "The linear pattern",
+        "body": [
+          "For f(x) = ax + b: f(f(x)) = a(ax + b) + b = a²x + b(a + 1).",
+          "f(f(f(x))) = a³x + b(a² + a + 1).",
+          "In general, applying f n times gives aⁿx + b(aⁿ⁻¹ + … + a + 1)."
+        ]
+      },
+      {
+        "heading": "Fixed points and periodic functions",
+        "body": [
+          "If f(x) = x, then x is a fixed point and every repeated composition leaves it unchanged.",
+          "Some functions return to the start: f(x) = 1/(1 − x) satisfies f(f(f(x))) = x. Then f applied 3k times is the identity, which makes huge repeat counts easy."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Three times",
+        "problem": "f(x) = 2x + 4. Find f(f(f(−2))).",
+        "steps": [
+          "f(−2) = −4 + 4 = 0.",
+          "f(0) = 4. Then f(4) = 12.",
+          "Pattern check: 8(−2) + 4(4 + 2 + 1) = −16 + 28 = 12."
+        ],
+        "answer": "12.",
+        "check": { "kind": "tripleCompose", "a": 2, "b": 4, "k": -2, "expect": 12 }
+      },
+      {
+        "title": "A formula for f ∘ f",
+        "problem": "f(x) = 3x − 2. Find (f ∘ f)(x) and use it to find f(f(5)).",
+        "steps": [
+          "f(f(x)) = 3(3x − 2) − 2 = 9x − 8.",
+          "f(f(5)) = 45 − 8 = 37.",
+          "Check: f(5) = 13 and f(13) = 37."
+        ],
+        "answer": "(f ∘ f)(x) = 9x − 8, and f(f(5)) = 37.",
+        "check": { "kind": "compute", "expr": "((x) => 3 * x - 2)((3 * 5 - 2))", "expect": 37 }
+      },
+      {
+        "title": "A cycle of three",
+        "problem": "f(x) = 1/(1 − x). Find f(f(f(2))).",
+        "steps": [
+          "f(2) = 1/(1 − 2) = −1.",
+          "f(−1) = 1/(1 + 1) = 1/2.",
+          "f(1/2) = 1/(1 − 1/2) = 2. Back to the start."
+        ],
+        "answer": "f(f(f(2))) = 2.",
+        "check": { "kind": "compute", "expr": "((f) => f(f(f(2))))(x => 1 / (1 - x))", "expect": 2 }
+      }
+    ],
+    "keyNotes": [
+      "Repeated composition: one application at a time.",
+      "f(x) = ax + b: f∘f = a²x + b(a + 1); f∘f∘f = a³x + b(a² + a + 1).",
+      "A fixed point x has f(x) = x.",
+      "If f∘f∘f is the identity, use remainders on division by 3.",
+      "Check a pattern with one direct calculation."
+    ],
+    "applications": [
+      { "title": "Compound interest", "text": "Adding 8% each year is f(x) = 1.08x applied again and again: f applied n times gives 1.08ⁿ x." },
+      { "title": "Population models", "text": "A town that grows by 2% and gains 500 newcomers each year follows f(x) = 1.02x + 500, composed year after year." }
+    ],
+    "mistakes": [
+      "Multiplying f(x) by itself instead of composing.",
+      "Forgetting the b(a + 1) part when composing linear functions.",
+      "Losing a minus sign in the middle step."
+    ]
+  },
+  {
+    "subTopicId": "comp",
+    "level": 9,
+    "title": "Composition and inverses at JEE Advanced depth",
+    "intro": "At JEE Advanced level, composition questions mix several ideas: the inverse of a composite, piecewise functions, and composites whose domain has to be found with care. Today we learn the rule (f ∘ g)⁻¹ = g⁻¹ ∘ f⁻¹, how to compose piecewise functions case by case, and how to find the domain of a composite.",
+    "sections": [
+      {
+        "heading": "Inverse of a composite",
+        "body": [
+          "If f and g are bijections, (f ∘ g)⁻¹ = g⁻¹ ∘ f⁻¹. To undo “g then f”, you undo f first, then g, like taking off shoes before socks.",
+          "So the order reverses."
+        ],
+        "diagram": { "type": "flow", "nodes": ["x", "g(x)", "f(g(x))", "g(x)", "x"], "edges": ["g", "f", "f⁻¹", "g⁻¹"], "caption": "Going forward with g then f, and back with f⁻¹ then g⁻¹: the order reverses." }
+      },
+      {
+        "heading": "Domain of a composite",
+        "body": [
+          "x is in the domain of f ∘ g when x is in the domain of g and g(x) is in the domain of f.",
+          "Example: f(x) = √x and g(x) = 4 − x². Then f ∘ g needs 4 − x² ≥ 0, so −2 ≤ x ≤ 2."
+        ]
+      },
+      {
+        "heading": "Piecewise functions",
+        "body": [
+          "When f is defined by cases, compute g(x) first and then check which case of f applies to that value.",
+          "Write the answer case by case, splitting the x values where the inner value crosses a boundary of f."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Inverse of a composite",
+        "problem": "f(x) = 2x + 3 and g(x) = x − 5. Find (f ∘ g)⁻¹(11).",
+        "steps": [
+          "(f ∘ g)(x) = 2(x − 5) + 3 = 2x − 7.",
+          "Solve 2x − 7 = 11: x = 9.",
+          "Check with g⁻¹ ∘ f⁻¹: f⁻¹(11) = 4, g⁻¹(4) = 9. Same answer."
+        ],
+        "answer": "(f ∘ g)⁻¹(11) = 9.",
+        "check": { "kind": "compute", "expr": "range(-50, 50).find(x => 2 * (x - 5) + 3 === 11)", "expect": 9 }
+      },
+      {
+        "title": "Domain of a composite",
+        "problem": "f(x) = √(x − 1) and g(x) = 10 − x². How many integers are in the domain of f ∘ g?",
+        "steps": [
+          "f ∘ g(x) = √(10 − x² − 1) = √(9 − x²).",
+          "Need 9 − x² ≥ 0, so −3 ≤ x ≤ 3.",
+          "Integers: −3 to 3, that is 7."
+        ],
+        "answer": "7 integers.",
+        "check": { "kind": "compute", "expr": "range(-20, 20).filter(x => 10 - x * x - 1 >= 0).length", "expect": 7 }
+      },
+      {
+        "title": "A piecewise composite",
+        "problem": "f(x) = x + 1 for x < 0 and f(x) = x² for x ≥ 0. Let g(x) = x − 2. Find (f ∘ g)(1) + (f ∘ g)(5).",
+        "steps": [
+          "g(1) = −1, which is < 0, so f(−1) = −1 + 1 = 0.",
+          "g(5) = 3, which is ≥ 0, so f(3) = 9.",
+          "Sum: 0 + 9 = 9."
+        ],
+        "answer": "9.",
+        "check": { "kind": "compute", "expr": "((f, g) => f(g(1)) + f(g(5)))(x => x < 0 ? x + 1 : x * x, x => x - 2)", "expect": 9 }
+      }
+    ],
+    "keyNotes": [
+      "(f ∘ g)⁻¹ = g⁻¹ ∘ f⁻¹: the order reverses.",
+      "Domain of f ∘ g: x in domain of g and g(x) in domain of f.",
+      "Piecewise f: compute g(x) first, then pick the case.",
+      "Composition of bijections is a bijection.",
+      "Check answers by going forward again."
+    ],
+    "applications": [
+      { "title": "Undo in apps", "text": "Undoing two edits happens in reverse order: the last change is undone first, just like (f ∘ g)⁻¹ = g⁻¹ ∘ f⁻¹." },
+      { "title": "Tax slabs", "text": "Income tax is a piecewise function; applying it after a salary formula is a piecewise composite." }
+    ],
+    "mistakes": [
+      "Writing (f ∘ g)⁻¹ = f⁻¹ ∘ g⁻¹.",
+      "Checking only the domain of g for f ∘ g.",
+      "Using the case of f that matches x instead of g(x)."
+    ]
+  }
+]

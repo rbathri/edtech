@@ -1,6 +1,6 @@
 {
   "id": "maths-srf",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "subject": "Mathematics",
   "unit": "Sets, Relations and Functions",
   "syllabusRefs": [
@@ -64,6 +64,42 @@
       "label": "JEE Advanced",
       "short": "JEE A",
       "hoursFactor": 1.4
+    }
+  ],
+  "tiers": [
+    {
+      "id": "board",
+      "name": "Board level",
+      "short": "Board",
+      "maxB": 6.5,
+      "about": "School and Class 11-12 board exam questions: one idea, direct use of the definition or formula."
+    },
+    {
+      "id": "topic",
+      "name": "Topic-wise level",
+      "short": "Topic",
+      "maxB": 7.5,
+      "about": "Deeper questions on one topic, CUET and CA Foundation depth: two ideas combined."
+    },
+    {
+      "id": "main",
+      "name": "JEE Main level",
+      "short": "JEE Main",
+      "maxB": 8.5,
+      "about": "JEE Main style: quick multi-step reasoning, counting and formulas under time."
+    },
+    {
+      "id": "adv",
+      "name": "JEE Advanced level",
+      "short": "JEE Adv",
+      "maxB": 9.6,
+      "about": "JEE Advanced style: careful case work, counting arguments and proofs of properties."
+    },
+    {
+      "id": "challenge",
+      "name": "Most challenging",
+      "short": "Challenge",
+      "about": "Olympiad-style problems that need a clever idea. Not used in step tests or mocks."
     }
   ],
   "classStartLevel": {

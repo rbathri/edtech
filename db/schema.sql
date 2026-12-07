@@ -280,3 +280,23 @@ create index item_review_open on item_review (item_id) where resolved_at is null
 
 -- ---------- parent message language (Claude rewrite) ----------
 alter table report add column lang text not null default 'English', add column writer text not null default 'template';  -- 'template' or the model id
+
+-- ---------- rich lessons, formula sheets and question tiers (Dec 2026) ----------
+-- Safe to run more than once: db/update-content.sql repeats these lines for a database that already has data.
+alter table curriculum_pack add column if not exists tiers jsonb not null default '[]';   -- question tiers: board, topic-wise, JEE Main, ...
+alter table item add column if not exists tier text;                                       -- tier id from the pack, set by db/seed.mjs
+alter table test_session add column if not exists tier text;                               -- tier practice sessions
+create index if not exists item_tier on item (sub_topic_id, tier);
+-- One full lesson per step: sections with diagrams, worked examples, key notes, applications, mistakes (see apps/web/lib/lesson.ts).
+create table if not exists lesson (
+  sub_topic_id text references sub_topic(id) on delete cascade,
+  level        smallint not null,
+  title        text not null,
+  content      jsonb not null,
+  primary key (sub_topic_id, level)
+);
+create table if not exists formula_sheet (
+  sub_topic_id text primary key references sub_topic(id) on delete cascade,
+  title        text not null,
+  content      jsonb not null
+);

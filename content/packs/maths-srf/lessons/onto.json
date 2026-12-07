@@ -1,0 +1,572 @@
+[
+  {
+    "subTopicId": "onto",
+    "level": 6,
+    "title": "Counting functions",
+    "intro": "How many different functions are there from one finite set to another? The answer comes from a simple picture: every input makes its own independent choice of output. Today we learn the formula nᵐ, see it in an arrow diagram, and learn to keep the direction right, which is where most students lose marks.",
+    "sections": [
+      {
+        "heading": "Every input chooses",
+        "body": [
+          "For f : A → B with n(A) = m and n(B) = n, each input picks exactly one of the n outputs.",
+          "The m inputs choose independently, so the choices multiply: n × n × … × n = nᵐ.",
+          "So there are nᵐ functions from A to B."
+        ],
+        "diagram": {
+          "type": "mapping",
+          "from": {
+            "label": "A (m = 3)",
+            "items": [
+              "1",
+              "2",
+              "3"
+            ]
+          },
+          "to": {
+            "label": "B (n = 2)",
+            "items": [
+              "a",
+              "b"
+            ]
+          },
+          "arrows": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "caption": "One of the 2³ = 8 functions from a 3-set to a 2-set. Each of 1, 2, 3 picks a or b on its own."
+        }
+      },
+      {
+        "heading": "Direction matters",
+        "body": [
+          "Functions from A to B: n(B) raised to the power n(A).",
+          "Functions from B to A: n(A) raised to the power n(B). These are usually different numbers.",
+          "Memory trick: the number of outputs is the base, the number of inputs is the power, because each input chooses."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Count the functions",
+        "problem": "How many functions are there from a 4-element set to a 3-element set?",
+        "steps": [
+          "Each of the 4 inputs has 3 choices.",
+          "3 × 3 × 3 × 3 = 3⁴.",
+          "= 81."
+        ],
+        "answer": "81 functions.",
+        "check": {
+          "kind": "functions",
+          "m": 4,
+          "n": 3,
+          "expect": 81
+        }
+      },
+      {
+        "title": "The other direction",
+        "problem": "How many functions are there from a 3-element set to a 4-element set?",
+        "steps": [
+          "Now there are 3 inputs and 4 outputs.",
+          "Each input has 4 choices: 4³.",
+          "= 64."
+        ],
+        "answer": "64 functions.",
+        "check": {
+          "kind": "functions",
+          "m": 3,
+          "n": 4,
+          "expect": 64
+        }
+      },
+      {
+        "title": "Functions versus relations",
+        "problem": "A = {1, 2} and B = {a, b, c}. How many relations are there from A to B, and how many of them are functions?",
+        "steps": [
+          "A × B has 6 pairs, so there are 2⁶ = 64 relations.",
+          "A function picks one output for each of the 2 inputs: 3² = 9.",
+          "So 9 of the 64 relations are functions."
+        ],
+        "answer": "64 relations, of which 9 are functions.",
+        "check": {
+          "kind": "compute",
+          "expr": "power(cart([1,2],['a','b','c'])).filter(R => isFunction([1,2], R)).length",
+          "expect": 9
+        }
+      }
+    ],
+    "keyNotes": [
+      "Functions from an m-set to an n-set: nᵐ.",
+      "Base = number of outputs; power = number of inputs.",
+      "Functions A → B and B → A are counted differently.",
+      "Every function is a relation, but most relations are not functions.",
+      "Each input chooses independently, so the choices multiply."
+    ],
+    "applications": [
+      {
+        "title": "Assigning tasks",
+        "text": "Giving each of 5 chores to one of 3 family members can be done in 3⁵ = 243 ways: a function from chores to people."
+      },
+      {
+        "title": "Colouring",
+        "text": "Colouring 4 countries on a map with 3 colours, with no rule, can be done in 3⁴ = 81 ways."
+      }
+    ],
+    "mistakes": [
+      "Writing mⁿ instead of nᵐ.",
+      "Multiplying m × n instead of raising to a power.",
+      "Counting relations when the question asks for functions."
+    ]
+  },
+  {
+    "subTopicId": "onto",
+    "level": 7,
+    "title": "One-one functions",
+    "intro": "A one-one function never sends two inputs to the same output: like roll numbers, where no two students may share one. Today we learn how to test whether a function is one-one, from arrows, from a formula and from a graph, and how to count one-one functions between finite sets.",
+    "sections": [
+      {
+        "heading": "What one-one means",
+        "body": [
+          "f is one-one (injective) if different inputs always give different outputs: x₁ ≠ x₂ ⇒ f(x₁) ≠ f(x₂).",
+          "Equivalently, f(x₁) = f(x₂) ⇒ x₁ = x₂. This form is the easiest to prove with algebra.",
+          "In an arrow diagram, no element of B receives two arrows."
+        ],
+        "diagram": {
+          "type": "mapping",
+          "from": {
+            "label": "A",
+            "items": [
+              "1",
+              "2",
+              "3"
+            ]
+          },
+          "to": {
+            "label": "B",
+            "items": [
+              "a",
+              "b",
+              "c",
+              "d",
+              "e"
+            ]
+          },
+          "arrows": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "caption": "A one-one function from a 3-set into a 5-set: every arrow lands on a different element."
+        }
+      },
+      {
+        "heading": "Counting one-one functions",
+        "body": [
+          "The first input has n choices, the second must avoid that output, so n − 1, the third n − 2, and so on.",
+          "So there are n(n − 1)(n − 2)…(n − m + 1) = n!/(n − m)! one-one functions from an m-set to an n-set.",
+          "If m > n, there are none: some output would have to be shared. This is the pigeonhole principle."
+        ]
+      },
+      {
+        "heading": "Graphs: the horizontal line test",
+        "body": [
+          "A real function is one-one exactly when every horizontal line meets its graph at most once.",
+          "y = 2x + 1 passes the test. y = x² fails it, because the line y = 4 meets it at x = −2 and x = 2."
+        ],
+        "diagram": {
+          "type": "plot",
+          "x": [
+            -3,
+            3
+          ],
+          "y": [
+            -2,
+            9
+          ],
+          "fns": [
+            {
+              "expr": "x * x",
+              "label": "y = x²"
+            },
+            {
+              "expr": "2 * x + 1",
+              "label": "y = 2x + 1"
+            }
+          ],
+          "hlines": [
+            4
+          ],
+          "caption": "The line y = 4 meets y = x² twice, so x² is not one-one on R; it meets y = 2x + 1 once."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "title": "Count one-one functions",
+        "problem": "How many one-one functions are there from a 3-element set to a 5-element set?",
+        "steps": [
+          "First input: 5 choices. Second: 4. Third: 3.",
+          "5 × 4 × 3.",
+          "= 60."
+        ],
+        "answer": "60 one-one functions.",
+        "check": {
+          "kind": "injections",
+          "m": 3,
+          "n": 5,
+          "expect": 60
+        }
+      },
+      {
+        "title": "Prove one-one",
+        "problem": "Show that f : R → R, f(x) = 3x − 7 is one-one.",
+        "steps": [
+          "Suppose f(x₁) = f(x₂).",
+          "Then 3x₁ − 7 = 3x₂ − 7, so 3x₁ = 3x₂.",
+          "So x₁ = x₂. Equal outputs force equal inputs, so f is one-one."
+        ],
+        "answer": "f is one-one, because f(x₁) = f(x₂) forces x₁ = x₂."
+      },
+      {
+        "title": "Too many inputs",
+        "problem": "How many one-one functions are there from a 5-element set to a 3-element set?",
+        "steps": [
+          "There are 5 inputs but only 3 outputs.",
+          "By the pigeonhole principle, two inputs must share an output.",
+          "So there are 0 one-one functions."
+        ],
+        "answer": "0 one-one functions.",
+        "check": {
+          "kind": "injections",
+          "m": 5,
+          "n": 3,
+          "expect": 0
+        }
+      }
+    ],
+    "keyNotes": [
+      "One-one: f(x₁) = f(x₂) ⇒ x₁ = x₂.",
+      "Arrow diagram: no output gets two arrows.",
+      "One-one functions from an m-set to an n-set: n!/(n − m)! (0 if m > n).",
+      "Horizontal line test: at most one meeting point.",
+      "x² is not one-one on R, but it is one-one on [0, ∞)."
+    ],
+    "applications": [
+      {
+        "title": "Roll numbers and Aadhaar",
+        "text": "Every person gets a different number: the map from people to numbers must be one-one."
+      },
+      {
+        "title": "Seating",
+        "text": "Seating 3 guests in 5 chairs, one per chair, can be done in 5 × 4 × 3 = 60 ways."
+      }
+    ],
+    "mistakes": [
+      "Thinking one-one means every output is used. That is onto.",
+      "Using nᵐ instead of n(n − 1)…(n − m + 1).",
+      "Calling x² one-one without restricting the domain."
+    ]
+  },
+  {
+    "subTopicId": "onto",
+    "level": 8,
+    "title": "Onto functions and bijections",
+    "intro": "An onto function uses every element of its co-domain at least once: like assigning tasks so that every worker gets at least one. Counting onto functions needs a clever trick called inclusion-exclusion, the same idea as the three-set Venn formula. Today we learn to test onto-ness and to count onto functions and bijections.",
+    "sections": [
+      {
+        "heading": "Onto means range = co-domain",
+        "body": [
+          "f : A → B is onto (surjective) if every element of B is the image of at least one element of A. In other words, range = co-domain.",
+          "In an arrow diagram, every element of B receives at least one arrow.",
+          "A function that is both one-one and onto is called a bijection. Only then is there an inverse function."
+        ],
+        "diagram": {
+          "type": "mapping",
+          "from": {
+            "label": "A",
+            "items": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          },
+          "to": {
+            "label": "B",
+            "items": [
+              "a",
+              "b",
+              "c"
+            ]
+          },
+          "arrows": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "caption": "An onto function: a, b and c all receive at least one arrow. It is not one-one, since a gets two."
+        }
+      },
+      {
+        "heading": "Counting onto functions",
+        "body": [
+          "Start with all functions, nᵐ, and remove those that miss some output. Missing a chosen output leaves (n − 1)ᵐ functions, and there are n outputs to miss.",
+          "But functions missing two outputs were removed twice, so add them back, and so on. For n = 3: 3ᵐ − 3·2ᵐ + 3·1ᵐ.",
+          "For n = 2: 2ᵐ − 2 (remove the two constant functions). From an n-set onto an n-set: n!, and these are exactly the bijections."
+        ],
+        "diagram": {
+          "type": "table",
+          "head": [
+            "outputs",
+            "onto functions from an m-set"
+          ],
+          "rows": [
+            [
+              "2",
+              "2ᵐ − 2"
+            ],
+            [
+              "3",
+              "3ᵐ − 3·2ᵐ + 3"
+            ],
+            [
+              "n = m",
+              "n!"
+            ]
+          ],
+          "caption": "Onto-function counts from inclusion-exclusion."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "title": "Onto a 3-set",
+        "problem": "How many onto functions are there from a 5-element set onto a 3-element set?",
+        "steps": [
+          "All functions: 3⁵ = 243.",
+          "Missing one chosen output: 3 × 2⁵ = 96. Missing two chosen outputs: 3 × 1⁵ = 3.",
+          "Onto: 243 − 96 + 3 = 150."
+        ],
+        "answer": "150 onto functions.",
+        "check": {
+          "kind": "surjections",
+          "m": 5,
+          "n": 3,
+          "expect": 150
+        }
+      },
+      {
+        "title": "Onto a 2-set",
+        "problem": "How many onto functions are there from {1, 2, 3, 4} to {a, b}?",
+        "steps": [
+          "All functions: 2⁴ = 16.",
+          "Not onto: the two constant functions (all to a, all to b).",
+          "16 − 2 = 14."
+        ],
+        "answer": "14 onto functions.",
+        "check": {
+          "kind": "surjections",
+          "m": 4,
+          "n": 2,
+          "expect": 14
+        }
+      },
+      {
+        "title": "Bijections",
+        "problem": "How many bijections are there from a 4-element set to itself?",
+        "steps": [
+          "A bijection is one-one and onto. From a 4-set to a 4-set, one-one already forces onto.",
+          "4 × 3 × 2 × 1 = 4!.",
+          "= 24."
+        ],
+        "answer": "24 bijections.",
+        "check": {
+          "kind": "surjections",
+          "m": 4,
+          "n": 4,
+          "expect": 24
+        }
+      }
+    ],
+    "keyNotes": [
+      "Onto: range = co-domain; every output gets an arrow.",
+      "Bijection = one-one and onto; only bijections have inverses.",
+      "Onto a 2-set: 2ᵐ − 2. Onto a 3-set: 3ᵐ − 3·2ᵐ + 3.",
+      "n-set to n-set: one-one ⇔ onto, and there are n! bijections.",
+      "If m < n, there are no onto functions."
+    ],
+    "applications": [
+      {
+        "title": "Duty rosters",
+        "text": "Assigning 5 night shifts to 3 nurses so each nurse gets at least one shift: 150 ways, an onto-function count."
+      },
+      {
+        "title": "Shuffling cards",
+        "text": "Every shuffle of a deck is a bijection from positions to cards: 52! possible orders."
+      }
+    ],
+    "mistakes": [
+      "Forgetting to add back the functions that miss two outputs.",
+      "Thinking onto means one-one.",
+      "Using onto counts when m < n; the answer is 0."
+    ]
+  },
+  {
+    "subTopicId": "onto",
+    "level": 9,
+    "title": "Special functions at JEE Advanced depth",
+    "intro": "JEE Advanced asks about functions with extra conditions: f(i) ≠ i for every i, f(f(x)) = x, or increasing functions. Each condition is a new counting puzzle, but the same tools solve them: fix what is forced, use cases, and use inclusion-exclusion. Today we meet derangements, involutions and monotonic functions.",
+    "sections": [
+      {
+        "heading": "Derangements: f(i) ≠ i",
+        "body": [
+          "A derangement is a bijection of {1, …, n} that moves every element: f(i) ≠ i for all i.",
+          "By inclusion-exclusion, Dₙ = n!(1 − 1/1! + 1/2! − … + (−1)ⁿ/n!).",
+          "Values: D₁ = 0, D₂ = 1, D₃ = 2, D₄ = 9, D₅ = 44. A quick recursion: Dₙ = (n − 1)(Dₙ₋₁ + Dₙ₋₂)."
+        ]
+      },
+      {
+        "heading": "Involutions: f(f(x)) = x",
+        "body": [
+          "If f(f(x)) = x, applying f twice brings you back. Each element is either fixed (f(x) = x) or swapped with a partner.",
+          "So an involution is a set of disjoint swaps. Count by the number of swaps: on 4 elements, 0 swaps: 1; 1 swap: C(4, 2) = 6; 2 swaps: 3. Total 10."
+        ],
+        "diagram": {
+          "type": "arrow",
+          "nodes": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "caption": "An involution on {1, 2, 3, 4}: 1 and 2 swap, 3 and 4 stay fixed. Applying it twice returns every element."
+        }
+      },
+      {
+        "heading": "Increasing functions",
+        "body": [
+          "A strictly increasing function from {1, …, m} to {1, …, n} is fixed by choosing its m values, which must be different, then listing them in order: C(n, m).",
+          "A non-decreasing function allows repeats: C(n + m − 1, m)."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Derangements of 4",
+        "problem": "Four students put their bags in a pile and each picks one at random. In how many ways can nobody get their own bag?",
+        "steps": [
+          "We need bijections f of {1, 2, 3, 4} with f(i) ≠ i.",
+          "D₄ = 4!(1 − 1 + 1/2 − 1/6 + 1/24) = 24 × 9/24.",
+          "= 9."
+        ],
+        "answer": "9 ways.",
+        "check": {
+          "kind": "compute",
+          "expr": "(() => { let c = 0; const go = (i, used) => { if (i === 4) { c++; return; } for (let v = 0; v < 4; v++) if (!used.has(v) && v !== i) { used.add(v); go(i + 1, used); used.delete(v); } }; go(0, new Set()); return c; })()",
+          "expect": 9
+        }
+      },
+      {
+        "title": "Involutions",
+        "problem": "How many functions f : {1, 2, 3, 4} → {1, 2, 3, 4} satisfy f(f(x)) = x for all x?",
+        "steps": [
+          "Such an f is made of fixed points and disjoint swaps.",
+          "No swaps: 1. One swap: C(4, 2) = 6. Two swaps: {12}{34}, {13}{24}, {14}{23}, so 3.",
+          "Total: 1 + 6 + 3 = 10."
+        ],
+        "answer": "10 functions.",
+        "check": {
+          "kind": "compute",
+          "expr": "(() => { let c = 0; for (let code = 0; code < 256; code++) { const f = [0,1,2,3].map(i => (code >> (2 * i)) & 3); if (f.every((v, i) => f[v] === i)) c++; } return c; })()",
+          "expect": 10
+        }
+      },
+      {
+        "title": "Strictly increasing",
+        "problem": "How many strictly increasing functions are there from {1, 2, 3} to {1, 2, 3, 4, 5, 6}?",
+        "steps": [
+          "Choose the 3 different output values: C(6, 3) = 20 ways.",
+          "Arrange them in increasing order: only 1 way.",
+          "So there are 20 functions."
+        ],
+        "answer": "20 functions.",
+        "check": {
+          "kind": "compute",
+          "expr": "(() => { let c = 0; for (let a = 1; a <= 6; a++) for (let b = a + 1; b <= 6; b++) for (let d = b + 1; d <= 6; d++) c++; return c; })()",
+          "expect": 20
+        }
+      }
+    ],
+    "keyNotes": [
+      "Derangements: D₁ to D₅ = 0, 1, 2, 9, 44; Dₙ = (n − 1)(Dₙ₋₁ + Dₙ₋₂).",
+      "f(f(x)) = x: fixed points plus disjoint swaps.",
+      "Strictly increasing m-set → n-set: C(n, m).",
+      "Non-decreasing: C(n + m − 1, m).",
+      "Fix the structure first, then count the choices."
+    ],
+    "applications": [
+      {
+        "title": "Secret Santa",
+        "text": "A draw where nobody picks their own name is a derangement; with 5 people there are 44 valid draws."
+      },
+      {
+        "title": "Rankings",
+        "text": "Choosing the top-3 scores in increasing order from a list is a strictly increasing function, counted by C(n, 3)."
+      }
+    ],
+    "mistakes": [
+      "Using n! − 1 for derangements.",
+      "Forgetting the identity function in involution counts.",
+      "Using permutations P(n, m) for increasing functions instead of C(n, m)."
+    ]
+  }
+]
