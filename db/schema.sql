@@ -11,6 +11,7 @@ create table curriculum_pack (
   subject       text not null,                 -- 'Mathematics'
   unit          text not null,                 -- 'Sets, Relations and Functions'
   syllabus_refs text[] not null default '{}',
+  class_start_level jsonb not null default '{}',   -- prior level by school class, e.g. {"Class 6": 1}
   published_at  timestamptz
 );
 
@@ -180,7 +181,8 @@ create table swot_snapshot (
   rows        jsonb not null,                   -- [{subTopicId, theta, mastery, weight, quadrant, why}]
   flags       jsonb not null,                   -- [{kind, text}]
   student_review jsonb,                         -- self-rating and "already covered" per sub-topic
-  locked_at   timestamptz
+  locked_at   timestamptz,
+  created_at  timestamptz not null default now()
 );
 
 create table study_plan (
@@ -229,3 +231,22 @@ create table report (
   sent_whatsapp_at timestamptz,
   created_at  timestamptz not null default now()
 );
+
+-- ---------- login (week 3) ----------
+-- One-time login codes. Only a hash is stored. Codes expire and allow a few attempts.
+create table otp_code (
+  id          bigserial primary key,
+  phone       text not null,
+  code_hash   text not null,
+  expires_at  timestamptz not null,
+  attempts    smallint not null default 0,
+  used_at     timestamptz,
+  created_at  timestamptz not null default now()
+);
+create index otp_phone on otp_code (phone, created_at desc);
+
+alter table student_profile
+  add column parent_name text,
+  add column consent_by  text check (consent_by in ('self_adult', 'parent')),
+  add column consent_at  timestamptz,
+  add column pack_id     text references curriculum_pack(id);

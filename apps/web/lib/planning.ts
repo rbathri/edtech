@@ -1,0 +1,38 @@
+import { buildPlan, effectiveTheta, examOf, subsForExam, type Plan, type SwotRow } from '@edtech/engine';
+import type { Db } from './db';
+import { loadPack } from './curriculum';
+import { getStudent } from './students';
+import { latestSwot, type Review } from './assessment';
+
+/** The student agrees (or not) with each SWOT row, then the SWOT is locked and the first plan is built from it. */
+export async function lockSwotAndPlan(q: Db, userId: string, review: Record<string, Review>, start = new Date().toISOString().slice(0, 10)): Promise<string> {
+  const sw = await latestSwot(q, userId);
+  if (!sw) throw new Error('no SWOT yet');
+  const clean = Object.fromEntries(Object.entries(review).filter(([k]) => sw.rows.some(r => r.subTopicId === k)).map(([k, v]) => [k, {
+    agree: !!v.agree, rating: v.agree ? undefined : Math.max(1, Math.min(5, Math.round(Number(v.rating) || 3))), covered: !!v.covered,
+  }]));
+  await q.query(`update swot_snapshot set student_review = $2, locked_at = coalesce(locked_at, now()) where id = $1`, [sw.id, JSON.stringify(clean)]);
+  return buildAndStorePlan(q, userId, sw.id, sw.rows, clean, start);
+}
+
+export async function buildAndStorePlan(q: Db, userId: string, swotId: string, rows: SwotRow[], review: Record<string, Review>, start: string): Promise<string> {
+  const student = await getStudent(q, userId);
+  if (!student) throw new Error('profile missing');
+  const { pack } = await loadPack(q, student.packId);
+  const exam = examOf(pack, student.examId), subs = subsForExam(pack, student.examId);
+  const base = Object.fromEntries(rows.map(r => [r.subTopicId, +effectiveTheta(r.theta, exam.targetLevel, review[r.subTopicId]?.rating).toFixed(2)]));
+  const plan = buildPlan(subs, exam, {
+    className: student.className, examId: student.examId, examDate: student.examDate,
+    weekdayHours: student.weekdayHours, weekendHours: student.weekendHours,
+    review: Object.fromEntries(Object.entries(review).map(([k, v]) => [k, { rating: v.rating, covered: v.covered }])),
+  }, base, rows, start, pack.levels);
+  await q.query(`update study_plan set active = false where student_id = $1 and active`, [userId]);
+  const r = await q.query<{ id: string }>(`insert into study_plan (student_id, swot_id, start_date, base_theta, plan) values ($1, $2, $3, $4, $5) returning id`,
+    [userId, swotId, start, JSON.stringify(base), JSON.stringify(plan)]);
+  return r.rows[0].id;
+}
+
+export async function activePlan(q: Db, userId: string): Promise<{ id: string; start: string; plan: Plan } | null> {
+  const r = await q.query(`select id, to_char(start_date, 'YYYY-MM-DD') as start, plan from study_plan where student_id = $1 and active order by created_at desc limit 1`, [userId]);
+  return r.rows[0] ? { id: r.rows[0].id, start: r.rows[0].start, plan: r.rows[0].plan } : null;
+}

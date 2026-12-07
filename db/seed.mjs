@@ -18,7 +18,7 @@ const out = ['begin;'];
 out.push(`delete from item where sub_topic_id in (select id from sub_topic where pack_id = ${q(pack.id)});`);
 out.push(`delete from exam_weight where sub_topic_id in (select id from sub_topic where pack_id = ${q(pack.id)});`);
 out.push(`delete from curriculum_pack where id = ${q(pack.id)};`);
-out.push(`insert into curriculum_pack (id, version, subject, unit, syllabus_refs, published_at) values (${q(pack.id)}, ${q(pack.version)}, ${q(pack.subject)}, ${q(pack.unit)}, ${arr(pack.syllabusRefs ?? [])}, now());`);
+out.push(`insert into curriculum_pack (id, version, subject, unit, syllabus_refs, class_start_level, published_at) values (${q(pack.id)}, ${q(pack.version)}, ${q(pack.subject)}, ${q(pack.unit)}, ${arr(pack.syllabusRefs ?? [])}, ${j(pack.classStartLevel ?? {})}, now());`);
 for (const l of pack.levels) out.push(`insert into level (pack_id, level, label, short, hours_factor) values (${q(pack.id)}, ${l.level}, ${q(l.label)}, ${q(l.short)}, ${l.hoursFactor ?? 1});`);
 for (const s of pack.subTopics) out.push(`insert into sub_topic (id, pack_id, name, min_level, max_level, hours_per_level) values (${q(sid(s.id))}, ${q(pack.id)}, ${q(s.name)}, ${s.minLevel}, ${s.maxLevel ?? 'null'}, ${s.hoursPerLevel});`);
 for (const s of pack.subTopics) for (const p of s.prerequisites) out.push(`insert into prerequisite (sub_topic_id, requires_id) values (${q(sid(s.id))}, ${q(sid(p))});`);
