@@ -25,9 +25,12 @@ jobs:
           node-version: 22
       - name: Check every question (structure, re-solve answers, duplicates)
         run: node content/tools/check-bank.mjs content/packs/maths-srf
+      - name: Install
+        run: npm ci
       - name: Engine tests
-        working-directory: packages/engine
-        run: npm install && npm test
+        run: npm test -w @edtech/engine
+      - name: Build engine
+        run: npm run build -w @edtech/engine
       - name: Load schema and curriculum pack into Postgres
         run: |
           psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -q -f db/schema.sql
@@ -35,3 +38,11 @@ jobs:
           psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -q -f /tmp/seed.sql
           psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -q -f /tmp/seed.sql   # re-run must be safe
           psql "$DATABASE_URL" -c "select count(*) as questions from item"
+      - name: Web app tests (login codes, onboarding, diagnostic, SWOT, plan)
+        run: npm test -w @edtech/web
+      - name: Type-check and build the web app
+        env:
+          SESSION_SECRET: ci-only-secret-at-least-32-characters-long
+        run: |
+          npm run typecheck -w @edtech/web
+          npm run build -w @edtech/web

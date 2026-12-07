@@ -2,3 +2,8 @@ node_modules/
 dist/
 dist-test/
 .env*
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.env.local
+!.env.example

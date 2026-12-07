@@ -26,23 +26,33 @@ curriculum pack and questions, never changing engine code. Models decide the num
 | `db/schema.sql` | Postgres schema: curriculum graph, notes, question bank with review, users and parents, responses, ability, SWOT, plan, gates, reports |
 | `db/seed.mjs` | Turns a pack into SQL. Safe to re-run |
 | `packages/engine/` | The engine: curriculum, ability (3PL IRT), adaptive test, SWOT, planner, reports. 8 tests |
-| `.github/workflows/ci.yml` | CI: question checks, engine tests, database load on Postgres 16 |
+| `apps/web/` | Next.js student app: phone login with one-time code, onboarding with parent consent, adaptive diagnostic, SWOT with student review, study plan. Server code in `apps/web/lib`, tests in `apps/web/test` |
+| `.github/workflows/ci.yml` | CI: question checks, engine tests, database load on Postgres 16, web app tests, type check and build |
 
 ## Run it
 
 ```bash
-npm run check:questions             # 386 questions, all checks
-cd packages/engine && npm install && npm test   # 8 tests
-node db/seed.mjs content/packs/maths-srf > seed.sql
-psql "$DATABASE_URL" -f db/schema.sql -f seed.sql
+npm install
+npm test                                  # questions, engine, web app (web DB tests need DATABASE_URL)
+psql "$DATABASE_URL" -f db/schema.sql
+npm run db:seed --silent > seed.sql && psql "$DATABASE_URL" -f seed.sql
+cp apps/web/.env.example apps/web/.env.local   # fill in DATABASE_URL and SESSION_SECRET
+npm run dev                               # http://localhost:3000
 ```
 
 Needs Node 20 or later and Postgres 14 or later.
 
+Until an SMS provider is set up, the login code is shown on the screen. That happens in development, or in production when `ALLOW_DEV_OTP=1` (pilot only).
+
+## Deploy (Vercel + Supabase)
+
+1. Supabase: run `db/schema.sql` and the seed SQL on the database. Use the pooled connection string (port 6543) as `DATABASE_URL`.
+2. Vercel: import this repo, set Root Directory to `apps/web` (framework Next.js), and add the env vars from `apps/web/.env.example`.
+
 ## Still to build (see the Phase 1 plan doc)
 
-- `apps/web`: Next.js student and parent app (port the prototype screens)
-- `apps/api`: TypeScript API (auth by phone OTP, sessions, plan, reports) using `@edtech/engine`
+- `apps/web`: daily practice and notes, level mocks and gates, parent report screen, admin review
+- SMS provider for login codes (DLT registration in India)
 - `workers/intelligence`: Python IRT calibration job once real responses arrive
 - Move the review screen into the app, with student flags feeding it
 - WhatsApp sending for parent reports (WhatsApp Business API)
