@@ -277,3 +277,6 @@ create table step_rating (
 -- Student flags go into item_review with verdict 'student_flag', reviewer = the student, notes = reason.
 alter table item_review add column resolved_at timestamptz;
 create index item_review_open on item_review (item_id) where resolved_at is null;
+
+-- ---------- parent message language (Claude rewrite) ----------
+alter table report add column lang text not null default 'English', add column writer text not null default 'template';  -- 'template' or the model id

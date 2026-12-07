@@ -4,6 +4,8 @@ import { loadPack } from './curriculum';
 import { getStudent } from './students';
 import { activePlan } from './planning';
 import { latestTheta, rungsDone, thetaBefore, todayIST } from './progress';
+import { writeParentMessage, type ParentMessage, type Writer } from './parentMessage';
+import type { ParentLang } from '@edtech/engine';
 
 export const PERIODS = [1, 7, 30, 91] as const;
 const fmtDate = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
@@ -47,12 +49,29 @@ export async function studentReport(q: Db, userId: string, periodDays: number, d
   return { report, text, parentPhone: p?.phone ?? null, parentName: p?.name ?? st.parentName, whatsappOptIn: !!p?.whatsapp_opt_in, levels };
 }
 
-/** Stores the report that was shared, so the team can see what parents received. */
-export async function saveReport(q: Db, userId: string, periodDays: number, date = todayIST()) {
+/**
+ * The parent message for a period in a language, stored in the report table. The same report (same numbers, same day,
+ * same language) is reused, so Claude is asked at most once per change.
+ */
+export async function parentMessageFor(q: Db, userId: string, periodDays: number, lang: ParentLang = 'English', date = todayIST(), writer?: Writer | null) {
   const r = await studentReport(q, userId, periodDays, date);
   if (!r) throw new Error('profile missing');
-  await q.query(`insert into report (student_id, period_days, data, parent_text) values ($1, $2, $3, $4)`, [userId, periodDays, JSON.stringify(r.report), r.text]);
-  return r;
+  const data = JSON.stringify(r.report);
+  const hit = await q.query(
+    `select id, parent_text, lang, writer from report where student_id = $1 and period_days = $2 and lang = $3 and data = $4::jsonb
+       and (created_at at time zone 'Asia/Kolkata')::date = $5 order by created_at desc limit 1`, [userId, periodDays, lang, data, date]);
+  if (hit.rows[0]) return { ...r, reportId: hit.rows[0].id as string, message: { text: hit.rows[0].parent_text as string, lang, writer: hit.rows[0].writer as string } as ParentMessage };
+  const message = lang === 'English' && writer === undefined ? { text: r.text, lang, writer: 'template' } as ParentMessage : await writeParentMessage(r.text, lang, writer);
+  const ins = await q.query<{ id: string }>(`insert into report (student_id, period_days, data, parent_text, lang, writer) values ($1, $2, $3, $4, $5, $6) returning id`,
+    [userId, periodDays, data, message.text, message.lang, message.writer]);
+  return { ...r, reportId: ins.rows[0].id, message };
+}
+
+/** Marks the message as shared and returns it with the WhatsApp link. */
+export async function shareReport(q: Db, userId: string, periodDays: number, lang: ParentLang = 'English', date = todayIST(), writer?: Writer | null) {
+  const r = await parentMessageFor(q, userId, periodDays, lang, date, writer);
+  await q.query(`update report set sent_whatsapp_at = now() where id = $1`, [r.reportId]);
+  return { ...r, link: whatsappLink(r.whatsappOptIn ? r.parentPhone : null, r.message.text) };
 }
 
 /** wa.me link that opens WhatsApp with the message ready to send (no WhatsApp Business account needed). */

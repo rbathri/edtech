@@ -10,7 +10,8 @@ import { nextQuestion, answerQuestion, finishAssessment, type Review } from '@/l
 import { lockSwotAndPlan } from '@/lib/planning';
 import { nextStep } from '@/lib/nav';
 import { startSession, answerInSession, finishSession, sessionView, markLearned, type Purpose } from '@/lib/progress';
-import { saveReport, whatsappLink } from '@/lib/reports';
+import { parentMessageFor, shareReport } from '@/lib/reports';
+import { isParentLang } from '@/lib/parentMessage';
 import { rateSwot, rateStep, flagItem, type FlagReason } from '@/lib/feedback';
 import { isAdmin, reviewItem } from '@/lib/admin';
 import { replan } from '@/lib/planning';
@@ -129,12 +130,20 @@ export async function finishSessionAction(id: string) {
   redirect(`/quiz/${id}`);
 }
 
-/** Saves the report as sent and returns the WhatsApp link; the page copies the text too. */
-export async function shareReportAction(periodDays: number) {
+/** The parent message in a language (Claude-written when the API key is set; the template otherwise). */
+export async function parentMessageAction(periodDays: number, lang: string) {
   const userId = await requireUserId();
   const p = [1, 7, 30, 91].includes(periodDays) ? periodDays : 7;
-  const r = await saveReport(db(), userId, p);
-  return { text: r.text, link: whatsappLink(r.whatsappOptIn ? r.parentPhone : null, r.text) };
+  const r = await parentMessageFor(db(), userId, p, isParentLang(lang) ? lang : 'English');
+  return r.message;
+}
+
+/** Marks the report as shared and returns the WhatsApp link; the page copies the text too. */
+export async function shareReportAction(periodDays: number, lang = 'English') {
+  const userId = await requireUserId();
+  const p = [1, 7, 30, 91].includes(periodDays) ? periodDays : 7;
+  const r = await shareReport(db(), userId, p, isParentLang(lang) ? lang : 'English');
+  return { text: r.message.text, link: r.link };
 }
 
 // ---------- pilot feedback, replanning, team view (week 8) ----------

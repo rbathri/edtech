@@ -7,7 +7,7 @@ import { saveProfile } from '../lib/students';
 import { nextQuestion, answerQuestion, finishAssessment, latestSwot } from '../lib/assessment';
 import { lockSwotAndPlan } from '../lib/planning';
 import { today, markLearned, startSession, sessionView, answerInSession, finishSession, sessionResult, gatesPassed, rungsDone, todayIST } from '../lib/progress';
-import { studentReport, saveReport, whatsappLink } from '../lib/reports';
+import { studentReport, shareReport, whatsappLink } from '../lib/reports';
 
 const skip = !process.env.DATABASE_URL && 'DATABASE_URL not set';
 after(async () => { if (!skip) await closeDb(); });
@@ -119,7 +119,9 @@ test('report: study time, tests, parent message and WhatsApp link', { skip }, as
   const link = whatsappLink(r.parentPhone, r.text);
   assert.ok(link.startsWith(`https://wa.me/91`));
   assert.equal(decodeURIComponent(link.split('?text=')[1]), r.text);
-  await saveReport(db(), userId, 7);
-  const saved = await db().query(`select parent_text from report where student_id = $1`, [userId]);
+  await shareReport(db(), userId, 7);
+  const saved = await db().query(`select parent_text, sent_whatsapp_at, writer from report where student_id = $1`, [userId]);
   assert.equal(saved.rows[0].parent_text, r.text);
+  assert.equal(saved.rows[0].writer, 'template');
+  assert.ok(saved.rows[0].sent_whatsapp_at);
 });
