@@ -1,5 +1,5 @@
 import {
-  abilityBySubTopic, behaviourFlags, examOf, nextDiagnosticItem, subsForExam, swot,
+  abilityBySubTopic, behaviourFlags, examOf, expectedDiagnosticLength, nextDiagnosticItem, subsForExam, swot,
   type Confidence, type Response, type SwotRow,
 } from '@edtech/engine';
 import type { Db } from './db';
@@ -43,7 +43,7 @@ export async function nextQuestion(q: Db, userId: string): Promise<{ question: P
   const sessionId = await openSession(q, userId);
   const responses = await sessionResponses(q, sessionId);
   const item = nextDiagnosticItem(c.items, c.subs, responses, c.prior, c.exam.targetLevel);
-  const progress = { answered: responses.length, expected: Math.max(responses.length + (item ? 1 : 0), c.subs.length * 4) };
+  const progress = { answered: responses.length, expected: Math.max(responses.length + (item ? 1 : 0), expectedDiagnosticLength(c.subs.length)) };
   if (!item) return { question: null, progress };
   const sub = c.subs.find(s => s.id === item.subTopicId)!;
   return { question: { itemId: item.id, subTopic: sub.name, level: Math.round(item.b), stem: item.stem, options: item.options }, progress };

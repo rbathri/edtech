@@ -2,14 +2,14 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import {
-  validatePack, subsForExam, examOf, estimateAbility, nextDiagnosticItem, swot, buildPlan, gatePassed, onlyKnownNumbers,
+  validatePack, subsForExam, examOf, estimateAbility, nextDiagnosticItem, expectedDiagnosticLength, DEFAULT_CAT, swot, buildPlan, gatePassed, onlyKnownNumbers,
   type CurriculumPack, type Item, type Response,
 } from '../src/index.js';
 
 // runs from dist-test/test/, four levels below code/
 const root = new URL('../../../../content/packs/maths-srf/', import.meta.url);
 const pack: CurriculumPack = JSON.parse(readFileSync(new URL('pack.json', root), 'utf8'));
-const bank: Item[] = ['questions.sample.json', 'questions.foundation.json'].flatMap(f => JSON.parse(readFileSync(new URL(f, root), 'utf8')));
+const bank: Item[] = ['questions.sample.json', 'questions.foundation.json', 'questions.upper.json', 'questions.class9.json'].flatMap(f => JSON.parse(readFileSync(new URL(f, root), 'utf8')));
 
 const resp = (subTopicId: string, b: number, correct: boolean): Response =>
   ({ itemId: `${subTopicId}-${b}-${Math.random()}`, subTopicId, a: 1.7, b, c: 0.25, correct, confidence: 'sure', seconds: 60, source: 'diagnostic' });
@@ -129,4 +129,26 @@ test('parent message guard: only numbers from the template, Indian digits includ
   assert.equal(sameNumbersOnly('आशा ने योजना का ८५% पढ़ा।', src), true);
   assert.equal(sameNumbersOnly('आशा ने योजना का ९०% पढ़ा।', src), false);
   assert.match(parentRewritePrompt(src, 'Hindi').system, /Write in Hindi/);
+});
+
+test('diagnostic stops at 30 questions and covers every sub-topic at least twice', () => {
+  for (const examId of pack.exams.map(e => e.id)) {
+    const exam = examOf(pack, examId);
+    const subs = subsForExam(pack, examId);
+    for (const pattern of [() => true, () => false, () => Math.random() < 0.5]) {
+      const responses: Response[] = [];
+      for (let i = 0; i < 100; i++) {
+        const it = nextDiagnosticItem(bank, subs, responses, 5, exam.targetLevel);
+        if (!it) break;
+        responses.push({ itemId: it.id, subTopicId: it.subTopicId, a: it.a, b: it.b, c: it.c, correct: pattern(), confidence: 'sure', seconds: 60, source: 'diagnostic' });
+      }
+      assert.ok(responses.length <= DEFAULT_CAT.maxTotal, `${examId}: ${responses.length} questions`);
+      assert.ok(expectedDiagnosticLength(subs.length) <= DEFAULT_CAT.maxTotal);
+      for (const s of subs) {
+        const n = responses.filter(r => r.subTopicId === s.id).length;
+        const avail = bank.filter(i => i.subTopicId === s.id && i.status === 'approved').length;
+        assert.ok(n >= Math.min(2, avail), `${examId}/${s.id}: only ${n} questions`);
+      }
+    }
+  }
 });

@@ -1,8 +1,18 @@
 import { estimateAbility, information } from './ability.js';
 import type { Item, Response, SubTopic } from './types.js';
 
-export interface CatConfig { maxItemsPerSub: number; minItemsPerSub: number; stopSd: number; maxLevel: number }
-export const DEFAULT_CAT: CatConfig = { maxItemsPerSub: 6, minItemsPerSub: 3, stopSd: 0.45, maxLevel: 9 };
+export interface CatConfig { maxItemsPerSub: number; minItemsPerSub: number; stopSd: number; maxLevel: number; minTotal: number; maxTotal: number }
+/**
+ * Diagnostic length: at least 2 questions per sub-topic, at most 4, at least 10 in all (for exams with few
+ * sub-topics) and never more than 30 in all.
+ * Step tests and practice refine the estimate later, so the diagnostic only needs a rough start point.
+ */
+export const DEFAULT_CAT: CatConfig = { maxItemsPerSub: 4, minItemsPerSub: 2, stopSd: 0.6, maxLevel: 9, minTotal: 10, maxTotal: 30 };
+
+/** Roughly how many questions the diagnostic will ask, for the progress bar. */
+export function expectedDiagnosticLength(subCount: number, cfg = DEFAULT_CAT): number {
+  return Math.min(cfg.maxTotal, Math.max(cfg.minTotal, subCount * Math.ceil((cfg.minItemsPerSub + cfg.maxItemsPerSub) / 2)));
+}
 
 /**
  * Adaptive diagnostic: choose the next item.
@@ -12,12 +22,13 @@ export const DEFAULT_CAT: CatConfig = { maxItemsPerSub: 6, minItemsPerSub: 3, st
 export function nextDiagnosticItem(
   bank: Item[], subs: SubTopic[], responses: Response[], priorMean: number, targetLevel: number, cfg = DEFAULT_CAT,
 ): Item | null {
+  if (responses.length >= cfg.maxTotal) return null;
   const seen = new Set(responses.map(r => r.itemId));
   const open = subs
     .map(s => {
       const rs = responses.filter(r => r.subTopicId === s.id);
       const ab = estimateAbility(rs, priorMean);
-      const needs = rs.length < cfg.minItemsPerSub || (rs.length < cfg.maxItemsPerSub && ab.sd > cfg.stopSd);
+      const needs = rs.length < cfg.minItemsPerSub || (rs.length < cfg.maxItemsPerSub && (ab.sd > cfg.stopSd || responses.length < cfg.minTotal));
       return { s, n: rs.length, ab, needs };
     })
     .filter(x => x.needs)
