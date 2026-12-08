@@ -1,0 +1,140 @@
+# Source: https://questions.examside.com/past-years/jee/jee-main/physics/capacitor (read 2026-12-08). Facts only; summaries are ours.
+# gap: before 2019-01-10 (older questions; source page cut off at 120,000 characters)
+2026-04-08	evening	num	Resistive dielectric resistivity
+2026-04-08	evening	num	Steady-state stored charge
+2026-01-23	morning	num	Three-slab dielectric capacitance
+2026-01-22	evening	num	Charge sharing capacitors
+2025-04-08	evening	num	Dielectric slabs parallel capacitance
+2025-04-07	evening	num	Induced charge dielectric constant
+2025-04-04	morning	num	Four-capacitor equivalent capacitance
+2025-01-29	evening	num	Plate separation charging rate
+2025-01-23	evening	num	Steady-state circuit charge
+2024-04-06	evening	num	Force with dielectric
+2024-04-05	morning	num	Discharge through wire
+2024-04-05	morning	num	Series versus parallel energy
+2024-04-04	evening	num	Energy change dielectric
+2024-02-01	evening	num	Circuit stored charge
+2024-01-31	morning	num	Dielectric sheet constant
+2024-01-30	morning	num	Energy loss connection
+2024-01-29	evening	num	Charge after wire
+2024-01-29	morning	num	Square loop capacitor energy
+2024-01-27	morning	num	Accumulated circuit charge
+2023-04-15	morning	num	Combination total charge
+2023-04-13	evening	num	Circuit stored energy
+2023-04-11	evening	num	Circuit capacitor charge
+2023-04-08	evening	num	Energy lost charged capacitor
+2023-04-06	evening	num	Two-capacitor equivalent capacitance
+2023-04-06	morning	num	Dielectric thickness capacitance
+2023-01-31	evening	num	Steady-state voltage
+2023-01-31	evening	num	Common potential capacitors
+2023-01-30	morning	num	Energy loss sharing
+2023-01-25	evening	num	Capacitance with slab
+2023-01-24	evening	num	Capacitance after medium
+2022-07-30	evening	num	Four-capacitor air equivalent
+2022-07-27	evening	num	Steady-state capacitor charge
+2022-07-27	evening	num	Electrostatic energy slab
+2022-07-26	morning	num	Composite capacitor foil voltage
+2022-07-25	evening	num	Final potential difference
+2022-06-28	evening	num	Equilibrium charge capacitor
+2022-06-27	evening	num	Stair-shaped capacitance
+2022-06-27	morning	num	Energy loss identical capacitors
+2022-06-25	morning	num	Equivalent capacitance points
+2021-08-31	evening	num	Energy change dielectric
+2021-08-31	morning	num	Upper plate charge
+2021-03-18	morning	num	Discharge current resistor
+2021-03-18	morning	num	Partial dielectric capacitance
+2021-03-17	evening	num	Charge redistribution equilibrium
+2021-03-17	morning	num	Oscillating dielectric energy
+2021-03-17	morning	num	Four-plate equivalent capacitance
+2021-03-16	evening	num	Dielectric capacitance setup
+2020-09-02	evening	num	Capacitor potential difference
+2020-09-02	morning	num	Energy change redistribution
+2020-01-07	evening	num	Energy lost parallel
+2026-04-06	evening	mcq	Sphere energy change
+2026-04-05	evening	mcq	Steady-state potential difference
+2026-04-04	evening	mcq	Terminal capacitance circuit
+2026-04-04	morning	mcq	Energy rate separation
+2026-04-02	morning	mcq	Half-filled capacitance increase
+2026-01-28	evening	mcq	Capacitor statements correctness
+2026-01-24	evening	mcq	Three-dielectric arrangement
+2026-01-23	evening	mcq	Mica sheet charge
+2026-01-21	morning	mcq	Sheet insertion capacitance
+2025-04-04	evening	mcq	Three-capacitor effective value
+2025-04-03	evening	mcq	Second capacitor capacitance
+2025-04-03	morning	mcq	Half-filled dielectric ratio
+2025-01-29	evening	mcq	Charge redistribution equilibrium
+2025-01-28	evening	mcq	Energy density
+2025-01-28	morning	mcq	Energy comparison graph
+2025-01-24	morning	mcq	Stored energy expression
+2025-01-24	morning	mcq	Capacitance increase factor
+2025-01-23	morning	mcq	Circuit instant statements
+2025-01-22	morning	mcq	Extra charge dielectric
+2024-04-09	morning	mcq	Stair-plate capacitance
+2024-04-08	evening	mcq	Dielectric slab plate motion
+2024-02-01	evening	mcq	Galvanometer charge ratio
+2024-02-01	morning	mcq	Energy decrease connection
+2023-04-13	evening	mcq	Network steady-state charge
+2023-04-11	morning	mcq	Parallel energy ratio
+2023-04-10	evening	mcq	Metal sheet capacitance ratio
+2023-04-10	morning	mcq	Combination equivalent capacitance
+2023-04-08	morning	mcq	Galvanometer potential ratio
+2023-02-01	evening	mcq	Assertion about spheres
+2023-01-25	morning	mcq	Capacitance with dielectric
+2022-07-29	evening	mcq	Plate potential difference
+2022-07-28	evening	mcq	Slab insertion capacitance
+2022-07-28	morning	mcq	Series dielectric capacitance
+2022-07-26	evening	mcq	Dielectric energy ratio
+2022-07-26	morning	mcq	Parallel system charge
+2022-07-25	evening	mcq	Sphere radii ratio
+2022-07-25	morning	mcq	Charging graph
+2022-06-30	morning	mcq	Half-filled dielectric capacitance
+2022-06-29	evening	mcq	Discharge time ratio
+2022-06-29	morning	mcq	Energy after slab change
+2022-06-27	morning	mcq	Force after plate removal
+2022-06-26	evening	mcq	Charge on 15 uF
+2022-06-26	evening	mcq	Partial dielectric capacitance
+2022-06-26	morning	mcq	Charge transfer capacitor C2
+2022-06-25	evening	mcq	Metal sheet capacitance ratio
+2022-06-24	evening	mcq	Original charge from energy
+2022-06-24	morning	mcq	Dielectric constant breakdown
+2021-09-01	evening	num	Capacitor charging resistor
+2021-08-27	evening	mcq	Capacitor charge ratio
+2021-08-27	morning	num	Charge on 4F
+2021-08-26	evening	mcq	Dielectric slabs capacitance
+2021-08-26	morning	num	Leakage current capacitor
+2021-07-27	evening	mcq	Pendulum deflection field
+2021-07-27	morning	num	RC charging time
+2021-07-27	morning	mcq	Compound dielectric capacitance
+2021-07-27	morning	mcq	Parallel capacitors potential
+2021-07-25	evening	mcq	Bound charge dielectric
+2021-07-25	morning	mcq	Varying permittivity capacitance
+2021-03-16	morning	mcq	Dielectric capacitance change
+2021-02-26	morning	num	Capacitor ratio combinations
+2021-02-24	morning	mcq	Equal capacitors ratio
+2020-09-06	morning	mcq	RC output waveform
+2020-09-05	evening	mcq	Dielectric slab energy
+2020-09-05	evening	num	Charge on 5F
+2020-09-05	morning	mcq	Capacitors final energy
+2020-09-04	evening	mcq	Energy loss sharing
+2020-09-03	morning	num	Total charge circuit
+2020-09-02	evening	num	Second capacitor capacitance
+2020-01-09	evening	mcq	Identical capacitors circuits
+2020-01-08	evening	mcq	Wedge plates capacitance
+2020-01-08	morning	mcq	Parallel series capacitance
+2020-01-07	morning	mcq	Varying dielectric capacitance
+2019-04-12	evening	mcq	Charge on 4F
+2019-04-12	morning	mcq	Dielectric energy ratio
+2019-04-10	evening	mcq	Pendulum time period
+2019-04-10	morning	mcq	Charge-voltage graph capacitances
+2019-04-09	evening	mcq	Parallel capacitors voltage
+2019-04-09	morning	mcq	Charge on capacitor
+2019-04-09	morning	mcq	Work done separating plates
+2019-04-08	evening	mcq	Plate charges potential
+2019-04-08	morning	mcq	Dielectric constant calc
+2019-01-12	evening	mcq	Charge on plates
+2019-01-12	evening	mcq	Circuit capacitance value
+2019-01-12	evening	mcq	Current at t=4s
+2019-01-12	morning	mcq	Energy dissipated switch
+2019-01-11	evening	mcq	Seven capacitors configuration
+2019-01-11	morning	mcq	Charge on plate
+2019-01-10	evening	mcq	Work done dielectric slab
