@@ -1,0 +1,50 @@
+# Source: official JEE Advanced 2022 Paper 2, https://jeeadv.ac.in/past_qps/2022_2_English.pdf (read 2026-12-08). Facts only; topics are ours.
+# gap: Mathematics Q9, Physics Q1-3 and Q9, Chemistry Q9 not read from the PDF text
+Mathematics	1	int	m-trig	Trig identity-based integer value
+Mathematics	2	int	m-diffeq	Separable differential equation solution
+Mathematics	3	int	m-integrals	Floor of definite integrals
+Mathematics	4	int	m-complex-quad	Log equation product of roots
+Mathematics	5	int	m-limits	Limit with series expansion
+Mathematics	6	int	m-matrices	Matrix power singularity condition
+Mathematics	7	int	m-coord	Hyperbola foci and tangent geometry
+Mathematics	8	int	m-integrals	Area under piecewise curves
+Mathematics	10	multi	m-sequences	Infinite series and function extrema
+Mathematics	11	multi	m-complex-quad	Complex modulus with integer conditions
+Mathematics	12	multi	m-coord	Circles tangent around central circle
+Mathematics	13	multi	m-vectors	Vector dot product conditions
+Mathematics	14	multi	m-diffeq	Linear ODE behaviour properties
+Mathematics	15	single	m-pnc	Box selection combinatorics count
+Mathematics	16	single	m-matrices	Large matrix power identification
+Mathematics	17	single	m-stats-prob	Conditional probability across boxes
+Mathematics	18	single	m-sequences	Limit of summed sequence terms
+Physics	4	int	p-units	Dimensional analysis of magnetic field
+Physics	5	int	p-optics	Refraction through layered medium
+Physics	6	int	p-electrostatics	Gauss law flux through surface
+Physics	7	int	p-oscillations-waves	Spring period with two constants
+Physics	8	int	p-optics	Mirror formula with moving object
+Physics	10	multi	p-current	Resistor circuits power comparison
+Physics	11	multi	p-thermo	Bubble thermodynamics under pressure change
+Physics	12	multi	p-electrostatics	Charged particle motion on axis
+Physics	13	multi	p-optics	Double slit phase difference
+Physics	14	multi	p-thermo	PV process work calculations
+Physics	15	single	p-rotation	Angular momentum of rolling disk
+Physics	16	single	p-dual	Photoelectric wavelength and work function
+Physics	17	single	p-experimental	Screw gauge diameter measurement
+Physics	18	single	p-magnetism	Magnetic field from wire segments
+Chemistry	1	int	c-equilibrium	Solubility with common ion
+Chemistry	2	int	c-solutions	Vapour pressure lowering dissociation
+Chemistry	3	int	c-redox-electro	Limiting molar conductivity sum
+Chemistry	4	int	c-pblock	Xenon compound hydrolysis HF count
+Chemistry	5	int	c-bonding	Paramagnetic gas antibonding electrons
+Chemistry	6	int	c-hydrocarbons	Isomeric tetraene count
+Chemistry	7	int	c-goc	Methylene group count in product
+Chemistry	8	int	c-hydrocarbons	Chiral products from ozonolysis
+Chemistry	10	multi	c-thermo	Entropy change statements
+Chemistry	11	multi	c-pblock	Reagents forming boron nitride
+Chemistry	12	multi	c-pblock	Blast furnace iron extraction facts
+Chemistry	13	multi	c-goc	Reaction sequence product statements
+Chemistry	14	multi	c-biomolecules	Polymer preparation and properties
+Chemistry	15	single	c-solutions	Packing efficiency of solid
+Chemistry	16	single	c-pblock	Chlorine oxide gas identification
+Chemistry	17	single	c-coordination	Precipitate dissolution complex formation
+Chemistry	18	single	c-biomolecules	Glucose products in alkali

@@ -1,0 +1,52 @@
+# Source: official JEE Advanced 2023 Paper 1, https://jeeadv.ac.in/past_qps/2023_1_English.pdf (read 2026-12-08). Facts only; topics are ours.
+Mathematics	1	multi	m-limits	Function continuity and differentiability
+Mathematics	2	multi	m-coord	Common tangents of ellipse and parabola
+Mathematics	3	multi	m-integrals	Areas between curve and lines
+Mathematics	4	single	m-limits	Limit with greatest integer
+Mathematics	5	single	m-3d	Shortest distance between cube lines
+Mathematics	6	single	m-stats-prob	Probability of integer triangle area
+Mathematics	7	single	m-coord	Parabola normal and triangle area
+Mathematics	8	int	m-trig	Counting inverse trig solutions
+Mathematics	9	num	m-integrals	Piecewise function area maximum
+Mathematics	10	int	m-sequences	Sum of digit-pattern numbers
+Mathematics	11	int	m-complex-quad	Counting positive integers in set
+Mathematics	12	int	m-vectors	Parallelepiped volume from vectors
+Mathematics	13	int	m-binomial	Binomial coefficient equality
+Mathematics	14	match	m-matrices	Linear system solution cases
+Mathematics	15	match	m-stats-prob	Mean median mean deviation
+Mathematics	16	match	m-3d	Plane distance and intersection
+Mathematics	17	match	m-complex-quad	Complex number modulus conditions
+Physics	1	multi	p-kinematics	Frictionless slide and projectile
+Physics	2	multi	p-optics	Polarized light through prism
+Physics	3	multi	p-current	RC circuit after key closure
+Physics	4	single	p-rotation	Rod collision angular velocity
+Physics	5	single	p-electrostatics	Capacitor with dielectric liquid
+Physics	6	single	p-thermo	Adiabatic and isothermal expansion ratio
+Physics	7	single	p-gravitation	Satellite orbit height from gravity
+Physics	8	int	p-dual	Hydrogen-like atom photoelectric energy
+Physics	9	int	p-optics	Lens and mirror system image
+Physics	10	int	p-experimental	Focal length error percentage
+Physics	11	int	p-thermo	Work and internal energy mixture
+Physics	12	int	p-kinematics	Shadow tip relative speed
+Physics	13	int	p-oscillations-waves	Torsional pendulum angular frequency
+Physics	14	match	p-atoms-nuclei	Radioactive decay particle emissions
+Physics	15	match	p-dual	Blackbody temperature statements
+Physics	16	match	p-emi-ac	LCR resonance circuit quantities
+Physics	17	match	p-emi-ac	Falling rod magnetic induction
+Chemistry	1	multi	c-pblock	Metallurgy extraction process statements
+Chemistry	2	multi	c-goc	Asymmetric carbon in products
+Chemistry	3	multi	c-goc	Organic reaction scheme products
+Chemistry	4	single	c-redox-electro	Permanganate reagent identification
+Chemistry	5	single	c-equilibrium	Conductance plot intercept ratio
+Chemistry	6	single	c-equilibrium	Solubility change with pH
+Chemistry	7	single	c-goc	Organic synthesis product statement
+Chemistry	8	num	c-biomolecules	Silicone hydrolysis product yield
+Chemistry	9	num	c-thermo	Compressibility factor molar volume
+Chemistry	10	int	c-kinetics	Arrhenius plot rate constants
+Chemistry	11	int	c-thermo	Adiabatic process heat and entropy
+Chemistry	12	int	c-thermo	Gibbs energy change temperatures
+Chemistry	13	int	c-hydrocarbons	Sp2 carbon count product
+Chemistry	14	match	c-pblock	Phosphorus compound reaction products
+Chemistry	15	match	c-coordination	Electron configuration complex matching
+Chemistry	16	match	c-goc	Reaction product features matching
+Chemistry	17	match	c-hydrocarbons	Named reactions and reactants
