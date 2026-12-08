@@ -7,7 +7,8 @@
 //                     date (YYYY-MM-DD, or YYYY for offline papers) \t shift (morning|evening|offline, or online when the shift is not known) \t type (mcq|num) \t summary in our words
 // jee/pyq/adv/<year>-p<paper>.tsv        JEE Advanced questions, one per line:
 //                     subject \t question number \t type (single|multi|num|match|para|int) \t unit id \t topic in our words
-// Lines starting with # are comments (source link, date read).
+// Lines starting with # are comments (source link, date read). '# gap: before YYYY-MM-DD ...' marks a list we could not read to the end;
+// gaps are listed in the report so they get filled.
 // Writes jee/backtrack.md: each unit traced back to Class 6, and past-question counts per unit (for study-plan weights).
 import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -39,7 +40,7 @@ const ancestors = id => { const s = new Set(); const go = x => unit[x].prerequis
 
 // ---- questions ----
 const tsv = f => readFileSync(f, 'utf8').split('\n').filter(l => l.trim() && !l.startsWith('#')).map(l => l.split('\t'));
-const qs = [];
+const qs = [], gaps = [];
 const mainDir = join(dir, 'pyq/main');
 for (const subjDir of existsSync(mainDir) ? readdirSync(mainDir) : []) {
   const subject = SUBJECTS.find(s => s.toLowerCase() === subjDir);
@@ -47,6 +48,8 @@ for (const subjDir of existsSync(mainDir) ? readdirSync(mainDir) : []) {
   for (const f of readdirSync(join(mainDir, subjDir)).filter(f => f.endsWith('.tsv'))) {
     const slug = f.replace(/\.tsv$/, ''), unitId = slugUnit[`${subject}/${slug}`];
     if (!unitId) errors.push(`pyq/main/${subjDir}/${f}: chapter not mapped to a unit in syllabus.json`);
+    const g = readFileSync(join(mainDir, subjDir, f), 'utf8').match(/^# gap: before (\d{4}-\d{2}-\d{2})/m);
+    if (g) gaps.push({ subject, chapter: slug, unit: unitId, before: g[1] });
     tsv(join(mainDir, subjDir, f)).forEach((r, k) => {
       const e = m => errors.push(`pyq/main/${subjDir}/${f} line ${k + 1}: ${m}`);
       const [date, shift, type, summary] = r;
@@ -88,6 +91,10 @@ for (const s of SUBJECTS) {
   L.push(`## ${s}`, '', '| Unit | JEE Main + AIEEE | JEE Advanced | Share of subject | Years |', '|---|---|---|---|---|');
   for (const u of units.filter(u => u.subject === s)) L.push(`| ${u.name} | ${count(u.id, 'main')} | ${count(u.id, 'adv')} | ${Math.round(100 * count(u.id) / total)}% | ${years(u.id)} |`);
   L.push('');
+}
+if (gaps.length) {
+  L.push('## Gaps still to fill', '', 'These chapter lists were cut off; older questions are missing until they are read from the year-wise papers.', '', '| Subject | Chapter | Missing before |', '|---|---|---|');
+  gaps.forEach(g => L.push(`| ${g.subject} | ${g.chapter} | ${g.before} |`)); L.push('');
 }
 L.push('## Each unit, traced back to Class 6', '');
 for (const id of order) {
