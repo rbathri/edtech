@@ -1,0 +1,58 @@
+# Source: official JEE Advanced 2021 Paper 1, https://jeeadv.ac.in/past_qps/2021_1_English.pdf (read 2026-12-08). Facts only; topics are ours.
+Physics	1	single	p-experimental	Vernier calipers diameter reading
+Physics	2	single	p-thermo	Heat absorbed in cycle
+Physics	3	single	p-optics	Total magnification of lens system
+Physics	4	single	p-atoms-nuclei	Alpha decay count over time
+Physics	5	num	p-kinematics	Time after projectile splitting
+Physics	6	num	p-kinematics	Horizontal distance of projectile part
+Physics	7	num	p-electrostatics	Capacitor charge in first state
+Physics	8	num	p-electrostatics	Capacitor charge after switching
+Physics	9	num	p-electrostatics	Equipotential circle radius
+Physics	10	num	p-electrostatics	Equipotential circle centre position
+Physics	11	multi	p-rotation	Rolling cylinder force and acceleration
+Physics	12	multi	p-optics	Light refraction through slab
+Physics	13	multi	p-rotation	Angular momentum and torque of particle
+Physics	14	multi	p-atoms-nuclei	Hydrogen spectrum series properties
+Physics	15	multi	p-emi-ac	Rod EMF current capacitor charge
+Physics	16	multi	p-solids-liquids	Pressure difference in accelerating tube
+Physics	17	int	p-magnetism	Radius ratio in magnetic field
+Physics	18	int	p-rotation	Total angular momentum of system
+Physics	19	int	p-thermo	Cooling time ratio of black body
+Chemistry	1	single	c-hydrocarbons	Major product of alkyne reaction
+Chemistry	2	single	c-goc	Stable conformation of meso diol
+Chemistry	3	single	c-solutions	Packing fraction of close-packed salt
+Chemistry	4	single	c-coordination	Spin-only magnetic moments comparison
+Chemistry	5	num	c-hydrocarbons	Mass of product in reaction sequence
+Chemistry	6	num	c-hydrocarbons	Mass of final product in sequence
+Chemistry	7	num	c-equilibrium	Standard enthalpy from van't Hoff plot
+Chemistry	8	num	c-equilibrium	Standard entropy at given temperature
+Chemistry	9	num	c-solutions	Boiling point of silver nitrate solution
+Chemistry	10	num	c-solutions	Boiling point difference after mixing
+Chemistry	11	multi	c-biomolecules	Sugar oxidation to optically active product
+Chemistry	12	multi	c-purification	Substrate giving positive Carius test
+Chemistry	13	multi	c-solutions	Statements on colloid properties
+Chemistry	14	multi	c-thermo	Isothermal then adiabatic expansion plots
+Chemistry	15	multi	c-pblock	Metal extraction process statements
+Chemistry	16	multi	c-practical	Salt mixture precipitation tests
+Chemistry	17	int	c-hydrocarbons	Count of monobromination isomers
+Chemistry	18	int	c-hydrocarbons	Count of sp2 atoms in product
+Chemistry	19	int	c-coordination	Count of isomers of platinum complex
+Mathematics	1	single	m-coord	Circle through triangle vertices
+Mathematics	2	single	m-integrals	Area of bounded region
+Mathematics	3	single	m-stats-prob	Conditional probability of chosen set
+Mathematics	4	single	m-complex-quad	Complex numbers sum of distances
+Mathematics	5	num	m-stats-prob	Probability maximum at least threshold
+Mathematics	6	num	m-stats-prob	Probability minimum at most threshold
+Mathematics	7	num	m-matrices	Determinant of given matrix
+Mathematics	8	num	m-3d	Squared distance from plane
+Mathematics	9	num	m-coord	Locus constant from chord length
+Mathematics	10	num	m-coord	Distance between perpendicular bisector points
+Mathematics	11	multi	m-matrices	Matrix identities and determinant statements
+Mathematics	12	multi	m-limits	Monotonicity and range of rational function
+Mathematics	13	multi	m-stats-prob	Event probability bound statements
+Mathematics	14	multi	m-matrices	Inverse matrix identity statements
+Mathematics	15	multi	m-trig	Inverse cotangent series statements
+Mathematics	16	multi	m-complex-quad	Complex argument locus constants
+Mathematics	17	int	m-limits	Count of real roots
+Mathematics	18	int	m-trig	Cotangent ratio in triangle
+Mathematics	19	int	m-vectors	Magnitude from parallelepiped volume
