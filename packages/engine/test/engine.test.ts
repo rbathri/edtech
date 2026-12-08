@@ -152,3 +152,43 @@ test('diagnostic stops at 30 questions and covers every sub-topic at least twice
     }
   }
 });
+
+test('diagnostic never repeats a question or, while others are left, a question template', async () => {
+  const { stemFamily } = await import('../src/index.js');
+  assert.equal(stemFamily('n(A) = 12, n(B) = 9 and n(A ∩ B) = 4. Find n(A ∪ B).'), stemFamily('n(A) = 20, n(B) = −3 and n(A ∩ B) = 7. Find n(A ∪ B).'));
+  assert.equal(stemFamily('How many elements are in the set {1, 2, 3}?'), stemFamily('How many elements are in the set {a, b}?'));
+  assert.notEqual(stemFamily('Find f(2).'), stemFamily('Find the range of f.'));
+  for (const examId of pack.exams.map(e => e.id)) {
+    const exam = examOf(pack, examId);
+    const subs = subsForExam(pack, examId);
+    for (let run = 0; run < 5; run++) {
+      const responses: Response[] = [];
+      const asked: Item[] = [];
+      for (let i = 0; i < 100; i++) {
+        const it = nextDiagnosticItem(bank, subs, responses, 5, exam.targetLevel);
+        if (!it) break;
+        asked.push(it);
+        responses.push({ itemId: it.id, subTopicId: it.subTopicId, a: it.a, b: it.b, c: it.c, correct: Math.random() < 0.5, confidence: 'sure', seconds: 60, source: 'diagnostic' });
+      }
+      assert.ok(asked.length <= 30);
+      assert.equal(new Set(asked.map(i => i.id)).size, asked.length, `${examId}: same question twice`);
+      for (const s of subs) {
+        const mine = asked.filter(i => i.subTopicId === s.id);
+        const cap = Math.min(DEFAULT_CAT.maxLevel, exam.targetLevel + 1, s.maxLevel ?? Infinity);
+        const families = new Set(bank.filter(i => i.subTopicId === s.id && i.status === 'approved' && i.b >= s.minLevel && i.b <= cap).map(i => stemFamily(i.stem))).size;
+        if (families >= mine.length)
+          assert.equal(new Set(mine.map(i => stemFamily(i.stem))).size, mine.length, `${examId}/${s.id}: same template twice`);
+      }
+    }
+  }
+});
+
+test('SWOT: a student two levels short of JEE Main gets weaknesses and threats, one at target gets strengths', () => {
+  const subs = subsForExam(pack, 'jm'), exam = examOf(pack, 'jm');
+  const at = (theta: number) => Object.fromEntries(subs.map(s => [s.id, { theta: Math.min(theta, s.maxLevel ?? theta), sd: 0.5, n: 3 }]));
+  const short = swot(subs, at(exam.targetLevel - 2), exam);
+  assert.ok(short.some(r => r.quadrant === 'T') && short.some(r => r.quadrant === 'W'), JSON.stringify(short.map(r => [r.subTopicId, r.mastery, r.quadrant])));
+  assert.ok(swot(subs, at(exam.targetLevel), exam).every(r => r.quadrant === 'S'));
+  const close = swot(subs, at(exam.targetLevel - 0.75), exam);
+  assert.ok(close.every(r => r.quadrant === 'S' || r.quadrant === 'O'));
+});
