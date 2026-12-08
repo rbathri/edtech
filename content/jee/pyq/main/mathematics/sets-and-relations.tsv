@@ -1,0 +1,126 @@
+# Source: https://questions.examside.com/past-years/jee/jee-main/mathematics/sets-and-relations (read 2026-12-08). Facts only; summaries are ours.
+2026-04-08	evening	mcq	Relation on a set; count elements, check equivalence
+2026-01-24	morning	mcq	Relation on a set; count its elements
+2026-01-23	evening	mcq	Relation on multiples of 3; statements on equivalence
+2026-01-23	morning	mcq	Relation; count elements and minimum additions for reflexive/symmetric
+2026-01-22	evening	mcq	Count elements in a defined relation
+2026-01-22	morning	mcq	Minimum additions to make a relation symmetric
+2026-01-21	evening	mcq	Two sets defined by inequalities; compare them
+2026-01-21	evening	mcq	Relation; count elements and minimum additions for symmetry
+2026-01-21	morning	mcq	Count relations that are both reflexive and symmetric
+2025-04-08	evening	mcq	Relation on {0..5} via max{x,y}; check two statements
+2025-04-07	evening	mcq	Two sets of (α, β) pairs; relation between them
+2025-04-04	evening	mcq	Relation; count elements, minimum additions for reflexive/symmetric
+2025-04-04	morning	mcq	Count one-one functions between two sets
+2025-04-03	evening	mcq	Relation; count elements and minimum additions
+2025-04-03	morning	mcq	Relation; count elements, minimum additions for reflexive
+2025-04-02	evening	mcq	Relation; longest chain of linked pairs
+2025-04-02	morning	mcq	Relation on a set of functions; identify its type
+2025-01-29	evening	mcq	Relation from S to a set; sum of range elements
+2025-01-29	morning	mcq	Relation on an interval; identify its type
+2025-01-28	morning	mcq	Relation on integers with a parity condition; identify type
+2025-01-24	evening	mcq	Sets defined by trigonometric conditions; count
+2025-01-23	evening	mcq	Relation on real pairs; check equivalence statement
+2025-01-23	evening	mcq	Two sets of reals; find a value
+2025-01-23	morning	mcq	Relation; minimum additions for an equivalence relation
+2025-01-22	morning	mcq	Sets with fraction conditions; compute a value
+2025-01-22	morning	mcq	Count non-empty equivalence relations on a set
+2024-04-08	evening	mcq	Relation via evenness of a sum; identify type
+2024-04-06	evening	mcq	Relation; count elements and minimum additions for symmetry
+2024-04-06	morning	mcq	Count numbers not divisible by 3 or 4
+2024-04-06	morning	mcq	Two relations; minimum additions for symmetry
+2024-04-04	evening	mcq	Relation on N×N; reflexive and transitive statements
+2024-02-01	evening	mcq	Two relations on a set; which statement is correct
+2024-01-29	evening	mcq	Smallest equivalence relation containing given pairs; count
+2024-01-29	morning	mcq	Relation on Z×Z via divisibility by 5; identify type
+2024-01-27	evening	mcq	Finite sets with a subset-count difference; find a value
+2024-01-27	morning	mcq	Power set relation between subsets; identify type
+2023-04-11	evening	mcq	Relation with conditions; count elements
+2023-04-11	morning	mcq	Medals among 60 men; count those with exactly two
+2023-04-10	evening	mcq	Relation by divisibility; count elements
+2023-04-08	evening	mcq	Relation on a set of seven numbers; identify type
+2023-02-01	evening	mcq	Relations on a power set; correct statement
+2023-02-01	morning	mcq	Relation on reals via irrational values; identify type
+2023-01-31	evening	mcq	Compare two relations; identify the correct one
+2023-01-31	morning	mcq	Relation on N×N; identify its type
+2023-01-30	morning	mcq	Minimum additions for symmetric and transitive
+2023-01-29	evening	mcq	Relation on N via divisibility; identify type
+2023-01-24	morning	mcq	Relation on ordered pairs; identify type
+2022-07-29	morning	mcq	Relation via a prime condition; count elements
+2022-07-28	morning	mcq	Family of relations via multiples of 7; condition for equivalence
+2022-07-27	morning	mcq	Two relations on a set; correct statement
+2022-06-29	evening	mcq	Probability a relation on two elements is symmetric and transitive
+2022-06-29	morning	mcq	Relation from a partition; identify type
+2022-06-28	evening	mcq	Two relations on naturals via distance; statements
+2021-08-31	morning	mcq	Incorrect statement about a relation on reals
+2021-08-27	evening	mcq	Count relations between Cartesian products; find exponent
+2021-08-26	morning	mcq	Patients with two ailments; impossible percentage
+2021-07-27	evening	mcq	Relation on naturals; identify type
+2021-03-18	evening	mcq	Similarity relation on matrices; true statement
+2021-03-17	morning	mcq	Venn diagram: students playing two of three games
+2021-03-16	evening	mcq	Equivalence on ordered pairs; count pairs related to a given pair
+2021-02-26	morning	mcq	Equivalence class under distance from origin
+2020-09-05	morning	mcq	Coffee and tea survey; possible overlap percentage
+2020-09-04	evening	mcq	Families of sets with element conditions; find n
+2020-09-04	morning	mcq	Newspaper survey; possible overlap percentage
+2020-09-03	evening	mcq	Two relations on reals via rational sums; identify type
+2020-09-03	morning	mcq	Values of m with real roots versus an interval; false statement
+2020-09-02	morning	mcq	Domain of the inverse of an integer relation
+2020-01-09	evening	mcq	Two sets of reals; true statement
+2019-04-12	evening	mcq	Nested sets A, B, C; false statement
+2019-04-09	evening	mcq	Newspaper readership; percentage reading advertisements
+2019-01-12	evening	mcq	Integer sets from equations; count subsets of the product
+2019-01-12	morning	mcq	Subsets of {1..100} with even product; count non-empty
+2019-01-10	morning	mcq	Students choosing courses by divisibility; count choosing none
+2018-04-16	morning	mcq	Two relations on N; true statement
+2018	offline	mcq	Point sets in the plane; relation between them
+2018-04-15	morning	mcq	Two relations on {a, b, c}; true statement
+2015-04-10	morning	mcq	Phone and car ownership; check three statements
+2015	offline	mcq	Subsets of A×B with at least three elements
+2014-04-12	morning	mcq	Relation on integers; size of its power set
+2014-04-09	morning	mcq	Relation on reals via a sec/tan identity; identify type
+2014	offline	mcq	Two sets of naturals; relation between them
+2013-04-23	morning	mcq	Relation on N via a quadratic form; identify type
+2013-04-22	morning	mcq	Relation on a four-element set; identify type
+2012-05-12	online	mcq	Symmetric relations via multiples of 3 or 4
+2012	offline	mcq	Count ordered pairs of disjoint subsets of {1..5}
+2011	offline	mcq	Two relations on reals via integer or rational differences
+2010	offline	mcq	Relations on reals; which is an equivalence relation
+2009	offline	mcq	Three sets with equal intersections and unions; conclusion
+2008	offline	mcq	Subsets of the plane; true statement
+2006	offline	mcq	Words sharing a letter; check equivalence
+2005	offline	mcq	Relation on a four-element set; identify type
+2004	offline	mcq	Relation on {1, 2, 3, 4}; identify type
+2026-04-06	evening	num	Minimum additions to make a relation transitive
+2026-04-05	evening	num	Count pairs in a divisibility relation
+2026-04-02	evening	num	Divisibility relation on {2..6}; count elements
+2026-01-22	evening	num	Subsets of the first 11 naturals with even product
+2025-04-07	morning	num	Count relations reflexive and transitive but not symmetric
+2025-04-07	morning	num	Subsets with no two consecutive numbers; find a value
+2025-01-22	evening	num	Relations on {1, 2, 3}: reflexive, transitive, not symmetric
+2024-04-09	morning	num	Relation on small sets; count elements
+2024-04-04	morning	num	Survey of 220 students; least and most in all three subjects
+2024-02-01	morning	num	Two relations on {1..20}; count elements
+2024-01-31	evening	num	Symmetric relation of given size; minimum value
+2024-01-31	morning	num	Smallest equivalence relation containing given pairs
+2024-01-30	evening	num	Count relations symmetric but not reflexive
+2024-01-30	morning	num	Students passing three subjects; most passing all
+2023-04-15	morning	num	Count elements of a set built from multiples of 7
+2023-04-15	morning	num	Relation on {1, 2, 3, 4}; count elements
+2023-04-13	evening	num	Minimum additions for reflexive and symmetric
+2023-04-12	morning	num	Count relations reflexive, transitive, not symmetric
+2023-04-08	morning	num	Odd-difference relation; minimum additions for symmetry
+2023-04-06	morning	num	Count elements in a defined relation
+2023-01-25	morning	num	Non-empty subsets with sum divisible by 3
+2023-01-24	evening	num	Minimum additions to make an equivalence relation
+2022-07-29	morning	num	Sum of elements of a defined set
+2022-07-26	evening	num	Count elements in a defined set
+2022-07-25	evening	num	Subsets with prime sum; count
+2022-06-28	morning	num	Count elements in the union of two relations
+2022-06-26	morning	num	Set difference with a coprimality condition; sum of elements
+2022-06-24	evening	num	Sum of elements of a defined set
+2021-08-27	morning	num	Count subsets after set operations
+2021-07-27	evening	num	Sum of elements in a set difference
+2021-02-24	morning	num	Three-digit numbers in a set; find a value
+2020-09-06	morning	num	Subset counts of two sets differ by 112; find m·n
+2020-01-07	evening	num	Smallest set containing given multiples; count elements

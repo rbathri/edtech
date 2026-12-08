@@ -27,6 +27,8 @@ jobs:
         run: node content/tools/check-bank.mjs content/packs/maths-srf
       - name: Check past JEE questions (index, twins, re-computed answers, backtrack to Class 6)
         run: node content/tools/check-pyq.mjs content/packs/maths-srf
+      - name: Check all past JEE questions (syllabus map, index, backtrack report)
+        run: node content/tools/check-jee.mjs content/jee
       - name: Check every lesson and formula sheet (coverage, diagrams, worked-example answers re-computed)
         run: node content/tools/check-lessons.mjs content/packs/maths-srf
       - name: Install
