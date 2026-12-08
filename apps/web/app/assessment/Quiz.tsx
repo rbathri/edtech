@@ -1,9 +1,10 @@
 'use client';
+import { MathText } from '@/components/MathText';
 import { useEffect, useRef, useState, useTransition } from 'react';
 import type { Confidence } from '@edtech/engine';
 import { getNextQuestionAction, submitAnswerAction, finishAssessmentAction } from '../actions';
 
-type Q = { itemId: string; subTopic: string; level: number; stem: string; options: string[] };
+type Q = { itemId: string; subTopic: string; level: number; stem: string; options: string[]; asked?: string };
 type Result = { correct: boolean; answerIndex: number; solution: string };
 
 export function Quiz() {
@@ -44,11 +45,12 @@ export function Quiz() {
     <div className="panel">
       <div className="bar" aria-label={`${pct}% done`}><i style={{ width: pct + '%' }} /></div>
       <p className="small mute">Question {progress.answered + 1} · {q.subTopic} · level {q.level}</p>
-      <p style={{ fontSize: 18 }}>{q.stem}</p>
+      {q.asked && <p className="small"><span className="chip">Asked in {q.asked}</span></p>}
+      <MathText as="p" style={{ fontSize: 18 }} text={q.stem} />
       <div className="opts">
         {q.options.map((o, i) => {
           const cls = result ? (i === result.answerIndex ? 'right' : i === picked ? 'wrong' : '') : i === picked ? 'sel' : '';
-          return <button key={i} className={cls} disabled={!!result} onClick={() => setPicked(i)}><b>{'ABCD'[i]}.</b> {o}</button>;
+          return <button key={i} className={cls} disabled={!!result} onClick={() => setPicked(i)}><b>{'ABCD'[i]}.</b> <MathText text={o} /></button>;
         })}
       </div>
       {!result && (
@@ -56,7 +58,7 @@ export function Quiz() {
           {(['sure', 'unsure', 'guess'] as const).map(c => <button key={c} className={conf === c ? 'sel' : ''} onClick={() => setConf(c)}>{c[0].toUpperCase() + c.slice(1)}</button>)}
         </div>
       )}
-      {result && <p className={result.correct ? '' : 'err'}><b>{result.correct ? 'Correct.' : `Not quite. The answer is ${'ABCD'[result.answerIndex]}.`}</b> <span className="mute">{result.solution}</span></p>}
+      {result && <p className={result.correct ? '' : 'err'}><b>{result.correct ? 'Correct.' : `Not quite. The answer is ${'ABCD'[result.answerIndex]}.`}</b> <span className="mute"><MathText text={result.solution ?? ''} /></span></p>}
       <p style={{ marginTop: 16 }}>
         {result ? <button className="pri" onClick={load} disabled={pending}>Next</button>
           : <button className="pri" onClick={submit} disabled={pending || picked == null || !conf}>Check</button>}

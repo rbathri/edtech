@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import 'katex/dist/katex.min.css';
 import './globals.css';
 import { currentUserId } from '@/lib/session';
 import { db } from '@/lib/db';

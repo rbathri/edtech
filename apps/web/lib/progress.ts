@@ -1,4 +1,5 @@
 // Daily loop, practice and mock sessions, step and gate results. Numbers come from @edtech/engine.
+import { askedIn } from '@/components/MathText';
 import {
   abilityBySubTopic, dailyMinutes, examOf, focusRung, fullMockWants, gateMockWants, pickItems, planStatus, practiceWants,
   revisionPick, rungKey, stepPassed, stepTestWants, subsForExam, topicMockWants, TASK_SHARE, overallLevel, GATE_PASS_PCT,
@@ -200,7 +201,7 @@ export function tierCounts(bank: Item[]): Record<string, Record<string, number>>
 
 export interface SessionView {
   id: string; purpose: Purpose; title: string; feedback: boolean; total: number; answered: number; secondsLeft: number | null;
-  finished: boolean; question: { itemId: string; stem: string; options: string[]; subTopic: string; level: number; tier: string | null } | null;
+  finished: boolean; question: { itemId: string; stem: string; options: string[]; subTopic: string; level: number; tier: string | null; asked?: string } | null;
 }
 
 async function loadSession(q: Db, userId: string, id: string) {
@@ -227,7 +228,7 @@ export async function sessionView(q: Db, userId: string, id: string): Promise<Se
   return {
     id, purpose: s.purpose, title, feedback: s.feedback, total, answered,
     secondsLeft: s.time_limit_s ? Math.max(0, s.time_limit_s - s.age) : null, finished: !!s.finished_at,
-    question: item ? { itemId: item.id, stem: item.stem, options: item.options, subTopic: name(item.subTopicId), level: Math.min(c.pack.levels.length, Math.round(item.b)), tier: tierName(item.tier) } : null,
+    question: item ? { itemId: item.id, stem: item.stem, options: item.options, subTopic: name(item.subTopicId), level: Math.min(c.pack.levels.length, Math.round(item.b)), tier: tierName(item.tier), asked: askedIn(item.tags) } : null,
   };
 }
 

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "pyq-jm-2026-04-08-e-sr-01",
+  "subTopicId": "types",
+  "a": 1.2,
+  "b": 8,
+  "c": 0.25,
+  "stem": "Consider the relation $R$ on the set $\\{-2,-1,0,1,2\\}$ defined by $(a,b)\\in R$ if and only if $1+ab>0$. Then, among the statements: (I) the number of elements in $R$ is $17$; (II) $R$ is an equivalence relation,",
+  "options": [
+   "only (I) is true",
+   "only (II) is true",
+   "both (I) and (II) are true",
+   "neither (I) nor (II) is true"
+  ],
+  "answerIndex": 0,
+  "solution": "Official answer: (A). Asked in JEE Main 2026, 8 Apr, evening shift. Source: examside.com.",
+  "status": "approved",
+  "source": "pyq",
+  "tier": "main",
+  "tags": [
+   "pyq",
+   "original",
+   "asked:JEE Main 2026, 8 Apr, evening shift",
+   "src:https://questions.examside.com/past-years/jee/question/pconsider-the-relation-r-on-the-set--2-1012-de-jee-main-mathematics-trigonometric-functions-and-equations-hucxdlrxqgivsmcr"
+  ]
+ },
+ {
+  "id": "pyq-jm-2026-01-22-e-sr-01",
+  "subTopicId": "rel",
+  "a": 1.2,
+  "b": 8,
+  "c": 0.25,
+  "stem": "The number of elements in the relation $R=\\{(x,y): 4x^2+y^2<52,\\ x,y\\in\\mathbb{Z}\\}$ is",
+  "options": [
+   "$86$",
+   "$67$",
+   "$89$",
+   "$77$"
+  ],
+  "answerIndex": 3,
+  "solution": "Official answer: (D). Asked in JEE Main 2026, 22 Jan, evening shift. Source: examside.com.",
+  "status": "approved",
+  "source": "pyq",
+  "tier": "main",
+  "tags": [
+   "pyq",
+   "original",
+   "asked:JEE Main 2026, 22 Jan, evening shift",
+   "src:https://questions.examside.com/past-years/jee/question/pthe-number-of-elements-in-the-relation-mathrmrleft-jee-main-mathematics-trigonometric-functions-and-equations-quor9f0hieh8wguh"
+  ]
+ },
+ {
+  "id": "pyq-jm-2026-01-22-m-sr-01",
+  "subTopicId": "types",
+  "a": 1.2,
+  "b": 8,
+  "c": 0.25,
+  "stem": "Let the relation $R$ on the set $M=\\{1,2,3,\\ldots,16\\}$ be given by $R=\\{(x,y): 4y=5x-3,\\ x,y\\in M\\}$. Then the minimum number of elements required to be added in $R$, in order to make the relation symmetric, is equal to",
+  "options": [
+   "$4$",
+   "$3$",
+   "$1$",
+   "$2$"
+  ],
+  "answerIndex": 3,
+  "solution": "Official answer: (D). Asked in JEE Main 2026, 22 Jan, morning shift. Source: examside.com.",
+  "status": "approved",
+  "source": "pyq",
+  "tier": "main",
+  "tags": [
+   "pyq",
+   "original",
+   "asked:JEE Main 2026, 22 Jan, morning shift",
+   "src:https://questions.examside.com/past-years/jee/question/plet-the-relation-r-on-the-set-mathrmm123-ldots-jee-main-mathematics-trigonometric-functions-and-equations-e5ndw5zalls4goba"
+  ]
+ },
+ {
+  "id": "pyq-jm-2026-01-21-m-sr-01",
+  "subTopicId": "types",
+  "a": 1.2,
+  "b": 8,
+  "c": 0.25,
+  "stem": "The number of relations, defined on the set $\\{a,b,c,d\\}$, which are both reflexive and symmetric, is equal to",
+  "options": [
+   "$16$",
+   "$64$",
+   "$256$",
+   "$1024$"
+  ],
+  "answerIndex": 1,
+  "solution": "Official answer: (B). Asked in JEE Main 2026, 21 Jan, morning shift. Source: examside.com.",
+  "status": "approved",
+  "source": "pyq",
+  "tier": "main",
+  "tags": [
+   "pyq",
+   "original",
+   "asked:JEE Main 2026, 21 Jan, morning shift",
+   "src:https://questions.examside.com/past-years/jee/question/pthe-number-of-relations-defined-on-the-set-mathrma-jee-main-mathematics-trigonometric-functions-and-equations-o8gkjvqg0fglbqnj"
+  ]
+ }
+]

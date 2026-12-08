@@ -1,4 +1,5 @@
 'use client';
+import { MathText } from '@/components/MathText';
 import { useEffect, useRef, useState, useTransition } from 'react';
 import type { Confidence } from '@edtech/engine';
 import type { SessionView } from '@/lib/progress';
@@ -50,11 +51,12 @@ export function SessionQuiz({ initial }: { initial: SessionView }) {
       </div>
       <div className="bar" style={{ margin: '8px 0 12px' }}><i style={{ width: `${Math.round((100 * v.answered) / v.total)}%` }} /></div>
       <p className="small mute">{q.subTopic} · level {q.level}{q.tier && <> · <span className="chip">{q.tier}</span></>}</p>
-      <p style={{ fontSize: 18 }}>{q.stem}</p>
+      {q.asked && <p className="small"><span className="chip">Asked in {q.asked}</span></p>}
+      <MathText as="p" style={{ fontSize: 18 }} text={q.stem} />
       <div className="opts">
         {q.options.map((o, i) => {
           const cls = result && result.answerIndex != null ? (i === result.answerIndex ? 'right' : i === picked ? 'wrong' : '') : i === picked ? 'sel' : '';
-          return <button key={i} className={cls} disabled={!!result || pending} onClick={() => setPicked(i)}><b>{'ABCD'[i]}.</b> {o}</button>;
+          return <button key={i} className={cls} disabled={!!result || pending} onClick={() => setPicked(i)}><b>{'ABCD'[i]}.</b> <MathText text={o} /></button>;
         })}
       </div>
       {!result && (
@@ -62,7 +64,7 @@ export function SessionQuiz({ initial }: { initial: SessionView }) {
           {(['sure', 'unsure', 'guess'] as const).map(c => <button key={c} className={conf === c ? 'sel' : ''} onClick={() => setConf(c)}>{c[0].toUpperCase() + c.slice(1)}</button>)}
         </div>
       )}
-      {result && result.answerIndex != null && <div className="sol"><b>{result.correct ? 'Correct.' : `Not quite. The answer is ${'ABCD'[result.answerIndex]}.`}</b> {result.solution}</div>}
+      {result && result.answerIndex != null && <div className="sol"><b>{result.correct ? 'Correct.' : `Not quite. The answer is ${'ABCD'[result.answerIndex]}.`}</b> <MathText text={result.solution ?? ''} /></div>}
       <div className="acts">
         {result ? <button className="pri" onClick={reload} disabled={pending}>{v.answered + 1 >= v.total ? 'See result' : 'Next'}</button>
           : <button className="pri" onClick={submit} disabled={pending || picked == null || !conf}>{v.feedback ? 'Check' : 'Next'}</button>}

@@ -1,3 +1,4 @@
+import { askedIn } from '@/components/MathText';
 import {
   abilityBySubTopic, behaviourFlags, examOf, expectedDiagnosticLength, nextDiagnosticItem, subsForExam, swot,
   type Confidence, type Response, type SwotRow,
@@ -6,7 +7,7 @@ import type { Db } from './db';
 import { loadPack } from './curriculum';
 import { getStudent } from './students';
 
-export interface PublicQuestion { itemId: string; subTopic: string; level: number; stem: string; options: string[] }
+export interface PublicQuestion { itemId: string; subTopic: string; level: number; stem: string; options: string[]; asked?: string }
 export interface Progress { answered: number; expected: number }
 export interface SwotView { id: string; rows: SwotRow[]; flags: { kind: string; text: string }[]; createdAt: string; lockedAt: string | null; review: Record<string, Review> | null }
 export interface Review { agree: boolean; rating?: number; covered?: boolean }
@@ -46,7 +47,7 @@ export async function nextQuestion(q: Db, userId: string): Promise<{ question: P
   const progress = { answered: responses.length, expected: Math.max(responses.length + (item ? 1 : 0), expectedDiagnosticLength(c.subs.length)) };
   if (!item) return { question: null, progress };
   const sub = c.subs.find(s => s.id === item.subTopicId)!;
-  return { question: { itemId: item.id, subTopic: sub.name, level: Math.round(item.b), stem: item.stem, options: item.options }, progress };
+  return { question: { itemId: item.id, subTopic: sub.name, level: Math.round(item.b), stem: item.stem, options: item.options, asked: askedIn(item.tags) }, progress };
 }
 
 export async function answerQuestion(q: Db, userId: string, itemId: string, choice: number, confidence: Confidence, seconds: number) {
