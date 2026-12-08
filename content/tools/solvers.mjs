@@ -145,3 +145,23 @@ Object.assign(solve, {
   fixedPoints: c => upto(-50, 50).filter(x => c.a * x * x + c.b * x + c.c === x).length,
   composeEqual: c => upto(-50, 50).filter(x => (c.a * (c.c * x + c.d) + c.b) === (c.c * (c.a * x + c.b) + c.d)).length,
 });
+
+// ---- past-JEE twins (questions.pyq.json) ----
+const SUP = { 0: '⁰', 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷', 8: '⁸', 9: '⁹' };
+const pow2 = n => '2' + String(n).split('').map(d => SUP[d]).join('');
+const fact = n => (n <= 1 ? 1 : n * fact(n - 1));
+Object.assign(solve, {
+  // A = {x ∈ Z : base^((x − p)(x² − s·x + t)) = 1}, B = {x ∈ Z : lo < m·x + k < hi}; number of subsets of A × B
+  expRootsProduct: c => { const A = ints(-100, 100, x => (x - c.p) * (x * x - c.s * x + c.t) === 0), B = ints(-100, 100, x => c.lo < c.m * x + c.k && c.m * x + c.k < c.hi); return pow2(A * B); },
+  // α = one-one functions X → Y, β = onto functions Y → X, |X| = m, |Y| = n; (β − α) / m!
+  surjMinusInj: c => (countFunctions(c.n, c.m, f => new Set(f).size === c.m) - countFunctions(c.m, c.n, f => new Set(f).size === c.m)) / fact(c.m),
+  // pairs (x, y) in A × A, A = {lo..hi}, with x·b = a·y, i.e. related to (a, b) by (p, q) ~ (r, s) iff ps = qr
+  ratioPairs: c => upto(c.lo, c.hi).flatMap(x => upto(c.lo, c.hi).map(y => [x, y])).filter(([x, y]) => x * c.b === y * c.a).length,
+  // numbers 1..N divisible by none of p, q, r
+  noneOfThree: c => upto(1, c.N).filter(x => x % c.p && x % c.q && x % c.r).length,
+  // f(x) + a·f(1/x) = k·x; number of real x with f(x) = f(−x), found by sign changes of f(x) − f(−x) on a fine grid
+  recipFuncEqSym: c => { const f = x => { const y = 1 / x, det = 1 - c.a * c.a; return (c.k * x - c.a * c.k * y) / det; };
+    const g = x => f(x) - f(-x); let roots = 0; const h = 1e-3;
+    for (let x = -20; x < 20; x += h) { const x2 = x + h; if (x <= 0 && x2 >= 0) continue; const a = g(x), b = g(x2); if (a === 0 || a * b < 0) roots++; }
+    return ['Empty', 'Exactly one element', 'Exactly two elements', 'More than two elements'][Math.min(roots, 3)]; },
+});

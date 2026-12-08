@@ -22,11 +22,14 @@ curriculum pack and questions, never changing engine code. Models decide the num
 | `content/packs/maths-srf/questions.foundation.json` | 127 Class 6 to 8 questions |
 | `content/packs/maths-srf/questions.upper.json` | 256 Class 9-10 to JEE Advanced questions |
 | `content/packs/maths-srf/questions.class9.json` | 28 more Class 9-10 questions: intervals, absolute value, two-set word problems |
+| `content/packs/maths-srf/pyq/` | Past JEE Main, AIEEE and JEE Advanced questions for this unit: `index.json` (exam, date, shift, sub-topic, answer, reference link, our one-line summary), `skills.json` (the skills they need, each on a ladder step from Class 6), `backtrack.md` (generated: each question traced back to Class 6, and how many past questions each step leads to). See `pyq/README.md` |
+| `content/packs/maths-srf/questions.pyq.json` | One twin per past question: our own question on the same idea with new numbers, answer re-solved by code |
 | `content/packs/maths-srf/questions.sample.json` | 3 hand-written examples of the format, including draft and in-review statuses |
 | `content/packs/maths-srf/spot-check.csv` | 10% sample of the bank for a person to skim |
 | `content/tools/build-foundation.mjs`, `build-upper.mjs`, `build-class9.mjs` | Rebuild the question files (fixed seed, same output every time) |
 | `content/tools/build-tiers.mjs` | 132 questions that fill the tiers, including 61 Most challenging ones |
 | `content/tools/check-lessons.mjs` | Lesson checks: every step has a lesson, every sub-topic a formula sheet, diagrams valid, and worked-example answers re-computed by code |
+| `content/tools/check-pyq.mjs` | Past-question checks: index fields and references, twins, official answers re-computed from the recorded facts, skill ladder (no cycles, no prerequisite above its skill), and writes `pyq/backtrack.md` |
 | `content/tools/check-bank.mjs` | Automated checks: structure, 4 distinct options, level range, duplicates, and every computed answer solved again by separate brute-force code |
 | `admin/review.html` | Question review screen. Open it in a browser, load the question files, mark each one, export a CSV |
 | `db/schema.sql` | Postgres schema: curriculum graph, notes, question bank with review, users and parents, responses, ability, SWOT, plan, gates, reports |
