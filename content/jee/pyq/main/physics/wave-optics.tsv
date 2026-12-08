@@ -1,0 +1,145 @@
+# Source: https://questions.examside.com/past-years/jee/jee-main/physics/wave-optics (read 2026-12-08). Facts only; summaries are ours.
+# gap: before 2019-04-09 (older questions, plus some MCQs from 2019-2023; page lists 151 MCQs, source page cut off at 120,000 characters)
+2026-04-08	evening	num	Telescope objective diameter
+2026-04-06	morning	num	Polarized light rotation angle
+2026-04-04	evening	num	Mica sheet fringe shift
+2026-04-02	evening	num	Intensity from path difference
+2026-04-02	morning	num	Single slit angular width
+2026-01-28	evening	num	Coinciding fringes, two wavelengths
+2026-01-23	morning	num	Slit separation wavelength ratio
+2026-01-21	evening	num	Sheet refractive index from shift
+2025-04-04	evening	num	Maxima within diffraction central
+2025-04-03	morning	num	Coherent beams intensity difference
+2025-04-02	morning	num	Second and third minima
+2025-01-28	evening	num	Thin film transmission minima
+2025-01-28	morning	num	Fringe shift on wavelength change
+2024-04-09	evening	num	Glass plate thickness
+2024-04-09	morning	num	Intensity fraction minimum distance
+2024-04-08	evening	num	Slit width for maxima
+2024-04-08	morning	num	Second order angular divergence
+2024-04-06	evening	num	Beam intensity difference
+2024-04-05	evening	num	First order minima distance
+2024-04-05	morning	num	Third maximum position
+2024-04-04	morning	num	Overlapping fringe order
+2024-02-01	evening	num	Half intensity distance
+2024-01-31	morning	num	Intensity ratio of waves
+2024-01-29	evening	num	Slit width from minima
+2024-01-29	morning	num	Dark fringe distance
+2024-01-27	evening	num	First minimum angle
+2023-04-10	morning	num	Polaroid emergent intensity
+2023-04-06	evening	num	Coincident bright fringes distance
+2023-02-01	evening	num	Plate insertion fringe shift
+2023-01-31	evening	num	Wavelength coincidence distance
+2023-01-30	evening	num	Path difference intensities
+2023-01-30	morning	num	Slab insertion fringe shift
+2023-01-29	evening	num	Reflected ray perpendicular angle
+2023-01-29	morning	num	Polaroids intensity at centre
+2022-07-29	morning	num	Phase difference intensities
+2022-07-28	morning	num	Second light wavelength
+2022-07-27	morning	num	Phase difference resultant intensity
+2022-06-29	evening	num	Screen shift fringe width
+2022-06-28	evening	num	Angular fringe width in medium
+2022-06-27	morning	num	First dark fringe wavelength
+2022-06-24	morning	num	Sodium light maxima separation
+2021-09-01	evening	num	Slit width intensity ratio
+2021-08-31	evening	num	Fringe frequency
+2021-08-26	evening	num	Polaroid rotation angle
+2021-08-26	morning	num	Violet red fringe difference
+2021-07-27	evening	num	Air column thickness
+2021-03-18	evening	num	Galaxy redshift wavelength
+2021-03-16	morning	num	Wavelength from fringe width
+2021-02-24	morning	num	Analyser rotation intensity
+2020-09-06	evening	num	Intensity path difference
+2020-09-04	evening	num	Diffraction minima count
+2020-01-09	evening	num	Fringe wavelength comparison
+2026-04-06	evening	mcq	Path difference intensity
+2026-04-06	morning	mcq	Path difference intensity ratio
+2026-04-05	evening	mcq	Opposite fringe intensity
+2026-04-05	morning	mcq	Fringe width in medium
+2026-04-04	evening	mcq	Third polariser transmission
+2026-04-04	morning	mcq	Minima linear separation
+2026-04-04	morning	mcq	Telescope resolution diameter
+2026-04-04	morning	mcq	Brewster angle reflection
+2026-01-28	morning	mcq	Plane and spherical wavefronts
+2026-01-24	evening	mcq	Single slit intensity
+2026-01-24	morning	mcq	Brewster incidence angle
+2026-01-23	evening	mcq	Refracted angle in glass
+2026-01-22	evening	mcq	Wavelength in medium
+2026-01-22	evening	mcq	Single slit diffraction statements
+2026-01-21	evening	mcq	Fringe angular separation statements
+2026-01-21	morning	mcq	Sheet thickness from shift
+2025-04-08	evening	mcq	Red green filter fringes
+2025-04-07	morning	mcq	Polarised amplitude resultant
+2025-04-04	evening	mcq	Polariser transmission angle
+2025-04-04	morning	mcq	Fringe width percentage change
+2025-04-03	evening	mcq	Max-min intensity ratio
+2025-04-03	evening	mcq	Slit width intensity ratio
+2025-04-03	evening	mcq	Wavelength in medium
+2025-04-02	morning	mcq	Wave propagation angle
+2025-01-24	evening	mcq	Polarisers before double slit
+2025-01-24	evening	mcq	Fringe width in liquid
+2025-01-24	morning	mcq	Coincident bright fringes count
+2025-01-23	evening	mcq	Slit width intensity ratio
+2025-01-22	evening	mcq	Film minimum thickness
+2025-01-22	evening	mcq	Fringe colour assertion-reason
+2025-01-22	morning	mcq	Fringe spacing in medium
+2024-04-05	morning	mcq	Wavefront from lens
+2024-04-04	evening	mcq	Slit width intensity ratio
+2024-02-01	evening	mcq	Microwave angular spread
+2024-02-01	morning	mcq	Central maximum width
+2024-01-31	evening	mcq	Brewster refraction angle
+2024-01-30	evening	mcq	Polaroid emergent intensity
+2024-01-30	morning	mcq	Secondary maximum width
+2024-01-29	evening	mcq	Path difference intensity ratio
+2024-01-27	evening	mcq	Polaroid rotation maximum
+2023-04-15	morning	mcq	Slit width first minimum
+2023-04-13	evening	mcq	Amplitude ratio intensity
+2023-04-10	evening	mcq	Phase difference intensity ratio
+2023-04-08	evening	mcq	Fringe width wavelength
+2023-04-06	evening	mcq	Phase difference assertion-reason
+2023-02-01	morning	mcq	Polarising sheets output
+2023-01-31	morning	mcq	Polaroid transmission
+2023-01-29	evening	mcq	Microscope resolving power
+2023-01-29	morning	num	Slit separation at first minimum
+2023-01-25	morning	num	Fifth fringe slit separation
+2023-01-24	morning	mcq	Brewster angle statements
+2022-07-30	evening	num	Two polaroids rotated
+2022-07-29	evening	num	Unpolarised light through polaroids
+2022-07-27	evening	num	Coherent source intensity ratio
+2022-07-26	morning	num	Fringe width in water
+2022-06-30	morning	num	Slit width ratio from extremes
+2022-06-29	morning	num	Fringe width new wavelength
+2022-06-28	evening	num	Glass plate fringe shift
+2022-06-28	morning	num	Telescope resolving power
+2022-06-26	evening	num	Galaxy speed from wavelength
+2022-06-25	evening	num	Intensity ratio value
+2022-06-25	evening	mcq	Light at Brewster angle
+2022-06-25	morning	num	Two beams phase intensities
+2022-06-24	evening	num	Maxima minima intensity ratio
+2021-08-27	evening	num	Maxima intensity from minima
+2021-07-27	morning	mcq	Source colour change fringes
+2021-07-25	morning	num	Varying slit separation
+2021-07-20	evening	num	Galaxy speed line shift
+2021-03-18	morning	num	First to third fringe distance
+2021-02-26	morning	num	Fringe separation
+2021-02-25	evening	mcq	Pinhole diffraction change
+2021-02-25	morning	num	Coherent sources intensity ratio
+2021-02-24	evening	mcq	Red to violet source
+2021-02-24	morning	num	Unequal slits intensity ratio
+2020-09-06	morning	mcq	Three-point intensity comparison
+2020-09-04	morning	num	Polariser energy per turn
+2020-09-03	evening	mcq	Phase difference after refraction
+2020-09-03	morning	num	Angular fringe width
+2020-09-02	evening	num	Fringe count wavelength change
+2020-09-02	morning	num	Path difference bright fringe
+2020-01-09	morning	num	Telescope lunar resolution
+2020-01-08	evening	num	Intensity ratio at path difference
+2020-01-07	evening	num	Fringe separation
+2020-01-07	morning	num	Analyser rotation zero intensity
+2020-01-07	morning	num	Second diffraction minimum angle
+2019-04-12	evening	mcq	Three polarisers intensity
+2019-04-12	morning	mcq	Thin film shifts central maximum
+2019-04-12	morning	mcq	Microscope resolvable separation
+2019-04-10	evening	mcq	Slit width intensity ratio
+2019-04-09	evening	mcq	Telescope limit of resolution
+2019-04-09	morning	mcq	Sheet thickness fringe shift
