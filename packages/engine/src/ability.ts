@@ -39,5 +39,13 @@ export function abilityBySubTopic(responses: Response[], subIds: string[], prior
   return Object.fromEntries(subIds.map(id => [id, estimateAbility(responses.filter(r => r.subTopicId === id), priorMean)]));
 }
 
-/** Percent of the exam's target level reached. */
-export const mastery = (theta: number, target: number) => Math.max(0, Math.min(100, Math.round((100 * theta) / target)));
+/**
+ * Mastery: how close the student is to the target depth. 100% at the target level, falling by
+ * 10 points for every 0.35 level short, 0% at 3.5 levels short. So 70% (strength) is about one
+ * level short and under 50% is more than 1.75 levels short.
+ * It used to be theta / target, which put a student two levels short of JEE Main at 75%, so the SWOT
+ * almost never showed weaknesses or threats.
+ */
+export const MASTERY_SPAN = 3.5;
+export const mastery = (theta: number, target: number) =>
+  Math.max(0, Math.min(100, Math.round(100 * (1 - (target - theta) / MASTERY_SPAN))));
