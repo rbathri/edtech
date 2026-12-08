@@ -1,0 +1,52 @@
+# Source: official JEE Advanced 2024 Paper 1, https://jeeadv.ac.in/past_qps/2024_1_English.pdf (read 2026-12-08). Facts only; topics are ours.
+Mathematics	1	single	m-diffeq	Functional equation with limit derivative
+Mathematics	2	single	m-stats-prob	True-false guessing probability
+Mathematics	3	single	m-trig	Trigonometric expression evaluation
+Mathematics	4	single	m-coord	Ellipse tangents triangle area
+Mathematics	5	multi	m-complex-quad	Complex number sets statements
+Mathematics	6	multi	m-matrices	Positive definite quadratic forms
+Mathematics	7	multi	m-3d	Distance-difference loci in space
+Mathematics	8	int	m-srf	Logarithm expression integer value
+Mathematics	9	int	m-complex-quad	Polynomial roots sum of squares
+Mathematics	10	int	m-matrices	Counting unit-determinant matrices
+Mathematics	11	int	m-pnc	Team formation with restrictions
+Mathematics	12	int	m-vectors	Vector plane parameter value
+Mathematics	13	int	m-stats-prob	Linear pmf variance value
+Mathematics	14	match	m-matrices	Matrix counting over roots
+Mathematics	15	match	m-coord	Circle tangent to line
+Mathematics	16	match	m-3d	Intersecting lines normal vector
+Mathematics	17	match	m-limits	Continuity differentiability piecewise functions
+Physics	1	single	p-units	Dimensionless quantity exponents
+Physics	2	single	p-magnetism	Line integral of magnetic field
+Physics	3	single	p-oscillations-waves	Bead oscillation angular frequency
+Physics	4	single	p-kinematics	Block position and momentum
+Physics	5	multi	p-atoms-nuclei	Bohr model harmonic potential
+Physics	6	multi	p-oscillations-waves	Composite string vibration modes
+Physics	7	multi	p-optics	Plano-convex beaker mirror image
+Physics	8	int	p-thermo	Temperature-dependent specific heat
+Physics	9	int	p-rotation	Disc angular speed after motor
+Physics	10	int	p-optics	Polaroid intensity ratio change
+Physics	11	int	p-oscillations-waves	Doppler effect frequency value
+Physics	12	int	p-solids-liquids	Tank draining time ratio
+Physics	13	int	p-rotation	Rod impulse rotation about pivot
+Physics	14	match	p-thermo	Monatomic gas cyclic process
+Physics	15	match	p-electrostatics	Capacitance of square metal plates
+Physics	16	match	p-optics	Refraction deviation in sphere
+Physics	17	match	p-emi-ac	LC circuit key switching
+Chemistry	1	single	c-basic	Gas pressure rms velocity ratio
+Chemistry	2	single	c-pblock	Nitrous acid disproportionation products
+Chemistry	3	single	c-biomolecules	Aspartame dipeptide structure
+Chemistry	4	single	c-coordination	Geometrical and ionization isomerism
+Chemistry	5	multi	c-atomic	Electron behaviour statements
+Chemistry	6	multi	c-oxygen	Cumene oxidation product reactions
+Chemistry	7	multi	c-bonding	Octet rule molecules
+Chemistry	8	int	c-thermo	Enthalpy change V-T diagram
+Chemistry	9	int	c-kinetics	Reaction order from mechanism
+Chemistry	10	int	c-oxygen	Aldol formaldehyde product groups
+Chemistry	11	int	c-coordination	Metal carbonyl isoelectronic species
+Chemistry	12	int	c-biomolecules	Glycerol ester soap yield
+Chemistry	13	int	c-coordination	Diamagnetic complex count
+Chemistry	14	match	c-redox-electro	Conductometric titration graph matching
+Chemistry	15	match	c-bonding	Xenon compounds VSEPR geometry
+Chemistry	16	match	c-goc	Reaction sequences product matching
+Chemistry	17	match	c-oxygen	Reaction sequences phenolic products

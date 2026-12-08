@@ -1,0 +1,55 @@
+# Source: official JEE Advanced 2026 Paper 2, https://jeeadv.ac.in/past_qps/2026_2_English.pdf (read 2026-12-08). Facts only; topics are ours.
+Mathematics	1	single	m-vectors	Vector area of triangle
+Mathematics	2	single	m-coord	Parabola tangent focus distance
+Mathematics	3	single	m-diffeq	First order differential equation solution
+Mathematics	4	single	m-integrals	Definite integral evaluation
+Mathematics	5	multi	m-limits	Polynomial derivative coefficients
+Mathematics	6	multi	m-sequences	AP quadratic integer roots
+Mathematics	7	multi	m-3d	Foot of perpendicular orthocentre
+Mathematics	8	multi	m-diffeq	ODE extrema and intersections
+Mathematics	9	multi	m-matrices	Matrix product Mobius transformation
+Mathematics	10	int	m-pnc	Counting constrained functions
+Mathematics	11	int	m-stats-prob	Expected value random selection
+Mathematics	12	int	m-stats-prob	Mean variance observations
+Mathematics	13	int	m-coord	Ellipse hyperbola intersection distance
+Mathematics	14	int	m-limits	Discontinuity greatest integer functions
+Mathematics	15	int	m-trig	Counting curve intersections
+Mathematics	16	num	m-integrals	Area between curves
+Mathematics	17	num	m-coord	Angle between ellipse tangents
+Mathematics	18	num	m-integrals	Area common to ellipses
+Physics	1	single	p-current	Drift velocity electron conduction
+Physics	2	single	p-atoms-nuclei	Radioactive decay heating liquid
+Physics	3	single	p-optics	Prism minimum deviation dispersion
+Physics	4	single	p-gravitation	Radial oscillation period central force
+Physics	5	multi	p-optics	Two isosceles prisms
+Physics	6	multi	p-magnetism	Charged particle electric magnetic fields
+Physics	7	multi	p-electrostatics	Locus equal potential points
+Physics	8	multi	p-rotation	Dipole rotation in field
+Physics	9	multi	p-thermo	Ideal gas thermodynamic processes
+Physics	10	int	p-experimental	Screw gauge diameter measurement
+Physics	11	num	p-experimental	Fractional error diffraction wavelength
+Physics	12	int	p-optics	Polarization angle refraction
+Physics	13	int	p-current	Galvanometer half deflection method
+Physics	14	int	p-units	New unit system conversion
+Physics	15	num	p-solids-liquids	Liquid height flowing chambers
+Physics	16	num	p-electrostatics	Capacitance change dielectric chambers
+Physics	17	num	p-rotation	Disk rotation after collision
+Physics	18	num	p-laws	Energy loss in collision
+Chemistry	1	single	c-redox-electro	Molar conductivity solubility AgCl
+Chemistry	2	single	c-bonding	ONO bond angle ordering
+Chemistry	3	single	c-biomolecules	Natural rubber ozonolysis product
+Chemistry	4	single	c-biomolecules	Artificial sweetener structure identification
+Chemistry	5	multi	c-kinetics	First order reaction graphs
+Chemistry	6	multi	c-bonding	Structure of compounds P Q R
+Chemistry	7	multi	c-periodicity	Periodic properties of elements
+Chemistry	8	multi	c-goc	Reaction sequence major products
+Chemistry	9	multi	c-biomolecules	Statements regarding sugars
+Chemistry	10	int	c-atomic	Hydrogen-like species wavelength transitions
+Chemistry	11	num	c-solutions	Freundlich adsorption acetic acid
+Chemistry	12	num	c-solutions	Boiling point elevation dissociation
+Chemistry	13	int	c-coordination	Cobalt complex faces counting
+Chemistry	14	int	c-biomolecules	Biodegradable copolymer mass
+Chemistry	15	num	c-solutions	Molar volume vapour liquid ratio
+Chemistry	16	num	c-solutions	Vapour phase mole fraction
+Chemistry	17	int	c-nitrogen	Kjeldahl ammonia neutralization volume
+Chemistry	18	num	c-purification	Carius sulphur estimation BaSO4

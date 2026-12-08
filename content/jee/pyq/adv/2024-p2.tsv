@@ -1,0 +1,52 @@
+# Source: official JEE Advanced 2024 Paper 2, https://jeeadv.ac.in/past_qps/2024_2_English.pdf (read 2026-12-08). Facts only; topics are ours.
+Mathematics	1	single	m-trig	Inverse trig principal values
+Mathematics	2	single	m-integrals	Area of bounded region
+Mathematics	3	single	m-limits	Limit with sine term
+Mathematics	4	single	m-limits	Zeros of piecewise function
+Mathematics	5	multi	m-limits	Limit with logarithmic terms
+Mathematics	6	multi	m-3d	Line meets plane at point
+Mathematics	7	multi	m-coord	Parabola tangents and triangle
+Mathematics	8	num	m-srf	Functional equation evaluation
+Mathematics	9	num	m-stats-prob	Conditional probability ball counting
+Mathematics	10	num	m-limits	Counting solutions of function
+Mathematics	11	num	m-vectors	Vector coefficient determination
+Mathematics	12	int	m-coord	Parabola normal and chord
+Mathematics	13	int	m-integrals	Piecewise integral root count
+Mathematics	14	int	m-pnc	Counting combinations of sets
+Mathematics	15	para	m-srf	Relation counting paragraph
+Mathematics	16	para	m-integrals	Definite trig integral evaluation
+Mathematics	17	para	m-integrals	Integral of squared sine
+Physics	1	single	p-emi-ac	Induced emf during entry
+Physics	2	single	p-gravitation	Orbital period with extra force
+Physics	3	single	p-atoms-nuclei	X-ray wavelength ratio
+Physics	4	single	p-magnetism	Current loop tilt angle
+Physics	5	multi	p-electrostatics	Dipole oscillation inside shell
+Physics	6	multi	p-solids-liquids	Ball buoyancy and emergence
+Physics	7	multi	p-magnetism	Ion deflection in magnetic field
+Physics	8	int	p-experimental	Maximum error in cone volume
+Physics	9	int	p-kinematics	Projectile and stone meeting time
+Physics	10	int	p-electrostatics	Flux through cylindrical surface
+Physics	11	int	p-optics	Prism minimum deviation angle
+Physics	12	int	p-electrostatics	Potential difference from charges
+Physics	13	int	p-solids-liquids	Soap bubble excess pressure
+Physics	14	para	p-optics	Oscillating slits fringe separation
+Physics	15	para	p-optics	Maximum fringe movement speed
+Physics	16	para	p-oscillations-waves	Centre of mass speed
+Physics	17	para	p-oscillations-waves	Amplitude after elastic collision
+Chemistry	1	single	c-atomic	Bohr model kinetic energy
+Chemistry	2	single	c-solutions	Oxidation states in nonstoichiometric oxide
+Chemistry	3	single	c-goc	Major product of sequence
+Chemistry	4	single	c-pblock	Fluorination of phosphorus pentachloride
+Chemistry	5	multi	c-redox-electro	Hydrazine electrochemical oxidation
+Chemistry	6	multi	c-goc	Reagent sequence for conversion
+Chemistry	7	multi	c-pblock	Compounds with peroxide linkage
+Chemistry	8	int	c-solutions	Acetic acid monolayer area
+Chemistry	9	int	c-solutions	Boiling point elevation comparison
+Chemistry	10	int	c-biomolecules	DNA strand separation energy
+Chemistry	11	int	c-kinetics	Uranium to lead decay age
+Chemistry	12	int	c-coordination	Tetrahedral species count
+Chemistry	13	int	c-goc	Methyl groups in product
+Chemistry	14	para	c-goc	Oxygen atoms in products
+Chemistry	15	para	c-biomolecules	Molecular weight of copolymer
+Chemistry	16	para	c-coordination	Potassium iodide moles required
+Chemistry	17	para	c-coordination	Zinc ions in complex
