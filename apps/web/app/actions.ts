@@ -98,13 +98,13 @@ export async function logoutAction() {
 
 // ---------- daily loop, mocks, reports (week 4) ----------
 
-const PURPOSES: Purpose[] = ['practice', 'revise', 'step_test', 'topic_mock', 'gate_mock', 'full_mock', 'final_mock'];
+const PURPOSES: Purpose[] = ['practice', 'revise', 'step_test', 'topic_mock', 'gate_mock', 'full_mock', 'final_mock', 'tier_practice'];
 
 export async function startSessionAction(fd: FormData) {
   const userId = await requireUserId();
   const purpose = String(fd.get('purpose')) as Purpose;
   if (!PURPOSES.includes(purpose)) throw new Error('bad request');
-  const id = await startSession(db(), userId, purpose, { subTopicId: fd.get('sub') ? String(fd.get('sub')) : undefined });
+  const id = await startSession(db(), userId, purpose, { subTopicId: fd.get('sub') ? String(fd.get('sub')) : undefined, tier: fd.get('tier') ? String(fd.get('tier')) : undefined });
   redirect(`/quiz/${id}`);
 }
 
@@ -113,6 +113,7 @@ export async function learnedAction() {
   await markLearned(db(), userId);
   redirect('/today');
 }
+
 
 export async function sessionStateAction(id: string) {
   const userId = await requireUserId();

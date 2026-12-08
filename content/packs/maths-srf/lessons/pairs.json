@@ -1,0 +1,86 @@
+[
+  {
+    "subTopicId": "pairs",
+    "level": 3,
+    "title": "Ordered pairs and coordinates",
+    "intro": "Your seat in a cinema hall is given by a row and a seat number, and row F seat 7 is not the same as row G seat 6. Pairs where the order matters are called ordered pairs. Today we learn how they work, how they mark points on a graph, and why they are the building blocks of relations and functions in Class 11 and 12.",
+    "sections": [
+      {
+        "heading": "Order matters",
+        "body": [
+          "An ordered pair (a, b) has a first entry a and a second entry b. Changing the order changes the pair: (2, 3) ≠ (3, 2).",
+          "This is different from a set, where {2, 3} = {3, 2}.",
+          "Two ordered pairs are equal only when both entries match: (a, b) = (c, d) means a = c and b = d. This gives two equations at once."
+        ]
+      },
+      {
+        "heading": "Points on a graph",
+        "body": [
+          "A point on a graph is an ordered pair (x, y). The first entry tells how far to go right (or left if negative); the second tells how far to go up (or down if negative).",
+          "The axes split the plane into four quadrants: I (+, +) top right, II (−, +) top left, III (−, −) bottom left, IV (+, −) bottom right.",
+          "Points on an axis are in no quadrant: (0, 4) lies on the y-axis and (−3, 0) lies on the x-axis."
+        ],
+        "diagram": { "type": "grid", "min": -5, "max": 5, "points": [ { "x": 3, "y": 2, "label": "(3, 2) Q I" }, { "x": -2, "y": 4, "label": "(−2, 4) Q II" }, { "x": -4, "y": -3, "label": "(−4, −3) Q III" }, { "x": 2, "y": -4, "label": "(2, −4) Q IV" } ], "caption": "One point in each quadrant. The signs of x and y decide the quadrant." }
+      },
+      {
+        "heading": "Distance from the axes",
+        "body": [
+          "The point (x, y) is |y| units away from the x-axis, because y tells how far up or down it is.",
+          "It is |x| units away from the y-axis.",
+          "So (2, −4) is 4 units from the x-axis and 2 units from the y-axis."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Equal ordered pairs",
+        "problem": "If (x + 2, y − 1) = (5, 4), find x and y.",
+        "steps": [
+          "First entries are equal: x + 2 = 5, so x = 3.",
+          "Second entries are equal: y − 1 = 4, so y = 5.",
+          "Check: (3 + 2, 5 − 1) = (5, 4)."
+        ],
+        "answer": "x = 3 and y = 5, so x + y = 8.",
+        "check": { "kind": "pairEquality", "a": 2, "b": 1, "c": 5, "d": 4, "expect": 8 }
+      },
+      {
+        "title": "Which quadrant?",
+        "problem": "In which quadrant does the point (−6, 3) lie?",
+        "steps": [
+          "x = −6 is negative, so the point is left of the y-axis.",
+          "y = 3 is positive, so it is above the x-axis.",
+          "Left and up is quadrant II, with signs (−, +)."
+        ],
+        "answer": "Second quadrant.",
+        "check": { "kind": "quadrant", "p": -6, "q": 3, "expect": "Second quadrant" }
+      },
+      {
+        "title": "Distance from an axis",
+        "problem": "How far is the point (5, −7) from the x-axis?",
+        "steps": [
+          "Distance from the x-axis is |y|.",
+          "Here y = −7.",
+          "|−7| = 7."
+        ],
+        "answer": "7 units.",
+        "check": { "kind": "distanceXAxis", "p": 5, "q": -7, "expect": 7 }
+      }
+    ],
+    "keyNotes": [
+      "(a, b) ≠ (b, a) unless a = b.",
+      "(a, b) = (c, d) ⇔ a = c and b = d.",
+      "Quadrants: I (+, +), II (−, +), III (−, −), IV (+, −).",
+      "Distance of (x, y) from the x-axis is |y|; from the y-axis is |x|.",
+      "Ordered pairs build the Cartesian product, relations and functions later."
+    ],
+    "applications": [
+      { "title": "Maps and GPS", "text": "Latitude and longitude form an ordered pair. Swapping them sends you to a completely different place." },
+      { "title": "Chess and seating", "text": "e4 in chess and F7 in a cinema hall are ordered pairs: column first, then row." }
+    ],
+    "mistakes": [
+      "Treating (2, 3) and (3, 2) as the same.",
+      "Saying the distance of (x, y) from the x-axis is |x|.",
+      "Putting points on an axis into a quadrant."
+    ]
+  }
+]

@@ -3,7 +3,7 @@ import { db } from '@/lib/db';
 import { requireUserId } from '@/lib/session';
 import { nextStep } from '@/lib/nav';
 import { today } from '@/lib/progress';
-import { startSessionAction, learnedAction, rateStepAction } from '../actions';
+import { startSessionAction, rateStepAction } from '../actions';
 import { stepToRate } from '@/lib/feedback';
 
 export const dynamic = 'force-dynamic';
@@ -17,6 +17,7 @@ export default async function Today({ searchParams }: { searchParams: Promise<{ 
   const t = await today(db(), userId);
   if (!t) redirect('/swot');
   const { learn } = await searchParams;
+  if (learn) redirect('/learn');
   const toRate = await stepToRate(db(), userId);
   if (!t.focus) return (
     <div className="panel">
@@ -49,27 +50,11 @@ export default async function Today({ searchParams }: { searchParams: Promise<{ 
             <span className="tick">{k.done ? '✓' : ''}</span>
             <div><b>{{ learn: 'Learn', practice: 'Practise', test: 'Step test', revise: 'Revise' }[k.kind]}</b> <span className="small mute">· {hm(k.minutes)}</span><small>{k.text}</small></div>
             {k.kind === 'learn'
-              ? <a className={k.done ? "ghost" : "pri"} href="/today?learn=1#learn">{k.done ? 'Again' : 'Start'}</a>
+              ? <a className={k.done ? "ghost" : "pri"} href="/learn">{k.done ? 'Again' : 'Start'}</a>
               : <form action={startSessionAction}><input type="hidden" name="purpose" value={purpose[k.kind]} /><button className={k.done ? 'ghost' : 'pri'}>{k.done ? 'Again' : 'Start'}</button></form>}
           </li>
         ))}
       </ul>
-      {learn && t.note && (
-        <div className="panel" id="learn">
-          <h2 style={{ marginTop: 0 }}>{t.note.title}</h2>
-          <ul>{t.note.points.map((p, i) => <li key={i}>{p}</li>)}</ul>
-          {t.note.example && <div className="formula"><b>Example.</b> {t.note.example}</div>}
-          {t.example && (
-            <>
-              <h3>Worked example at level {f.level}</h3>
-              <p style={{ fontSize: 18 }}>{t.example.stem}</p>
-              <ol type="A">{t.example.options.map((o, i) => <li key={i}>{o}</li>)}</ol>
-              <details className="sol"><summary>Show the answer</summary><p><b>Answer: {'ABCD'[t.example.answerIndex]}.</b> {t.example.solution}</p></details>
-            </>
-          )}
-          <form action={learnedAction} className="acts"><button className="pri">Done learning</button></form>
-        </div>
-      )}
       <div className="panel">
         <h3 style={{ marginTop: 0 }}>This step in the climb</h3>
         {Math.abs(t.stepsAhead) >= 3 && <p className="small note">You are {Math.abs(t.stepsAhead)} steps {t.stepsAhead > 0 ? 'ahead of' : 'behind'} the plan. <a href="/plan#rebuild">Rebuild it from your latest levels</a>.</p>}

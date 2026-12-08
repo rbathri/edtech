@@ -1,0 +1,222 @@
+[
+  {
+    "subTopicId": "numsets",
+    "title": "Number sets and intervals",
+    "groups": [
+      { "heading": "The families", "items": [
+        { "f": "N = {1, 2, 3, …}, W = {0, 1, 2, …}, Z = {…, −1, 0, 1, …}", "note": "0 is whole, not natural" },
+        { "f": "Q = {p/q : p, q ∈ Z, q ≠ 0}", "note": "every integer is rational" },
+        { "f": "N ⊂ W ⊂ Z ⊂ Q ⊂ R", "note": "R = rationals and irrationals (√2, π)" }
+      ] },
+      { "heading": "Counting integers (a < b integers)", "items": [
+        { "f": "From −a to b inclusive: a + b + 1", "note": "negatives, zero, positives" },
+        { "f": "[a, b]: b − a + 1    [a, b) or (a, b]: b − a    (a, b): b − a − 1", "note": "each round bracket drops one end" },
+        { "f": "Overlap of intervals: larger left end to smaller right end", "note": "" }
+      ] },
+      { "heading": "Absolute value", "items": [
+        { "f": "|x − p| ≤ q ⇔ p − q ≤ x ≤ p + q", "note": "distance from p at most q" },
+        { "f": "|x − p| < q ⇔ p − q < x < p + q", "note": "ends left out" }
+      ] }
+    ]
+  },
+  {
+    "subTopicId": "setbasic",
+    "title": "Sets: basics",
+    "groups": [
+      { "heading": "Notation", "items": [
+        { "f": "a ∈ A, a ∉ A", "note": "belongs, does not belong" },
+        { "f": "Roster {1, 2, 3}; set-builder {x : rule}", "note": "each element written once" },
+        { "f": "n(∅) = 0, n({0}) = 1, n({∅}) = 1", "note": "" }
+      ] },
+      { "heading": "Counting from a rule", "items": [
+        { "f": "Multiples of k in 1 … b: ⌊b/k⌋", "note": "" },
+        { "f": "Multiples of k in a … b: ⌊b/k⌋ − ⌊(a − 1)/k⌋", "note": "or (last − first)/k + 1" }
+      ] },
+      { "heading": "Types", "items": [
+        { "f": "Equal: same elements. Equivalent: n(A) = n(B)", "note": "equal ⇒ equivalent, not the other way" }
+      ] }
+    ]
+  },
+  {
+    "subTopicId": "setop",
+    "title": "Subsets, union and intersection",
+    "groups": [
+      { "heading": "Definitions", "items": [
+        { "f": "A ⊆ B ⇔ every element of A is in B", "note": "∅ ⊆ A and A ⊆ A always" },
+        { "f": "A ∪ B = {x : x ∈ A or x ∈ B}", "note": "" },
+        { "f": "A ∩ B = {x : x ∈ A and x ∈ B}", "note": "disjoint: A ∩ B = ∅" }
+      ] },
+      { "heading": "Laws", "items": [
+        { "f": "A ⊆ B ⇒ A ∪ B = B and A ∩ B = A", "note": "" },
+        { "f": "A ∪ B = B ∪ A, A ∩ B = B ∩ A", "note": "commutative" },
+        { "f": "A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C)", "note": "distributive" }
+      ] },
+      { "heading": "Common multiples", "items": [
+        { "f": "Multiples of both p and q = multiples of lcm(p, q)", "note": "count: ⌊N/lcm(p, q)⌋" }
+      ] }
+    ]
+  },
+  {
+    "subTopicId": "venn",
+    "title": "Venn diagrams and counting",
+    "groups": [
+      { "heading": "Complement and difference", "items": [
+        { "f": "n(A′) = n(U) − n(A)", "note": "A ∪ A′ = U, A ∩ A′ = ∅" },
+        { "f": "A − B = A ∩ B′, n(A − B) = n(A) − n(A ∩ B)", "note": "only A" }
+      ] },
+      { "heading": "Two sets", "items": [
+        { "f": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)", "note": "at least one" },
+        { "f": "n(A′ ∩ B′) = n(U) − n(A ∪ B)", "note": "neither (De Morgan)" },
+        { "f": "Exactly one = n(A) + n(B) − 2n(A ∩ B)", "note": "" },
+        { "f": "max(0, n(A) + n(B) − n(U)) ≤ n(A ∩ B) ≤ min(n(A), n(B))", "note": "least and greatest overlap" }
+      ] },
+      { "heading": "De Morgan’s laws", "items": [
+        { "f": "(A ∪ B)′ = A′ ∩ B′", "note": "" },
+        { "f": "(A ∩ B)′ = A′ ∪ B′", "note": "" }
+      ] },
+      { "heading": "Three sets", "items": [
+        { "f": "n(A ∪ B ∪ C) = Σn(A) − Σn(A ∩ B) + n(A ∩ B ∩ C)", "note": "singles in, pairs out, triple in" },
+        { "f": "Exactly two = Σn(A ∩ B) − 3n(A ∩ B ∩ C)", "note": "" },
+        { "f": "Exactly one = Σn(A) − 2Σn(A ∩ B) + 3n(A ∩ B ∩ C)", "note": "" }
+      ] }
+    ]
+  },
+  {
+    "subTopicId": "pairs",
+    "title": "Ordered pairs and coordinates",
+    "groups": [
+      { "heading": "Pairs", "items": [
+        { "f": "(a, b) = (c, d) ⇔ a = c and b = d", "note": "order matters" }
+      ] },
+      { "heading": "The plane", "items": [
+        { "f": "Quadrants: I (+, +), II (−, +), III (−, −), IV (+, −)", "note": "points on axes are in none" },
+        { "f": "Distance of (x, y) from x-axis = |y|, from y-axis = |x|", "note": "" }
+      ] }
+    ]
+  },
+  {
+    "subTopicId": "power",
+    "title": "Power set and Cartesian product",
+    "groups": [
+      { "heading": "Power set (n(A) = n)", "items": [
+        { "f": "n(P(A)) = 2ⁿ", "note": "each element in or out" },
+        { "f": "Proper subsets 2ⁿ − 1; proper non-empty 2ⁿ − 2", "note": "" },
+        { "f": "Subsets with exactly k elements: C(n, k)", "note": "Σ C(n, k) = 2ⁿ" },
+        { "f": "At least 2 elements: 2ⁿ − n − 1", "note": "" },
+        { "f": "r elements forced in (or out): 2ⁿ⁻ʳ", "note": "" }
+      ] },
+      { "heading": "Pairs of subsets of an n-set", "items": [
+        { "f": "X ⊆ Y: 3ⁿ;  X ∩ Y = ∅: 3ⁿ;  all pairs: 4ⁿ", "note": "" },
+        { "f": "|X ∩ Y| = k: C(n, k) · 3ⁿ⁻ᵏ", "note": "" },
+        { "f": "Even-sized = odd-sized = 2ⁿ⁻¹", "note": "n ≥ 1" }
+      ] },
+      { "heading": "Cartesian product", "items": [
+        { "f": "n(A × B) = n(A) · n(B)", "note": "A × B ≠ B × A in general" },
+        { "f": "A × (B ∪ C) = (A × B) ∪ (A × C), A × (B ∩ C) = (A × B) ∩ (A × C)", "note": "" },
+        { "f": "(A × B) ∩ (B × A) = (A ∩ B) × (A ∩ B)", "note": "size n(A ∩ B)²" }
+      ] }
+    ]
+  },
+  {
+    "subTopicId": "rel",
+    "title": "Relations",
+    "groups": [
+      { "heading": "Basics", "items": [
+        { "f": "R ⊆ A × B; a R b ⇔ (a, b) ∈ R", "note": "" },
+        { "f": "Domain = first entries, range = second entries, co-domain = B", "note": "range ⊆ co-domain" },
+        { "f": "R⁻¹ = {(b, a) : (a, b) ∈ R}", "note": "domain and range swap" }
+      ] },
+      { "heading": "Counting (n(A) = m, n(B) = n)", "items": [
+        { "f": "Relations A → B: 2^(mn); on an n-set: 2^(n²)", "note": "" },
+        { "f": "With exactly k pairs: C(mn, k)", "note": "" },
+        { "f": "a divides b on {1 … n}: Σ ⌊n/a⌋ pairs", "note": "" },
+        { "f": "b = a + k on {1 … n}: n − k pairs", "note": "" }
+      ] },
+      { "heading": "Closures and composition", "items": [
+        { "f": "(a, c) ∈ S ∘ R ⇔ some b with (a, b) ∈ R, (b, c) ∈ S", "note": "R first, then S" },
+        { "f": "Transitive closure: add (a, c) for every chain, repeat", "note": "" }
+      ] }
+    ]
+  },
+  {
+    "subTopicId": "types",
+    "title": "Types of relations",
+    "groups": [
+      { "heading": "Properties", "items": [
+        { "f": "Reflexive: (a, a) ∈ R ∀a", "note": "" },
+        { "f": "Symmetric: (a, b) ∈ R ⇒ (b, a) ∈ R", "note": "" },
+        { "f": "Transitive: (a, b), (b, c) ∈ R ⇒ (a, c) ∈ R", "note": "" },
+        { "f": "Equivalence = reflexive + symmetric + transitive", "note": "classes partition A" }
+      ] },
+      { "heading": "Counting on an n-set", "items": [
+        { "f": "Reflexive: 2^(n² − n)", "note": "" },
+        { "f": "Symmetric: 2^(n(n + 1)/2)", "note": "" },
+        { "f": "Reflexive and symmetric: 2^(n(n − 1)/2)", "note": "" },
+        { "f": "Reflexive and antisymmetric: 3^(n(n − 1)/2)", "note": "" },
+        { "f": "Equivalence relations: Bell numbers 1, 2, 5, 15, 52", "note": "n = 1 to 5" },
+        { "f": "Pairs in an equivalence relation: Σ (class size)²", "note": "" }
+      ] }
+    ]
+  },
+  {
+    "subTopicId": "fun",
+    "title": "Functions",
+    "groups": [
+      { "heading": "Definition", "items": [
+        { "f": "f : A → B: every x ∈ A has exactly one f(x) ∈ B", "note": "range ⊆ co-domain" },
+        { "f": "Linear f(x) = ax + b: a = [f(x₂) − f(x₁)]/(x₂ − x₁), b = f(x₁) − a·x₁", "note": "" }
+      ] },
+      { "heading": "Domain", "items": [
+        { "f": "√(expression): expression ≥ 0; denominator ≠ 0", "note": "" },
+        { "f": "√(c − x²): −√c ≤ x ≤ √c", "note": "" },
+        { "f": "(x − p)(q − x) ≥ 0 ⇔ p ≤ x ≤ q;  (x − p)(x − q) ≥ 0 ⇔ x ≤ p or x ≥ q", "note": "p < q" }
+      ] },
+      { "heading": "Range and special functions", "items": [
+        { "f": "a(x − h)² + k, a > 0: range [k, ∞)", "note": "complete the square" },
+        { "f": "⌊x⌋ = n ⇔ n ≤ x < n + 1", "note": "⌊−1.2⌋ = −2" },
+        { "f": "f(x) with f(1 − x): put x → 1 − x and solve the pair", "note": "functional equations" }
+      ] }
+    ]
+  },
+  {
+    "subTopicId": "onto",
+    "title": "One-one and onto functions",
+    "groups": [
+      { "heading": "Definitions", "items": [
+        { "f": "One-one: f(x₁) = f(x₂) ⇒ x₁ = x₂", "note": "horizontal line test" },
+        { "f": "Onto: range = co-domain", "note": "" },
+        { "f": "Bijection = one-one + onto ⇔ inverse exists", "note": "" }
+      ] },
+      { "heading": "Counting (m inputs, n outputs)", "items": [
+        { "f": "All functions: nᵐ", "note": "outputs to the power inputs" },
+        { "f": "One-one: n!/(n − m)!", "note": "0 if m > n" },
+        { "f": "Onto 2 outputs: 2ᵐ − 2; onto 3 outputs: 3ᵐ − 3·2ᵐ + 3", "note": "inclusion-exclusion" },
+        { "f": "Bijections of an n-set: n!", "note": "" }
+      ] },
+      { "heading": "Special functions on {1 … n}", "items": [
+        { "f": "Derangements Dₙ: 0, 1, 2, 9, 44; Dₙ = (n − 1)(Dₙ₋₁ + Dₙ₋₂)", "note": "f(i) ≠ i" },
+        { "f": "Strictly increasing m-set → n-set: C(n, m); non-decreasing: C(n + m − 1, m)", "note": "" }
+      ] }
+    ]
+  },
+  {
+    "subTopicId": "comp",
+    "title": "Composition and inverse",
+    "groups": [
+      { "heading": "Composition", "items": [
+        { "f": "(f ∘ g)(x) = f(g(x))", "note": "g first" },
+        { "f": "f ∘ g ≠ g ∘ f in general", "note": "" },
+        { "f": "Domain of f ∘ g: x ∈ dom g and g(x) ∈ dom f", "note": "" }
+      ] },
+      { "heading": "Inverse", "items": [
+        { "f": "f⁻¹(k) = the x with f(x) = k", "note": "" },
+        { "f": "f(x) = ax + b ⇒ f⁻¹(x) = (x − b)/a", "note": "a ≠ 0" },
+        { "f": "f⁻¹ ∘ f = identity, (f ∘ g)⁻¹ = g⁻¹ ∘ f⁻¹", "note": "order reverses" }
+      ] },
+      { "heading": "Repeated composition of f(x) = ax + b", "items": [
+        { "f": "f∘f(x) = a²x + b(a + 1)", "note": "" },
+        { "f": "f∘f∘f(x) = a³x + b(a² + a + 1)", "note": "" }
+      ] }
+    ]
+  }
+]

@@ -1,0 +1,555 @@
+[
+  {
+    "subTopicId": "types",
+    "level": 6,
+    "title": "Reflexive, symmetric and transitive relations",
+    "intro": "Some relations have special habits. “Is equal to” relates every number to itself. “Is a sibling of” works both ways. “Is taller than” passes along a chain. These three habits are called reflexive, symmetric and transitive, and they are the heart of the Class 12 chapter on relations. Today we learn to test each one, using arrow diagrams to see them.",
+    "sections": [
+      {
+        "heading": "Reflexive",
+        "body": [
+          "R on A is reflexive if (a, a) ∈ R for every a in A. Every element is related to itself.",
+          "In an arrow diagram, every element has a small loop.",
+          "To test it, list A and check that each (a, a) is present. One missing loop is enough to fail."
+        ]
+      },
+      {
+        "heading": "Symmetric",
+        "body": [
+          "R is symmetric if whenever (a, b) ∈ R, also (b, a) ∈ R.",
+          "In an arrow diagram, every arrow between two different elements comes with a return arrow.",
+          "Loops do not matter for symmetry, since (a, a) reversed is itself."
+        ]
+      },
+      {
+        "heading": "Transitive",
+        "body": [
+          "R is transitive if (a, b) ∈ R and (b, c) ∈ R together force (a, c) ∈ R.",
+          "In an arrow diagram, every two-step path a → b → c has a direct shortcut a → c.",
+          "Careful: if (a, b) and (b, a) are in R, transitivity needs (a, a) as well."
+        ],
+        "diagram": {
+          "type": "arrow",
+          "nodes": [
+            "1",
+            "2",
+            "3"
+          ],
+          "edges": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "caption": "R has loops at 1, 2, 3 (reflexive) and return arrows (symmetric), but 1 → 2 → 3 has no shortcut 1 → 3, so R is not transitive."
+        }
+      },
+      {
+        "heading": "Counting reflexive relations",
+        "body": [
+          "On an n-element set, A × A has n² pairs. A reflexive relation must contain the n diagonal pairs (a, a); the other n² − n pairs are free.",
+          "So there are 2^(n² − n) reflexive relations."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Test all three",
+        "problem": "On A = {1, 2, 3}, R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1), (2, 3), (3, 2)}. Is R reflexive, symmetric, transitive?",
+        "steps": [
+          "Reflexive: (1, 1), (2, 2), (3, 3) are all present. Yes.",
+          "Symmetric: (1, 2) has (2, 1), and (2, 3) has (3, 2). Yes.",
+          "Transitive: (1, 2) and (2, 3) are in R, but (1, 3) is not. No."
+        ],
+        "answer": "Reflexive and symmetric, but not transitive.",
+        "check": {
+          "kind": "compute",
+          "expr": "(() => { const R = [[1,1],[2,2],[3,3],[1,2],[2,1],[2,3],[3,2]]; return [isReflexive([1,2,3], R), isSymmetric(R), isTransitive(R)].join(','); })()",
+          "expect": "true,true,false",
+          "silent": true
+        }
+      },
+      {
+        "title": "Counting reflexive relations",
+        "problem": "How many reflexive relations are there on a set with 3 elements?",
+        "steps": [
+          "A × A has 3² = 9 pairs.",
+          "The 3 diagonal pairs must be in. The other 9 − 3 = 6 pairs are free.",
+          "2⁶ = 64."
+        ],
+        "answer": "64 reflexive relations.",
+        "check": {
+          "kind": "reflexive",
+          "m": 3,
+          "expect": 64
+        }
+      },
+      {
+        "title": "A number relation",
+        "problem": "On Z, R = {(a, b) : a − b is even}. Is R reflexive, symmetric and transitive?",
+        "steps": [
+          "Reflexive: a − a = 0, which is even. Yes.",
+          "Symmetric: if a − b is even, then b − a = −(a − b) is even too. Yes.",
+          "Transitive: if a − b and b − c are even, then a − c = (a − b) + (b − c) is a sum of evens, so even. Yes."
+        ],
+        "answer": "R is reflexive, symmetric and transitive.",
+        "check": {
+          "kind": "compute",
+          "expr": "(() => { const A = range(-4, 4); const R = cart(A, A).filter(([a, b]) => (a - b) % 2 === 0); return [isReflexive(A, R), isSymmetric(R), isTransitive(R)].join(','); })()",
+          "expect": "true,true,true",
+          "silent": true
+        }
+      }
+    ],
+    "keyNotes": [
+      "Reflexive: (a, a) ∈ R for every a ∈ A.",
+      "Symmetric: (a, b) ∈ R ⇒ (b, a) ∈ R.",
+      "Transitive: (a, b), (b, c) ∈ R ⇒ (a, c) ∈ R.",
+      "One counter-example is enough to show a property fails.",
+      "Reflexive relations on an n-set: 2^(n² − n)."
+    ],
+    "applications": [
+      {
+        "title": "Same class",
+        "text": "“Is in the same class as” is reflexive, symmetric and transitive. That is why a school can split students into classes."
+      },
+      {
+        "title": "Is older than",
+        "text": "“Is older than” is transitive but not symmetric and not reflexive."
+      }
+    ],
+    "mistakes": [
+      "Checking only some elements for reflexivity.",
+      "Forgetting that (a, b), (b, a) in a transitive relation forces (a, a).",
+      "Saying a relation is transitive without checking every two-step path."
+    ]
+  },
+  {
+    "subTopicId": "types",
+    "level": 7,
+    "title": "Counting symmetric relations",
+    "intro": "How many symmetric relations does a set have? Listing them is hopeless even for small sets, but a clean idea makes it easy: a symmetric relation makes one decision for each diagonal pair and one decision for each unordered pair {a, b}. Today we turn that idea into formulas that CUET and JEE Main use directly.",
+    "sections": [
+      {
+        "heading": "Decisions, not pairs",
+        "body": [
+          "In a symmetric relation, (a, b) and (b, a) are either both in or both out. So they count as one decision.",
+          "The n diagonal pairs (a, a) are each their own decision.",
+          "Off the diagonal there are n² − n ordered pairs, forming (n² − n) ÷ 2 = n(n − 1)/2 unordered pairs."
+        ],
+        "diagram": {
+          "type": "table",
+          "head": [
+            "",
+            "1",
+            "2",
+            "3"
+          ],
+          "rows": [
+            [
+              "1",
+              "d",
+              "p",
+              "q"
+            ],
+            [
+              "2",
+              "p",
+              "d",
+              "r"
+            ],
+            [
+              "3",
+              "q",
+              "r",
+              "d"
+            ]
+          ],
+          "highlight": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "caption": "For a symmetric relation on {1, 2, 3}, the three diagonal cells (d) are free, and each mirrored pair of cells (p, q, r) is one decision: 3 + 3 = 6 decisions."
+        }
+      },
+      {
+        "heading": "The formulas",
+        "body": [
+          "Symmetric relations: n diagonal decisions + n(n − 1)/2 pair decisions = n(n + 1)/2 decisions, so 2^(n(n + 1)/2) relations.",
+          "Reflexive and symmetric: the diagonal is forced in, leaving 2^(n(n − 1)/2) relations.",
+          "Check with n = 2: symmetric 2³ = 8, reflexive and symmetric 2¹ = 2."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Symmetric on 3 elements",
+        "problem": "How many symmetric relations are there on {1, 2, 3}?",
+        "steps": [
+          "Diagonal decisions: 3.",
+          "Unordered pairs {1, 2}, {1, 3}, {2, 3}: 3 decisions.",
+          "Total decisions 6, so 2⁶ = 64 relations."
+        ],
+        "answer": "64 symmetric relations.",
+        "check": {
+          "kind": "symmetric",
+          "m": 3,
+          "expect": 64
+        }
+      },
+      {
+        "title": "Reflexive and symmetric",
+        "problem": "How many relations on a 4-element set are both reflexive and symmetric?",
+        "steps": [
+          "The 4 diagonal pairs are forced in.",
+          "Unordered pairs: 4 × 3 ÷ 2 = 6 decisions.",
+          "2⁶ = 64."
+        ],
+        "answer": "64 relations.",
+        "check": {
+          "kind": "reflSym",
+          "m": 4,
+          "expect": 64
+        }
+      },
+      {
+        "title": "Symmetric on 2 elements",
+        "problem": "List the number of symmetric relations on {a, b}, and explain why it is 8.",
+        "steps": [
+          "Decisions: (a, a), (b, b) and the pair {(a, b), (b, a)}.",
+          "3 decisions, each in or out.",
+          "2³ = 8."
+        ],
+        "answer": "8 symmetric relations.",
+        "check": {
+          "kind": "symmetric",
+          "m": 2,
+          "expect": 8
+        }
+      }
+    ],
+    "keyNotes": [
+      "Symmetric: (a, b) and (b, a) are decided together.",
+      "Symmetric relations on an n-set: 2^(n(n + 1)/2).",
+      "Reflexive and symmetric: 2^(n(n − 1)/2).",
+      "Reflexive: 2^(n² − n). All relations: 2^(n²).",
+      "Test any formula on n = 2."
+    ],
+    "applications": [
+      {
+        "title": "Friendships",
+        "text": "On many apps, “is a friend of” is symmetric: both people must agree. A network design counts possible friend graphs this way."
+      },
+      {
+        "title": "Road networks",
+        "text": "Two-way roads between towns form a symmetric relation; one-way roads do not."
+      }
+    ],
+    "mistakes": [
+      "Counting (a, b) and (b, a) as separate decisions.",
+      "Forgetting the diagonal pairs are free in a symmetric relation.",
+      "Mixing up n(n + 1)/2 and n(n − 1)/2."
+    ]
+  },
+  {
+    "subTopicId": "types",
+    "level": 8,
+    "title": "Equivalence relations and equivalence classes",
+    "intro": "A relation that is reflexive, symmetric and transitive is called an equivalence relation, and it does something remarkable: it splits the set into separate groups called equivalence classes. Today we see how the classes arise, find them for number relations, and count equivalence relations on small sets. This is a favourite of Class 12 boards and JEE Main.",
+    "sections": [
+      {
+        "heading": "Equivalence relations split a set",
+        "body": [
+          "An equivalence relation is reflexive, symmetric and transitive.",
+          "The class of a, written [a], is the set of everything related to a. Two classes are either the same or do not overlap at all.",
+          "So the classes split A into separate groups that cover all of A. Such a split is called a partition."
+        ],
+        "diagram": {
+          "type": "table",
+          "head": [
+            "Class",
+            "Elements of A = {0, …, 10}",
+            "Remainder on ÷ 3"
+          ],
+          "rows": [
+            [
+              "[0]",
+              "0, 3, 6, 9",
+              "0"
+            ],
+            [
+              "[1]",
+              "1, 4, 7, 10",
+              "1"
+            ],
+            [
+              "[2]",
+              "2, 5, 8",
+              "2"
+            ]
+          ],
+          "caption": "a R b when 3 divides a − b. Each row is one equivalence class; the rows never share an element and together hold all of A."
+        }
+      },
+      {
+        "heading": "Every partition is an equivalence relation",
+        "body": [
+          "Going the other way, any split of A into groups gives an equivalence relation: relate two elements when they are in the same group.",
+          "So counting equivalence relations on A means counting the ways to split A into groups.",
+          "For 1, 2, 3, 4 and 5 elements, the counts are 1, 2, 5, 15 and 52. These are the Bell numbers."
+        ]
+      },
+      {
+        "heading": "Pairs in an equivalence relation",
+        "body": [
+          "A class with k elements contributes k² ordered pairs, because every element of the class is related to every element, itself included.",
+          "So the number of pairs is the sum of the squares of the class sizes."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Find the classes",
+        "problem": "On A = {0, 1, 2, …, 10}, R = {(a, b) : 3 divides a − b}. Find the equivalence classes.",
+        "steps": [
+          "a − b divisible by 3 means a and b leave the same remainder when divided by 3.",
+          "Remainder 0: [0] = {0, 3, 6, 9}. Remainder 1: [1] = {1, 4, 7, 10}. Remainder 2: [2] = {2, 5, 8}.",
+          "The three classes cover A and do not overlap."
+        ],
+        "answer": "[0] = {0, 3, 6, 9}, [1] = {1, 4, 7, 10}, [2] = {2, 5, 8}: 3 classes.",
+        "check": {
+          "kind": "compute",
+          "expr": "n(range(0, 10).map(a => a % 3))",
+          "expect": 3
+        }
+      },
+      {
+        "title": "Count the equivalence relations",
+        "problem": "How many equivalence relations are there on {1, 2, 3}?",
+        "steps": [
+          "Count the ways to split {1, 2, 3} into groups.",
+          "One group: {1, 2, 3}. Three singles: {1}{2}{3}. One pair and a single: {1, 2}{3}, {1, 3}{2}, {2, 3}{1}.",
+          "Total: 1 + 1 + 3 = 5."
+        ],
+        "answer": "5 equivalence relations.",
+        "check": {
+          "kind": "equivalences",
+          "m": 3,
+          "expect": 5
+        }
+      },
+      {
+        "title": "Pairs from class sizes",
+        "problem": "An equivalence relation on a 6-element set has classes of sizes 3, 2 and 1. How many ordered pairs does it contain?",
+        "steps": [
+          "Each class of size k gives k² pairs.",
+          "3² + 2² + 1² = 9 + 4 + 1.",
+          "= 14."
+        ],
+        "answer": "14 pairs.",
+        "check": {
+          "kind": "compute",
+          "expr": "(() => { const cls = [[1,2,3],[4,5],[6]]; return cart(range(1,6), range(1,6)).filter(([a, b]) => cls.some(c => c.includes(a) && c.includes(b))).length; })()",
+          "expect": 14
+        }
+      }
+    ],
+    "keyNotes": [
+      "Equivalence relation = reflexive + symmetric + transitive.",
+      "Equivalence classes never overlap and together cover A.",
+      "Equivalence relations on A ↔ partitions of A.",
+      "Bell numbers: 1, 2, 5, 15, 52 for n = 1 to 5.",
+      "Pairs = sum of (class size)²."
+    ],
+    "applications": [
+      {
+        "title": "Clock time",
+        "text": "13:00 and 1 pm are equivalent on a 12-hour clock: hours are grouped into classes by remainder on division by 12."
+      },
+      {
+        "title": "Grouping students",
+        "text": "Splitting a class into sections is a partition, and “in the same section as” is the matching equivalence relation."
+      }
+    ],
+    "mistakes": [
+      "Forgetting the (a, a) pairs when counting pairs in a class.",
+      "Letting classes overlap.",
+      "Using 2ⁿ or n! for the number of equivalence relations."
+    ]
+  },
+  {
+    "subTopicId": "types",
+    "level": 9,
+    "title": "The smallest equivalence relation and harder counting",
+    "intro": "JEE Advanced asks for the smallest equivalence relation that contains some given pairs, and for counts of relations with two or three properties at once. Both questions are solved by thinking in classes rather than pairs. Today we learn to turn given pairs into classes, and to count relations property by property.",
+    "sections": [
+      {
+        "heading": "From pairs to classes",
+        "body": [
+          "Each given pair (a, b) says a and b must be in the same class. Join them.",
+          "Joining is chained by transitivity: (1, 2) and (2, 3) put 1, 2, 3 all in one class.",
+          "Every element not mentioned stays in a class by itself. Then the smallest equivalence relation has Σ (class size)² pairs."
+        ],
+        "diagram": {
+          "type": "arrow",
+          "nodes": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "caption": "Given (1, 2) and (2, 3), the chain joins 1, 2 and 3 into one class; 4 stays alone. Classes {1, 2, 3} and {4} give 9 + 1 = 10 pairs."
+        }
+      },
+      {
+        "heading": "Counting with two properties",
+        "body": [
+          "Reflexive and symmetric: 2^(n(n − 1)/2). Reflexive only: 2^(n² − n). Symmetric only: 2^(n(n + 1)/2).",
+          "Reflexive and antisymmetric (never both (a, b) and (b, a) for a ≠ b): the diagonal is forced, and each unordered pair has 3 options: neither, (a, b) only, or (b, a) only. So 3^(n(n − 1)/2).",
+          "Transitive relations have no simple formula; for small sets, count them by cases or by brute force."
+        ]
+      },
+      {
+        "heading": "Adding the fewest pairs",
+        "body": [
+          "To make a given relation an equivalence relation, form the classes, then add every pair inside each class that is missing.",
+          "The number added = Σ (class size)² − (pairs already there)."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Smallest equivalence relation",
+        "problem": "On A = {1, 2, 3, 4}, how many ordered pairs are in the smallest equivalence relation containing (1, 2) and (2, 3)?",
+        "steps": [
+          "(1, 2) and (2, 3) put 1, 2, 3 in one class. 4 is alone.",
+          "Classes: {1, 2, 3} and {4}.",
+          "Pairs: 3² + 1² = 10."
+        ],
+        "answer": "10 pairs.",
+        "check": {
+          "kind": "eqClosure",
+          "m": 4,
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "expect": 10
+        }
+      },
+      {
+        "title": "Pairs to add",
+        "problem": "On A = {1, 2, 3, 4, 5}, R = {(1, 2), (3, 4)}. How many pairs must be added to make R an equivalence relation?",
+        "steps": [
+          "Classes: {1, 2}, {3, 4}, {5}.",
+          "Pairs needed: 2² + 2² + 1² = 9.",
+          "R already has 2 of them, so 9 − 2 = 7 must be added."
+        ],
+        "answer": "7 pairs.",
+        "check": {
+          "kind": "eqClosure",
+          "m": 5,
+          "pairs": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "expect": 9,
+          "silent": true
+        }
+      },
+      {
+        "title": "Reflexive and antisymmetric",
+        "problem": "How many relations on {1, 2, 3} are both reflexive and antisymmetric?",
+        "steps": [
+          "Diagonal pairs are forced in.",
+          "There are 3 unordered pairs {1, 2}, {1, 3}, {2, 3}. Each has 3 options: neither, one way, or the other way.",
+          "3³ = 27."
+        ],
+        "answer": "27 relations.",
+        "check": {
+          "kind": "compute",
+          "expr": "power(cart([1,2,3],[1,2,3])).filter(R => isReflexive([1,2,3], R) && isAntisymmetric(R)).length",
+          "expect": 27
+        }
+      }
+    ],
+    "keyNotes": [
+      "Given pairs join elements into classes; chains join through transitivity.",
+      "Smallest equivalence relation: Σ (class size)² pairs.",
+      "Pairs to add = Σ (class size)² − pairs already present.",
+      "Reflexive and antisymmetric relations: 3^(n(n − 1)/2).",
+      "Think in classes, not in pairs."
+    ],
+    "applications": [
+      {
+        "title": "Connected components",
+        "text": "Finding which computers in a network can reach each other is exactly forming equivalence classes from given links."
+      },
+      {
+        "title": "Image editing",
+        "text": "The “fill” tool groups touching pixels of the same colour into one class, the same joining idea."
+      }
+    ],
+    "mistakes": [
+      "Forgetting that chains join classes.",
+      "Counting only the given pairs plus their reverses, and missing (a, a) pairs.",
+      "Using 2 options instead of 3 for antisymmetric pairs."
+    ]
+  }
+]

@@ -1,0 +1,558 @@
+[
+  {
+    "subTopicId": "numsets",
+    "level": 1,
+    "title": "Natural numbers, whole numbers and integers",
+    "intro": "Numbers come in families. The numbers you first used for counting are one family, adding zero gives a bigger family, and adding the negative numbers gives a bigger one still. Today we meet these three families as sets, see how each one sits inside the next, and learn to count how many integers lie between two numbers.",
+    "sections": [
+      {
+        "heading": "Three families of numbers",
+        "body": [
+          "Natural numbers are the counting numbers: N = {1, 2, 3, 4, …}. They never end, so N is an infinite set.",
+          "Whole numbers are the natural numbers together with zero: W = {0, 1, 2, 3, …}.",
+          "Integers add the negative numbers as well: Z = {…, −3, −2, −1, 0, 1, 2, 3, …}. They go on for ever in both directions."
+        ]
+      },
+      {
+        "heading": "Each family sits inside the next",
+        "body": [
+          "Every natural number is also a whole number, and every whole number is also an integer. So N sits inside W, and W sits inside Z.",
+          "Think of three boxes, one inside another, as in the diagram. The number 5 is in all three boxes. The number 0 is in W and Z but not in N. The number −4 is only in Z.",
+          "Later you will add two more boxes outside these: the rational numbers Q and the real numbers R."
+        ],
+        "diagram": {
+          "type": "nested",
+          "labels": [
+            "Z (integers)",
+            "W (whole numbers)",
+            "N (natural numbers)"
+          ],
+          "examples": [
+            "−4, −1",
+            "0",
+            "1, 2, 5"
+          ],
+          "caption": "N sits inside W, which sits inside Z. 0 is whole but not natural; −4 is an integer only."
+        }
+      },
+      {
+        "heading": "Counting integers between two numbers",
+        "body": [
+          "Integers strictly between −3 and 4 are −2, −1, 0, 1, 2, 3. Strictly between means the ends −3 and 4 are not counted.",
+          "A quick way: from −a to b with both ends included there are a + b + 1 integers: a negatives, zero, and b positives. Strictly between, leave out the two ends: a + b − 1.",
+          "Drawing a number line and marking the ends is the safest way to check."
+        ],
+        "diagram": {
+          "type": "numberLine",
+          "min": -4,
+          "max": 5,
+          "intervals": [
+            {
+              "from": -3,
+              "to": 4,
+              "lo": "(",
+              "hi": ")",
+              "label": "strictly between −3 and 4"
+            }
+          ],
+          "caption": "Open circles at −3 and 4 show that the ends are left out. The integers inside are −2 to 3: six of them."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "title": "Integers strictly between",
+        "problem": "How many integers lie strictly between −3 and 4?",
+        "steps": [
+          "Strictly between means we do not count −3 or 4.",
+          "List them: −2, −1, 0, 1, 2, 3.",
+          "Check with the rule: a = 3, b = 4, so a + b − 1 = 6."
+        ],
+        "answer": "6 integers.",
+        "check": {
+          "kind": "integersBetween",
+          "a": 3,
+          "b": 4,
+          "expect": 6
+        }
+      },
+      {
+        "title": "Ends included",
+        "problem": "How many integers are there from −5 to 7, including both −5 and 7?",
+        "steps": [
+          "Negatives: −5, −4, −3, −2, −1, that is 5 numbers.",
+          "Zero: 1 number. Positives: 1 to 7, that is 7 numbers.",
+          "Total: 5 + 1 + 7 = 13, which matches a + b + 1 = 5 + 7 + 1."
+        ],
+        "answer": "13 integers.",
+        "check": {
+          "kind": "integersInclusive",
+          "a": 5,
+          "b": 7,
+          "expect": 13
+        }
+      },
+      {
+        "title": "Natural numbers less than a number",
+        "problem": "How many elements are in {x : x is a natural number and x < 9}?",
+        "steps": [
+          "Natural numbers start at 1.",
+          "Less than 9 means up to 8: 1, 2, 3, 4, 5, 6, 7, 8.",
+          "That is 8 numbers."
+        ],
+        "answer": "8 elements.",
+        "check": {
+          "kind": "natLess",
+          "n": 9,
+          "expect": 8
+        }
+      }
+    ],
+    "keyNotes": [
+      "N = {1, 2, 3, …}: counting numbers. W = {0, 1, 2, …}: N with zero. Z = {…, −2, −1, 0, 1, 2, …}.",
+      "N sits inside W, and W sits inside Z.",
+      "0 is a whole number and an integer, but not a natural number.",
+      "From −a to b inclusive: a + b + 1 integers. Strictly between: a + b − 1.",
+      "Draw a number line when in doubt about the ends."
+    ],
+    "applications": [
+      {
+        "title": "Temperature",
+        "text": "Shimla in winter can be −3 °C and Delhi 4 °C. Integers let us place both on the same line and count the steps between them."
+      },
+      {
+        "title": "Lift buttons",
+        "text": "A building with basements has floors −2, −1, 0 (ground), 1, 2, …: the integers in action."
+      }
+    ],
+    "mistakes": [
+      "Calling 0 a natural number.",
+      "Counting the ends when the question says strictly between.",
+      "Forgetting to count 0 when going from a negative to a positive number."
+    ]
+  },
+  {
+    "subTopicId": "numsets",
+    "level": 2,
+    "title": "Integers and rational numbers",
+    "intro": "Between 0 and 1 there are no integers, yet half a roti, three quarters of a litre and 0.25 kg are all real amounts. To include them we need a bigger family: the rational numbers. Today we learn exactly what makes a number rational, how integers fit inside the rationals, and how to count integers in a range quickly.",
+    "sections": [
+      {
+        "heading": "What makes a number rational",
+        "body": [
+          "A rational number is any number that can be written as p/q, where p and q are integers and q is not zero. The letter Q stands for quotient.",
+          "Examples: 3/4, −7/3, 0.25 = 1/4, and 1.5 = 3/2 are all rational. Every integer is rational too, since 5 = 5/1 and −6 = −6/1.",
+          "The rule q ≠ 0 matters because dividing by zero has no meaning."
+        ]
+      },
+      {
+        "heading": "The family tree so far",
+        "body": [
+          "Now there are four boxes: N inside W, W inside Z, and Z inside Q.",
+          "Some numbers can never be written as p/q, for example √2 and π. They are called irrational, and you will meet them properly in Class 9."
+        ],
+        "diagram": {
+          "type": "nested",
+          "labels": [
+            "Q (rational)",
+            "Z (integers)",
+            "W (whole)",
+            "N (natural)"
+          ],
+          "examples": [
+            "3/4, 0.25",
+            "−6",
+            "0",
+            "5"
+          ],
+          "caption": "Q holds every fraction p/q. The integers, whole numbers and natural numbers all sit inside it."
+        }
+      },
+      {
+        "heading": "Counting integers from −a to b",
+        "body": [
+          "From −a to b with both ends included, count a negative numbers, then zero, then b positive numbers: a + b + 1 in all.",
+          "For example, from −7 to 5 there are 7 + 5 + 1 = 13 integers.",
+          "If a question says between without the word inclusive, read it again carefully and decide whether the ends count."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Is it rational?",
+        "problem": "Show that −7/3, 0.25 and −6 are rational numbers.",
+        "steps": [
+          "−7/3 is already p/q with p = −7 and q = 3, and q ≠ 0.",
+          "0.25 = 25/100 = 1/4, so p = 1 and q = 4.",
+          "−6 = −6/1, so p = −6 and q = 1. Every integer works this way."
+        ],
+        "answer": "All three can be written as p/q with integers p, q and q ≠ 0, so all three are rational."
+      },
+      {
+        "title": "Counting integers",
+        "problem": "How many integers are there from −7 to 5, both included?",
+        "steps": [
+          "Negatives: −7 to −1, that is 7 numbers.",
+          "Zero: 1 number. Positives: 1 to 5, that is 5 numbers.",
+          "Total: 7 + 1 + 5 = 13."
+        ],
+        "answer": "13 integers.",
+        "check": {
+          "kind": "integersInclusive",
+          "a": 7,
+          "b": 5,
+          "expect": 13
+        }
+      },
+      {
+        "title": "Strictly between",
+        "problem": "How many integers lie strictly between −8 and 6?",
+        "steps": [
+          "Leave out −8 and 6. The integers run from −7 to 5.",
+          "From the last example, that is 13 integers.",
+          "Rule check: a + b − 1 = 8 + 6 − 1 = 13."
+        ],
+        "answer": "13 integers.",
+        "check": {
+          "kind": "integersBetween",
+          "a": 8,
+          "b": 6,
+          "expect": 13
+        }
+      }
+    ],
+    "keyNotes": [
+      "Rational: can be written as p/q with p, q integers and q ≠ 0.",
+      "Every integer is rational: n = n/1.",
+      "Terminating decimals such as 0.25 and 1.5 are rational.",
+      "N ⊂ W ⊂ Z ⊂ Q: each family sits inside the next.",
+      "√2 and π are not rational."
+    ],
+    "applications": [
+      {
+        "title": "Recipes",
+        "text": "“Use 3/4 cup of rice for 2 people” is a rational number at work in every kitchen."
+      },
+      {
+        "title": "Money",
+        "text": "₹12.50 is 25/2 rupees. Prices with paise are rational numbers."
+      }
+    ],
+    "mistakes": [
+      "Thinking integers are not rational. They are: 5 = 5/1.",
+      "Allowing q = 0 in p/q.",
+      "Thinking every decimal is rational. Decimals that never end and never repeat, such as π, are not."
+    ]
+  },
+  {
+    "subTopicId": "numsets",
+    "level": 3,
+    "title": "Rational numbers on the number line",
+    "intro": "Every integer has a place on the number line, and so does every fraction. Today we learn how to place rational numbers on the line, how to compare them, and a beautiful fact: between any two rational numbers there is always another one. This is the first step towards the idea of real numbers and intervals.",
+    "sections": [
+      {
+        "heading": "Order on the number line",
+        "body": [
+          "On a number line, a number to the right is greater. So −2 > −5, because −2 is to the right of −5, even though 5 looks bigger than 2.",
+          "To place 3/4, divide the gap from 0 to 1 into 4 equal parts and count 3 parts from 0.",
+          "To compare two fractions, make their denominators equal, or change both to decimals."
+        ],
+        "diagram": {
+          "type": "numberLine",
+          "min": -6,
+          "max": 2,
+          "points": [
+            {
+              "x": -5,
+              "label": "−5"
+            },
+            {
+              "x": -2,
+              "label": "−2"
+            }
+          ],
+          "caption": "−2 lies to the right of −5, so −2 is greater than −5."
+        }
+      },
+      {
+        "heading": "There is always another rational number in between",
+        "body": [
+          "Take any two rational numbers a and b. Their average (a + b) ÷ 2 is also rational, and it lies exactly halfway between them.",
+          "Then you can take the average of a and that midpoint, and so on for ever. So between any two rational numbers there are infinitely many rational numbers.",
+          "This is very different from integers: between 2 and 3 there is no integer at all."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "A rational number in between",
+        "problem": "Find a rational number between 1/3 and 1/2.",
+        "steps": [
+          "Add them: 1/3 + 1/2 = 2/6 + 3/6 = 5/6.",
+          "Halve it: (5/6) ÷ 2 = 5/12.",
+          "Check: 1/3 = 4/12 and 1/2 = 6/12, and 5/12 lies between 4/12 and 6/12."
+        ],
+        "answer": "5/12 is a rational number between 1/3 and 1/2.",
+        "check": {
+          "kind": "compute",
+          "expr": "1/3 < 5/12 && 5/12 < 1/2 && Math.abs((1/3 + 1/2) / 2 - 5/12) < 1e-12 ? '5/12' : 'no'",
+          "expect": "5/12"
+        }
+      },
+      {
+        "title": "Comparing negatives",
+        "problem": "Arrange −3/4, −2/3 and −5/6 from smallest to greatest.",
+        "steps": [
+          "Use a common denominator of 12: −3/4 = −9/12, −2/3 = −8/12, −5/6 = −10/12.",
+          "On the number line, −10/12 is furthest left, then −9/12, then −8/12.",
+          "So the order is −5/6 < −3/4 < −2/3."
+        ],
+        "answer": "−5/6 < −3/4 < −2/3.",
+        "check": {
+          "kind": "compute",
+          "expr": "[-3/4, -2/3, -5/6].sort((a, b) => a - b).map(x => Math.round(x * 12)).join(',')",
+          "expect": "-10,-9,-8",
+          "silent": true
+        }
+      },
+      {
+        "title": "Integers in a range",
+        "problem": "How many integers lie strictly between −4 and 3?",
+        "steps": [
+          "Leave out −4 and 3. The integers are −3, −2, −1, 0, 1, 2.",
+          "Count: 6.",
+          "Rule check: a + b − 1 = 4 + 3 − 1 = 6."
+        ],
+        "answer": "6 integers.",
+        "check": {
+          "kind": "integersBetween",
+          "a": 4,
+          "b": 3,
+          "expect": 6
+        }
+      }
+    ],
+    "keyNotes": [
+      "Right is greater on the number line: −2 > −5.",
+      "Compare fractions with a common denominator.",
+      "The average (a + b) ÷ 2 lies between a and b.",
+      "Between any two rational numbers there are infinitely many rational numbers.",
+      "Between two consecutive integers there is no integer."
+    ],
+    "applications": [
+      {
+        "title": "Exam marks",
+        "text": "If one student scored 7.5 and another 8, the class average can still sit between them, such as 7.75."
+      },
+      {
+        "title": "Measuring",
+        "text": "A ruler shows that between 2 cm and 3 cm there are millimetres, and between those there are finer marks: rationals between rationals."
+      }
+    ],
+    "mistakes": [
+      "Thinking −5 > −2 because 5 > 2.",
+      "Comparing fractions by their numerators without a common denominator.",
+      "Believing there is no number between 1/3 and 1/2."
+    ]
+  },
+  {
+    "subTopicId": "numsets",
+    "level": 4,
+    "title": "Real numbers and intervals",
+    "intro": "In Class 9 the number line becomes complete: every point on it is a real number, rational or irrational. To talk about whole stretches of the line we use intervals, with square and round brackets. Intervals appear everywhere from Class 11 onward: in domains of functions, in inequalities, and in JEE questions about how many integers satisfy a condition.",
+    "sections": [
+      {
+        "heading": "Real numbers",
+        "body": [
+          "Real numbers R are all the rational numbers together with the irrational numbers such as √2, √3 and π. Every point on the number line is exactly one real number.",
+          "So the family is now complete: N ⊂ W ⊂ Z ⊂ Q ⊂ R.",
+          "A decimal that ends or repeats is rational; a decimal that never ends and never repeats is irrational."
+        ],
+        "diagram": {
+          "type": "nested",
+          "labels": [
+            "R (real)",
+            "Q (rational)",
+            "Z (integers)",
+            "W (whole)",
+            "N (natural)"
+          ],
+          "examples": [
+            "√2, π",
+            "3/4",
+            "−6",
+            "0",
+            "5"
+          ],
+          "caption": "The real numbers hold everything on the number line. Irrationals such as √2 are real but not rational."
+        }
+      },
+      {
+        "heading": "Intervals and brackets",
+        "body": [
+          "An interval is a stretch of the number line. A square bracket includes the end point; a round bracket leaves it out.",
+          "[2, 5] means 2 ≤ x ≤ 5 (closed). (2, 5) means 2 < x < 5 (open). [2, 5) means 2 ≤ x < 5, and (2, 5] means 2 < x ≤ 5.",
+          "On a diagram, a filled dot means the end is included and an empty dot means it is left out. Infinity is never included, so we always write (−∞, 3] or [1, ∞) with a round bracket at ∞."
+        ],
+        "diagram": {
+          "type": "numberLine",
+          "min": -3,
+          "max": 7,
+          "intervals": [
+            {
+              "from": -2,
+              "to": 6,
+              "lo": "(",
+              "hi": "]",
+              "label": "(−2, 6]"
+            }
+          ],
+          "caption": "The interval (−2, 6]: an empty dot at −2 (left out) and a filled dot at 6 (included)."
+        }
+      },
+      {
+        "heading": "Counting integers in an interval",
+        "body": [
+          "For integer end points a < b: [a, b] holds b − a + 1 integers; [a, b) and (a, b] hold b − a; and (a, b) holds b − a − 1.",
+          "Each round bracket removes one end, so it removes one integer from the count.",
+          "For the overlap of two intervals, take the larger left end and the smaller right end, then count."
+        ]
+      },
+      {
+        "heading": "Absolute value as an interval",
+        "body": [
+          "|x − p| is the distance from x to p on the number line.",
+          "So |x − p| ≤ q means x is within q of p: p − q ≤ x ≤ p + q, the interval [p − q, p + q].",
+          "And |x − p| < q gives the open interval (p − q, p + q)."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Integers in an interval",
+        "problem": "How many integers are in the interval (−2, 6]?",
+        "diagram": {
+          "type": "numberLine",
+          "min": -3,
+          "max": 7,
+          "intervals": [
+            {
+              "from": -2,
+              "to": 6,
+              "lo": "(",
+              "hi": "]"
+            }
+          ],
+          "points": [
+            {
+              "x": -1,
+              "label": "first: −1"
+            },
+            {
+              "x": 6,
+              "label": "last: 6"
+            }
+          ],
+          "caption": "The first integer in (−2, 6] is −1 and the last is 6."
+        },
+        "steps": [
+          "The round bracket at −2 leaves −2 out, so the first integer is −1.",
+          "The square bracket at 6 keeps 6, so the last integer is 6.",
+          "Count from −1 to 6: 6 − (−1) + 1 = 8. The rule b − a gives 6 − (−2) = 8 as well."
+        ],
+        "answer": "8 integers.",
+        "check": {
+          "kind": "intervalCount",
+          "a": -2,
+          "b": 6,
+          "lo": "(",
+          "hi": "]",
+          "expect": 8
+        }
+      },
+      {
+        "title": "Overlap of two intervals",
+        "problem": "How many integers lie in (−8, 1] ∩ [−5, 4]?",
+        "diagram": {
+          "type": "numberLine",
+          "min": -9,
+          "max": 5,
+          "intervals": [
+            {
+              "from": -8,
+              "to": 1,
+              "lo": "(",
+              "hi": "]",
+              "label": "(−8, 1]"
+            },
+            {
+              "from": -5,
+              "to": 4,
+              "lo": "[",
+              "hi": "]",
+              "label": "[−5, 4]"
+            }
+          ],
+          "caption": "The two intervals overlap from −5 to 1."
+        },
+        "steps": [
+          "Larger left end: −5 (from [−5, which includes −5).",
+          "Smaller right end: 1 (from 1], which includes 1). So the overlap is [−5, 1].",
+          "Integers from −5 to 1: 1 − (−5) + 1 = 7."
+        ],
+        "answer": "7 integers.",
+        "check": {
+          "kind": "intervalIntersect",
+          "a": -8,
+          "b": 1,
+          "c": -5,
+          "d": 4,
+          "lo1": "(",
+          "hi1": "]",
+          "lo2": "[",
+          "hi2": "]",
+          "expect": 7
+        }
+      },
+      {
+        "title": "Absolute value",
+        "problem": "How many integers x satisfy |x − 3| ≤ 4?",
+        "steps": [
+          "|x − 3| ≤ 4 means x is within 4 of 3.",
+          "So 3 − 4 ≤ x ≤ 3 + 4, that is −1 ≤ x ≤ 7.",
+          "Integers from −1 to 7: 7 − (−1) + 1 = 9."
+        ],
+        "answer": "9 integers.",
+        "check": {
+          "kind": "absWithin",
+          "p": 3,
+          "q": 4,
+          "strict": false,
+          "expect": 9
+        }
+      }
+    ],
+    "keyNotes": [
+      "R = rationals and irrationals; N ⊂ W ⊂ Z ⊂ Q ⊂ R.",
+      "Square bracket: end included. Round bracket: end left out. ∞ always gets a round bracket.",
+      "Integers in [a, b]: b − a + 1; in [a, b) or (a, b]: b − a; in (a, b): b − a − 1.",
+      "Overlap of intervals: larger left end, smaller right end.",
+      "|x − p| ≤ q ⇔ p − q ≤ x ≤ p + q."
+    ],
+    "applications": [
+      {
+        "title": "Exam cut-offs",
+        "text": "“Marks from 40 to 59 get grade C” is the interval [40, 60) if marks can be decimals."
+      },
+      {
+        "title": "Medical ranges",
+        "text": "A normal body temperature range such as [36.1, 37.2] °C is an interval; doctors check whether a reading falls inside it."
+      }
+    ],
+    "mistakes": [
+      "Using a square bracket next to ∞.",
+      "Counting the end point of a round bracket.",
+      "For |x − p| < q, including the ends p ± q."
+    ]
+  }
+]

@@ -1,0 +1,3917 @@
+[
+  {
+    "id": "srf-venn-t001",
+    "subTopicId": "venn",
+    "a": 1.7,
+    "b": 7.24,
+    "c": 0.25,
+    "stem": "In a survey of 100 students, 58% like cricket and 66% like football. What is the least possible percentage who like both?",
+    "options": [
+      "74",
+      "24",
+      "58",
+      "8"
+    ],
+    "answerIndex": 1,
+    "solution": "The union is at most 100%, so both ≥ 58 + 66 − 100 = 24. This is reached when everyone likes at least one game.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "least-overlap"
+    ],
+    "check": {
+      "kind": "minOverlapTwo",
+      "N": 100,
+      "a": 58,
+      "b": 66
+    }
+  },
+  {
+    "id": "srf-venn-t002",
+    "subTopicId": "venn",
+    "a": 1.7,
+    "b": 6.68,
+    "c": 0.25,
+    "stem": "In a survey of 100 students, 65% like cricket and 53% like football. What is the least possible percentage who like both?",
+    "options": [
+      "53",
+      "68",
+      "18",
+      "12"
+    ],
+    "answerIndex": 2,
+    "solution": "The union is at most 100%, so both ≥ 65 + 53 − 100 = 18. This is reached when everyone likes at least one game.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "least-overlap"
+    ],
+    "check": {
+      "kind": "minOverlapTwo",
+      "N": 100,
+      "a": 65,
+      "b": 53
+    }
+  },
+  {
+    "id": "srf-venn-t003",
+    "subTopicId": "venn",
+    "a": 1.7,
+    "b": 6.87,
+    "c": 0.25,
+    "stem": "In a survey of 100 students, 63% like cricket and 47% like football. What is the least possible percentage who like both?",
+    "options": [
+      "10",
+      "60",
+      "47",
+      "16"
+    ],
+    "answerIndex": 0,
+    "solution": "The union is at most 100%, so both ≥ 63 + 47 − 100 = 10. This is reached when everyone likes at least one game.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "least-overlap"
+    ],
+    "check": {
+      "kind": "minOverlapTwo",
+      "N": 100,
+      "a": 63,
+      "b": 47
+    }
+  },
+  {
+    "id": "srf-venn-t004",
+    "subTopicId": "venn",
+    "a": 1.7,
+    "b": 6.8,
+    "c": 0.25,
+    "stem": "In a survey of 100 students, 65% like cricket and 55% like football. What is the least possible percentage who like both?",
+    "options": [
+      "55",
+      "10",
+      "20",
+      "70"
+    ],
+    "answerIndex": 2,
+    "solution": "The union is at most 100%, so both ≥ 65 + 55 − 100 = 20. This is reached when everyone likes at least one game.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "least-overlap"
+    ],
+    "check": {
+      "kind": "minOverlapTwo",
+      "N": 100,
+      "a": 65,
+      "b": 55
+    }
+  },
+  {
+    "id": "srf-venn-t005",
+    "subTopicId": "venn",
+    "a": 1.7,
+    "b": 7.17,
+    "c": 0.25,
+    "stem": "In a survey of 100 students, 61% like cricket and 49% like football. What is the least possible percentage who like both?",
+    "options": [
+      "12",
+      "60",
+      "10",
+      "49"
+    ],
+    "answerIndex": 2,
+    "solution": "The union is at most 100%, so both ≥ 61 + 49 − 100 = 10. This is reached when everyone likes at least one game.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "least-overlap"
+    ],
+    "check": {
+      "kind": "minOverlapTwo",
+      "N": 100,
+      "a": 61,
+      "b": 49
+    }
+  },
+  {
+    "id": "srf-venn-t006",
+    "subTopicId": "venn",
+    "a": 1.7,
+    "b": 6.77,
+    "c": 0.25,
+    "stem": "In a survey of 100 students, 76% like cricket and 56% like football. What is the least possible percentage who like both?",
+    "options": [
+      "56",
+      "82",
+      "32",
+      "20"
+    ],
+    "answerIndex": 2,
+    "solution": "The union is at most 100%, so both ≥ 76 + 56 − 100 = 32. This is reached when everyone likes at least one game.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "least-overlap"
+    ],
+    "check": {
+      "kind": "minOverlapTwo",
+      "N": 100,
+      "a": 76,
+      "b": 56
+    }
+  },
+  {
+    "id": "srf-venn-t007",
+    "subTopicId": "venn",
+    "a": 1.7,
+    "b": 8.08,
+    "c": 0.25,
+    "stem": "n(A) = 20, n(B) = 25, n(C) = 28, n(A ∩ B) = 11, n(B ∩ C) = 17, n(C ∩ A) = 13 and n(A ∩ B ∩ C) = 8. How many elements belong to exactly two of the sets?",
+    "options": [
+      "18",
+      "25",
+      "17",
+      "41"
+    ],
+    "answerIndex": 2,
+    "solution": "Exactly two = Σn(A ∩ B) − 3·n(A ∩ B ∩ C) = 41 − 24 = 17.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "three-sets"
+    ],
+    "check": {
+      "kind": "threeExactlyTwo",
+      "A": 20,
+      "B": 25,
+      "C": 28,
+      "AB": 11,
+      "BC": 17,
+      "CA": 13,
+      "ABC": 8
+    }
+  },
+  {
+    "id": "srf-venn-t008",
+    "subTopicId": "venn",
+    "a": 1.7,
+    "b": 8.39,
+    "c": 0.25,
+    "stem": "n(A) = 23, n(B) = 27, n(C) = 25, n(A ∩ B) = 9, n(B ∩ C) = 11, n(C ∩ A) = 7 and n(A ∩ B ∩ C) = 2. How many elements belong to exactly two of the sets?",
+    "options": [
+      "22",
+      "27",
+      "23",
+      "21"
+    ],
+    "answerIndex": 3,
+    "solution": "Exactly two = Σn(A ∩ B) − 3·n(A ∩ B ∩ C) = 27 − 6 = 21.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "three-sets"
+    ],
+    "check": {
+      "kind": "threeExactlyTwo",
+      "A": 23,
+      "B": 27,
+      "C": 25,
+      "AB": 9,
+      "BC": 11,
+      "CA": 7,
+      "ABC": 2
+    }
+  },
+  {
+    "id": "srf-venn-t009",
+    "subTopicId": "venn",
+    "a": 1.7,
+    "b": 7.63,
+    "c": 0.25,
+    "stem": "n(A) = 24, n(B) = 13, n(C) = 22, n(A ∩ B) = 8, n(B ∩ C) = 5, n(C ∩ A) = 10 and n(A ∩ B ∩ C) = 2. How many elements belong to exactly two of the sets?",
+    "options": [
+      "23",
+      "19",
+      "18",
+      "17"
+    ],
+    "answerIndex": 3,
+    "solution": "Exactly two = Σn(A ∩ B) − 3·n(A ∩ B ∩ C) = 23 − 6 = 17.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "three-sets"
+    ],
+    "check": {
+      "kind": "threeExactlyTwo",
+      "A": 24,
+      "B": 13,
+      "C": 22,
+      "AB": 8,
+      "BC": 5,
+      "CA": 10,
+      "ABC": 2
+    }
+  },
+  {
+    "id": "srf-venn-t010",
+    "subTopicId": "venn",
+    "a": 1.7,
+    "b": 7.71,
+    "c": 0.25,
+    "stem": "n(A) = 22, n(B) = 21, n(C) = 21, n(A ∩ B) = 11, n(B ∩ C) = 11, n(C ∩ A) = 13 and n(A ∩ B ∩ C) = 6. How many elements belong to exactly two of the sets?",
+    "options": [
+      "18",
+      "17",
+      "35",
+      "23"
+    ],
+    "answerIndex": 1,
+    "solution": "Exactly two = Σn(A ∩ B) − 3·n(A ∩ B ∩ C) = 35 − 18 = 17.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "three-sets"
+    ],
+    "check": {
+      "kind": "threeExactlyTwo",
+      "A": 22,
+      "B": 21,
+      "C": 21,
+      "AB": 11,
+      "BC": 11,
+      "CA": 13,
+      "ABC": 6
+    }
+  },
+  {
+    "id": "srf-venn-t011",
+    "subTopicId": "venn",
+    "a": 1.7,
+    "b": 8.06,
+    "c": 0.25,
+    "stem": "n(A) = 22, n(B) = 17, n(C) = 23, n(A ∩ B) = 8, n(B ∩ C) = 11, n(C ∩ A) = 9 and n(A ∩ B ∩ C) = 4. How many elements belong to exactly two of the sets?",
+    "options": [
+      "28",
+      "17",
+      "16",
+      "20"
+    ],
+    "answerIndex": 2,
+    "solution": "Exactly two = Σn(A ∩ B) − 3·n(A ∩ B ∩ C) = 28 − 12 = 16.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "three-sets"
+    ],
+    "check": {
+      "kind": "threeExactlyTwo",
+      "A": 22,
+      "B": 17,
+      "C": 23,
+      "AB": 8,
+      "BC": 11,
+      "CA": 9,
+      "ABC": 4
+    }
+  },
+  {
+    "id": "srf-venn-t012",
+    "subTopicId": "venn",
+    "a": 1.7,
+    "b": 8.07,
+    "c": 0.25,
+    "stem": "n(A) = 25, n(B) = 25, n(C) = 29, n(A ∩ B) = 13, n(B ∩ C) = 17, n(C ∩ A) = 15 and n(A ∩ B ∩ C) = 9. How many elements belong to exactly two of the sets?",
+    "options": [
+      "18",
+      "45",
+      "27",
+      "19"
+    ],
+    "answerIndex": 0,
+    "solution": "Exactly two = Σn(A ∩ B) − 3·n(A ∩ B ∩ C) = 45 − 27 = 18.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "three-sets"
+    ],
+    "check": {
+      "kind": "threeExactlyTwo",
+      "A": 25,
+      "B": 25,
+      "C": 29,
+      "AB": 13,
+      "BC": 17,
+      "CA": 15,
+      "ABC": 9
+    }
+  },
+  {
+    "id": "srf-venn-t013",
+    "subTopicId": "venn",
+    "a": 1.4,
+    "b": 9.45,
+    "c": 0.25,
+    "stem": "In a city, 70% of people read newspaper A, 75% read B and 80% read C. What is the least possible percentage of people who read all three?",
+    "options": [
+      "25",
+      "70",
+      "30",
+      "35"
+    ],
+    "answerIndex": 0,
+    "solution": "Let x% read all three. Each person who does not read all three misses at least one paper, so the total of the misses, (100 − 70) + (100 − 75) + (100 − 80) = 75%, is at least 100 − x. So x ≥ 100 − 75 = 25%, and this value can be reached when nobody misses two papers.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "least-overlap",
+      "three-sets"
+    ],
+    "check": {
+      "kind": "minTriple",
+      "N": 20,
+      "a": 14,
+      "b": 15,
+      "c": 16,
+      "unit": 5
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-venn-t014",
+    "subTopicId": "venn",
+    "a": 1.4,
+    "b": 9.48,
+    "c": 0.25,
+    "stem": "In a city, 80% of people read newspaper A, 85% read B and 75% read C. What is the least possible percentage of people who read all three?",
+    "options": [
+      "75",
+      "50",
+      "40",
+      "45"
+    ],
+    "answerIndex": 2,
+    "solution": "Let x% read all three. Each person who does not read all three misses at least one paper, so the total of the misses, (100 − 80) + (100 − 85) + (100 − 75) = 60%, is at least 100 − x. So x ≥ 100 − 60 = 40%, and this value can be reached when nobody misses two papers.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "least-overlap",
+      "three-sets"
+    ],
+    "check": {
+      "kind": "minTriple",
+      "N": 20,
+      "a": 16,
+      "b": 17,
+      "c": 15,
+      "unit": 5
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-venn-t015",
+    "subTopicId": "venn",
+    "a": 1.4,
+    "b": 9.45,
+    "c": 0.25,
+    "stem": "In a city, 60% of people read newspaper A, 75% read B and 85% read C. What is the least possible percentage of people who read all three?",
+    "options": [
+      "30",
+      "60",
+      "20",
+      "25"
+    ],
+    "answerIndex": 2,
+    "solution": "Let x% read all three. Each person who does not read all three misses at least one paper, so the total of the misses, (100 − 60) + (100 − 75) + (100 − 85) = 80%, is at least 100 − x. So x ≥ 100 − 80 = 20%, and this value can be reached when nobody misses two papers.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "least-overlap",
+      "three-sets"
+    ],
+    "check": {
+      "kind": "minTriple",
+      "N": 20,
+      "a": 12,
+      "b": 15,
+      "c": 17,
+      "unit": 5
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-venn-t016",
+    "subTopicId": "venn",
+    "a": 1.4,
+    "b": 9.49,
+    "c": 0.25,
+    "stem": "In a city, 90% of people read newspaper A, 70% read B and 80% read C. What is the least possible percentage of people who read all three?",
+    "options": [
+      "70",
+      "50",
+      "40",
+      "45"
+    ],
+    "answerIndex": 2,
+    "solution": "Let x% read all three. Each person who does not read all three misses at least one paper, so the total of the misses, (100 − 90) + (100 − 70) + (100 − 80) = 60%, is at least 100 − x. So x ≥ 100 − 60 = 40%, and this value can be reached when nobody misses two papers.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "least-overlap",
+      "three-sets"
+    ],
+    "check": {
+      "kind": "minTriple",
+      "N": 20,
+      "a": 18,
+      "b": 14,
+      "c": 16,
+      "unit": 5
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-venn-t017",
+    "subTopicId": "venn",
+    "a": 1.4,
+    "b": 9.49,
+    "c": 0.25,
+    "stem": "In a city, 75% of people read newspaper A, 75% read B and 75% read C. What is the least possible percentage of people who read all three?",
+    "options": [
+      "35",
+      "75",
+      "30",
+      "25"
+    ],
+    "answerIndex": 3,
+    "solution": "Let x% read all three. Each person who does not read all three misses at least one paper, so the total of the misses, (100 − 75) + (100 − 75) + (100 − 75) = 75%, is at least 100 − x. So x ≥ 100 − 75 = 25%, and this value can be reached when nobody misses two papers.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "least-overlap",
+      "three-sets"
+    ],
+    "check": {
+      "kind": "minTriple",
+      "N": 20,
+      "a": 15,
+      "b": 15,
+      "c": 15,
+      "unit": 5
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-venn-t018",
+    "subTopicId": "venn",
+    "a": 1.4,
+    "b": 9.45,
+    "c": 0.25,
+    "stem": "In a city, 85% of people read newspaper A, 90% read B and 65% read C. What is the least possible percentage of people who read all three?",
+    "options": [
+      "40",
+      "65",
+      "45",
+      "50"
+    ],
+    "answerIndex": 0,
+    "solution": "Let x% read all three. Each person who does not read all three misses at least one paper, so the total of the misses, (100 − 85) + (100 − 90) + (100 − 65) = 60%, is at least 100 − x. So x ≥ 100 − 60 = 40%, and this value can be reached when nobody misses two papers.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "least-overlap",
+      "three-sets"
+    ],
+    "check": {
+      "kind": "minTriple",
+      "N": 20,
+      "a": 17,
+      "b": 18,
+      "c": 13,
+      "unit": 5
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-venn-t019",
+    "subTopicId": "venn",
+    "a": 1.4,
+    "b": 9.48,
+    "c": 0.25,
+    "stem": "In a group of 12 people, 6 play chess, 5 play carrom and 4 play cards. What is the largest possible number who play none of the three?",
+    "options": [
+      "5",
+      "8",
+      "6",
+      "7"
+    ],
+    "answerIndex": 2,
+    "solution": "To leave as many people as possible outside, squeeze every player into as few people as possible: let the smaller groups sit inside the largest one. Then only 6 people play anything, and 12 − 6 = 6 play none.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "extremes",
+      "three-sets"
+    ],
+    "check": {
+      "kind": "maxNone",
+      "N": 12,
+      "a": 6,
+      "b": 5,
+      "c": 4
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-venn-t020",
+    "subTopicId": "venn",
+    "a": 1.4,
+    "b": 9.49,
+    "c": 0.25,
+    "stem": "In a group of 12 people, 7 play chess, 6 play carrom and 5 play cards. What is the largest possible number who play none of the three?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "7"
+    ],
+    "answerIndex": 1,
+    "solution": "To leave as many people as possible outside, squeeze every player into as few people as possible: let the smaller groups sit inside the largest one. Then only 7 people play anything, and 12 − 7 = 5 play none.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "extremes",
+      "three-sets"
+    ],
+    "check": {
+      "kind": "maxNone",
+      "N": 12,
+      "a": 7,
+      "b": 6,
+      "c": 5
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-venn-t021",
+    "subTopicId": "venn",
+    "a": 1.4,
+    "b": 9.5,
+    "c": 0.25,
+    "stem": "In a group of 12 people, 8 play chess, 5 play carrom and 4 play cards. What is the largest possible number who play none of the three?",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "8"
+    ],
+    "answerIndex": 2,
+    "solution": "To leave as many people as possible outside, squeeze every player into as few people as possible: let the smaller groups sit inside the largest one. Then only 8 people play anything, and 12 − 8 = 4 play none.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "extremes",
+      "three-sets"
+    ],
+    "check": {
+      "kind": "maxNone",
+      "N": 12,
+      "a": 8,
+      "b": 5,
+      "c": 4
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-power-t022",
+    "subTopicId": "power",
+    "a": 1.7,
+    "b": 8.98,
+    "c": 0.25,
+    "stem": "S has 4 elements. How many ordered pairs (X, Y) of subsets of S have exactly 1 element in common?",
+    "options": [
+      "256",
+      "32",
+      "108",
+      "81"
+    ],
+    "answerIndex": 2,
+    "solution": "Choose the common element: C(4, 1) = 4. Every other element is in X only, in Y only, or in neither: 3^3 = 27. Total 108.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "pairs-of-subsets"
+    ],
+    "check": {
+      "kind": "pairsOverlapK",
+      "n": 4,
+      "k": 1
+    }
+  },
+  {
+    "id": "srf-power-t023",
+    "subTopicId": "power",
+    "a": 1.7,
+    "b": 8.67,
+    "c": 0.25,
+    "stem": "S has 4 elements. How many ordered pairs (X, Y) of subsets of S have exactly 2 elements in common?",
+    "options": [
+      "96",
+      "24",
+      "54",
+      "81"
+    ],
+    "answerIndex": 2,
+    "solution": "Choose the common elements: C(4, 2) = 6. Every other element is in X only, in Y only, or in neither: 3^2 = 9. Total 54.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "pairs-of-subsets"
+    ],
+    "check": {
+      "kind": "pairsOverlapK",
+      "n": 4,
+      "k": 2
+    }
+  },
+  {
+    "id": "srf-power-t024",
+    "subTopicId": "power",
+    "a": 1.7,
+    "b": 9.25,
+    "c": 0.25,
+    "stem": "S has 5 elements. How many ordered pairs (X, Y) of subsets of S have exactly 1 element in common?",
+    "options": [
+      "80",
+      "1280",
+      "243",
+      "405"
+    ],
+    "answerIndex": 3,
+    "solution": "Choose the common element: C(5, 1) = 5. Every other element is in X only, in Y only, or in neither: 3^4 = 81. Total 405.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "pairs-of-subsets"
+    ],
+    "check": {
+      "kind": "pairsOverlapK",
+      "n": 5,
+      "k": 1
+    }
+  },
+  {
+    "id": "srf-power-t025",
+    "subTopicId": "power",
+    "a": 1.7,
+    "b": 8.83,
+    "c": 0.25,
+    "stem": "S has 3 elements. How many ordered pairs (X, Y) of subsets of S have exactly 1 element in common?",
+    "options": [
+      "27",
+      "28",
+      "48",
+      "12"
+    ],
+    "answerIndex": 0,
+    "solution": "Choose the common element: C(3, 1) = 3. Every other element is in X only, in Y only, or in neither: 3^2 = 9. Total 27.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "pairs-of-subsets"
+    ],
+    "check": {
+      "kind": "pairsOverlapK",
+      "n": 3,
+      "k": 1
+    }
+  },
+  {
+    "id": "srf-power-t026",
+    "subTopicId": "power",
+    "a": 1.7,
+    "b": 8.63,
+    "c": 0.25,
+    "stem": "S has 5 elements. How many ordered pairs (X, Y) of subsets of S have exactly 2 elements in common?",
+    "options": [
+      "243",
+      "640",
+      "80",
+      "270"
+    ],
+    "answerIndex": 3,
+    "solution": "Choose the common elements: C(5, 2) = 10. Every other element is in X only, in Y only, or in neither: 3^3 = 27. Total 270.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "pairs-of-subsets"
+    ],
+    "check": {
+      "kind": "pairsOverlapK",
+      "n": 5,
+      "k": 2
+    }
+  },
+  {
+    "id": "srf-power-t027",
+    "subTopicId": "power",
+    "a": 1.7,
+    "b": 8.63,
+    "c": 0.25,
+    "stem": "S has 3 elements. How many ordered pairs (X, Y) of subsets of S have exactly 2 elements in common?",
+    "options": [
+      "6",
+      "12",
+      "9",
+      "27"
+    ],
+    "answerIndex": 2,
+    "solution": "Choose the common elements: C(3, 2) = 3. Every other element is in X only, in Y only, or in neither: 3^1 = 3. Total 9.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "pairs-of-subsets"
+    ],
+    "check": {
+      "kind": "pairsOverlapK",
+      "n": 3,
+      "k": 2
+    }
+  },
+  {
+    "id": "srf-power-t028",
+    "subTopicId": "power",
+    "a": 1.7,
+    "b": 9.19,
+    "c": 0.25,
+    "stem": "How many subsets of {1, 2, …, 6} have an odd number of elements?",
+    "options": [
+      "26",
+      "32",
+      "64",
+      "31"
+    ],
+    "answerIndex": 1,
+    "solution": "Pair each subset with the one obtained by switching 1 in or out. This changes the size by one, so exactly half of the 2^6 subsets are odd: 32.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "parity"
+    ],
+    "check": {
+      "kind": "oddSubsets",
+      "n": 6
+    }
+  },
+  {
+    "id": "srf-power-t029",
+    "subTopicId": "power",
+    "a": 1.7,
+    "b": 9.38,
+    "c": 0.25,
+    "stem": "How many subsets of {1, 2, …, 7} have an odd number of elements?",
+    "options": [
+      "63",
+      "128",
+      "42",
+      "64"
+    ],
+    "answerIndex": 3,
+    "solution": "Pair each subset with the one obtained by switching 1 in or out. This changes the size by one, so exactly half of the 2^7 subsets are odd: 64.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "parity"
+    ],
+    "check": {
+      "kind": "oddSubsets",
+      "n": 7
+    }
+  },
+  {
+    "id": "srf-power-t030",
+    "subTopicId": "power",
+    "a": 1.7,
+    "b": 9.27,
+    "c": 0.25,
+    "stem": "How many subsets of {1, 2, …, 8} have an odd number of elements?",
+    "options": [
+      "256",
+      "128",
+      "64",
+      "127"
+    ],
+    "answerIndex": 1,
+    "solution": "Pair each subset with the one obtained by switching 1 in or out. This changes the size by one, so exactly half of the 2^8 subsets are odd: 128.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "parity"
+    ],
+    "check": {
+      "kind": "oddSubsets",
+      "n": 8
+    }
+  },
+  {
+    "id": "srf-power-t031",
+    "subTopicId": "power",
+    "a": 1.7,
+    "b": 8.86,
+    "c": 0.25,
+    "stem": "How many subsets of {1, 2, …, 9} have an odd number of elements?",
+    "options": [
+      "93",
+      "512",
+      "256",
+      "255"
+    ],
+    "answerIndex": 2,
+    "solution": "Pair each subset with the one obtained by switching 1 in or out. This changes the size by one, so exactly half of the 2^9 subsets are odd: 256.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "parity"
+    ],
+    "check": {
+      "kind": "oddSubsets",
+      "n": 9
+    }
+  },
+  {
+    "id": "srf-power-t032",
+    "subTopicId": "power",
+    "a": 1.4,
+    "b": 9.47,
+    "c": 0.25,
+    "stem": "How many subsets of {1, 2, …, 6} (including ∅) contain no two consecutive numbers?",
+    "options": [
+      "21",
+      "13",
+      "32",
+      "34"
+    ],
+    "answerIndex": 0,
+    "solution": "Let aₖ count such subsets of {1, …, k}. Either k is out (aₖ₋₁ ways) or k is in and k − 1 is out (aₖ₋₂ ways), so aₖ = aₖ₋₁ + aₖ₋₂ with a₁ = 2, a₂ = 3. This gives 2, 3, 5, 8, 13, 21, so the answer is 21.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "recursion"
+    ],
+    "check": {
+      "kind": "noConsecutive",
+      "n": 6
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-power-t033",
+    "subTopicId": "power",
+    "a": 1.4,
+    "b": 9.48,
+    "c": 0.25,
+    "stem": "How many subsets of {1, 2, …, 7} (including ∅) contain no two consecutive numbers?",
+    "options": [
+      "21",
+      "64",
+      "34",
+      "55"
+    ],
+    "answerIndex": 2,
+    "solution": "Let aₖ count such subsets of {1, …, k}. Either k is out (aₖ₋₁ ways) or k is in and k − 1 is out (aₖ₋₂ ways), so aₖ = aₖ₋₁ + aₖ₋₂ with a₁ = 2, a₂ = 3. This gives 2, 3, 5, 8, 13, 21, 34, so the answer is 34.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "recursion"
+    ],
+    "check": {
+      "kind": "noConsecutive",
+      "n": 7
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-power-t034",
+    "subTopicId": "power",
+    "a": 1.4,
+    "b": 9.48,
+    "c": 0.25,
+    "stem": "How many subsets of {1, 2, …, 8} (including ∅) contain no two consecutive numbers?",
+    "options": [
+      "89",
+      "55",
+      "34",
+      "128"
+    ],
+    "answerIndex": 1,
+    "solution": "Let aₖ count such subsets of {1, …, k}. Either k is out (aₖ₋₁ ways) or k is in and k − 1 is out (aₖ₋₂ ways), so aₖ = aₖ₋₁ + aₖ₋₂ with a₁ = 2, a₂ = 3. This gives 2, 3, 5, 8, 13, 21, 34, 55, so the answer is 55.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "recursion"
+    ],
+    "check": {
+      "kind": "noConsecutive",
+      "n": 8
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-power-t035",
+    "subTopicId": "power",
+    "a": 1.4,
+    "b": 9.46,
+    "c": 0.25,
+    "stem": "How many subsets of {1, 2, …, 9} (including ∅) contain no two consecutive numbers?",
+    "options": [
+      "55",
+      "256",
+      "144",
+      "89"
+    ],
+    "answerIndex": 3,
+    "solution": "Let aₖ count such subsets of {1, …, k}. Either k is out (aₖ₋₁ ways) or k is in and k − 1 is out (aₖ₋₂ ways), so aₖ = aₖ₋₁ + aₖ₋₂ with a₁ = 2, a₂ = 3. This gives 2, 3, 5, 8, 13, 21, 34, 55, 89, so the answer is 89.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "recursion"
+    ],
+    "check": {
+      "kind": "noConsecutive",
+      "n": 9
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-power-t036",
+    "subTopicId": "power",
+    "a": 1.4,
+    "b": 9.49,
+    "c": 0.25,
+    "stem": "How many subsets of {1, 2, …, 10} (including ∅) contain no two consecutive numbers?",
+    "options": [
+      "144",
+      "512",
+      "89",
+      "233"
+    ],
+    "answerIndex": 0,
+    "solution": "Let aₖ count such subsets of {1, …, k}. Either k is out (aₖ₋₁ ways) or k is in and k − 1 is out (aₖ₋₂ ways), so aₖ = aₖ₋₁ + aₖ₋₂ with a₁ = 2, a₂ = 3. This gives 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, so the answer is 144.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "recursion"
+    ],
+    "check": {
+      "kind": "noConsecutive",
+      "n": 10
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-power-t037",
+    "subTopicId": "power",
+    "a": 1.4,
+    "b": 9.45,
+    "c": 0.25,
+    "stem": "How many subsets of {1, 2, …, 6} (including ∅) have a sum of elements divisible by 3?",
+    "options": [
+      "27",
+      "25",
+      "24",
+      "22"
+    ],
+    "answerIndex": 2,
+    "solution": "Track the sum modulo 3 as each number 1, …, 6 is put in or left out (a small table of 3 counts, updated 6 times). The count for remainder 0 at the end is 24. (Close to 2^6 ÷ 3, but not exactly.)",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "modular"
+    ],
+    "check": {
+      "kind": "sumDivisible",
+      "n": 6,
+      "k": 3
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-power-t038",
+    "subTopicId": "power",
+    "a": 1.4,
+    "b": 9.46,
+    "c": 0.25,
+    "stem": "How many subsets of {1, 2, …, 7} (including ∅) have a sum of elements divisible by 3?",
+    "options": [
+      "47",
+      "42",
+      "44",
+      "45"
+    ],
+    "answerIndex": 2,
+    "solution": "Track the sum modulo 3 as each number 1, …, 7 is put in or left out (a small table of 3 counts, updated 7 times). The count for remainder 0 at the end is 44. (Close to 2^7 ÷ 3, but not exactly.)",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "modular"
+    ],
+    "check": {
+      "kind": "sumDivisible",
+      "n": 7,
+      "k": 3
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-power-t039",
+    "subTopicId": "power",
+    "a": 1.4,
+    "b": 9.47,
+    "c": 0.25,
+    "stem": "How many subsets of {1, 2, …, 6} (including ∅) have a sum of elements divisible by 4?",
+    "options": [
+      "17",
+      "16",
+      "19",
+      "14"
+    ],
+    "answerIndex": 1,
+    "solution": "Track the sum modulo 4 as each number 1, …, 6 is put in or left out (a small table of 4 counts, updated 6 times). The count for remainder 0 at the end is 16. (Close to 2^6 ÷ 4, but not exactly.)",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "modular"
+    ],
+    "check": {
+      "kind": "sumDivisible",
+      "n": 6,
+      "k": 4
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-power-t040",
+    "subTopicId": "power",
+    "a": 1.4,
+    "b": 9.45,
+    "c": 0.25,
+    "stem": "How many subsets of {1, 2, …, 8} (including ∅) have a sum of elements divisible by 4?",
+    "options": [
+      "62",
+      "65",
+      "67",
+      "64"
+    ],
+    "answerIndex": 3,
+    "solution": "Track the sum modulo 4 as each number 1, …, 8 is put in or left out (a small table of 4 counts, updated 8 times). The count for remainder 0 at the end is 64. (Close to 2^8 ÷ 4, but not exactly.)",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "modular"
+    ],
+    "check": {
+      "kind": "sumDivisible",
+      "n": 8,
+      "k": 4
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-power-t041",
+    "subTopicId": "power",
+    "a": 1.4,
+    "b": 9.49,
+    "c": 0.25,
+    "stem": "How many subsets of {1, 2, …, 7} (including ∅) have a sum of elements divisible by 5?",
+    "options": [
+      "26",
+      "27",
+      "24",
+      "29"
+    ],
+    "answerIndex": 0,
+    "solution": "Track the sum modulo 5 as each number 1, …, 7 is put in or left out (a small table of 5 counts, updated 7 times). The count for remainder 0 at the end is 26. (Close to 2^7 ÷ 5, but not exactly.)",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "modular"
+    ],
+    "check": {
+      "kind": "sumDivisible",
+      "n": 7,
+      "k": 5
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-power-t042",
+    "subTopicId": "power",
+    "a": 1.4,
+    "b": 9.45,
+    "c": 0.25,
+    "stem": "S has 4 elements. How many ordered pairs (X, Y) of subsets of S satisfy X ∪ Y = S and |X ∩ Y| = 1?",
+    "options": [
+      "16",
+      "32",
+      "108",
+      "4"
+    ],
+    "answerIndex": 1,
+    "solution": "Choose the 1 shared element: C(4, 1). Each other element must be in exactly one of X, Y (it cannot be in neither): 2^3. Total 4 × 8 = 32.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "pairs-of-subsets"
+    ],
+    "check": {
+      "kind": "pairsCoverOverlap",
+      "n": 4,
+      "k": 1
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-power-t043",
+    "subTopicId": "power",
+    "a": 1.4,
+    "b": 9.47,
+    "c": 0.25,
+    "stem": "S has 5 elements. How many ordered pairs (X, Y) of subsets of S satisfy X ∪ Y = S and |X ∩ Y| = 2?",
+    "options": [
+      "80",
+      "10",
+      "270",
+      "32"
+    ],
+    "answerIndex": 0,
+    "solution": "Choose the 2 shared elements: C(5, 2). Each other element must be in exactly one of X, Y (it cannot be in neither): 2^3. Total 10 × 8 = 80.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "pairs-of-subsets"
+    ],
+    "check": {
+      "kind": "pairsCoverOverlap",
+      "n": 5,
+      "k": 2
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-power-t044",
+    "subTopicId": "power",
+    "a": 1.4,
+    "b": 9.48,
+    "c": 0.25,
+    "stem": "S has 4 elements. How many ordered pairs (X, Y) of subsets of S satisfy X ∪ Y = S and |X ∩ Y| = 2?",
+    "options": [
+      "24",
+      "6",
+      "16",
+      "54"
+    ],
+    "answerIndex": 0,
+    "solution": "Choose the 2 shared elements: C(4, 2). Each other element must be in exactly one of X, Y (it cannot be in neither): 2^2. Total 6 × 4 = 24.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "pairs-of-subsets"
+    ],
+    "check": {
+      "kind": "pairsCoverOverlap",
+      "n": 4,
+      "k": 2
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-rel-t045",
+    "subTopicId": "rel",
+    "a": 1.7,
+    "b": 9.24,
+    "c": 0.25,
+    "stem": "R = {(1, 2), (2, 3), (3, 4)}. How many ordered pairs are in the smallest transitive relation that contains R?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "3"
+    ],
+    "answerIndex": 1,
+    "solution": "Keep adding (a, c) whenever (a, b) and (b, c) are present, until nothing new appears. The result is {(1, 2), (2, 3), (3, 4), (1, 3), (2, 4), (1, 4)}: 6 pairs.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "closure"
+    ],
+    "check": {
+      "kind": "transClosure",
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-rel-t046",
+    "subTopicId": "rel",
+    "a": 1.7,
+    "b": 9.27,
+    "c": 0.25,
+    "stem": "R = {(1, 2), (2, 3), (3, 1)}. How many ordered pairs are in the smallest transitive relation that contains R?",
+    "options": [
+      "10",
+      "3",
+      "9",
+      "6"
+    ],
+    "answerIndex": 2,
+    "solution": "Keep adding (a, c) whenever (a, b) and (b, c) are present, until nothing new appears. The result is {(1, 2), (2, 3), (3, 1), (1, 3), (2, 1), (3, 2), (3, 3), (1, 1), (2, 2)}: 9 pairs.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "closure"
+    ],
+    "check": {
+      "kind": "transClosure",
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-rel-t047",
+    "subTopicId": "rel",
+    "a": 1.7,
+    "b": 8.86,
+    "c": 0.25,
+    "stem": "R = {(1, 2), (3, 4), (2, 3)}. How many ordered pairs are in the smallest transitive relation that contains R?",
+    "options": [
+      "6",
+      "3",
+      "7",
+      "5"
+    ],
+    "answerIndex": 0,
+    "solution": "Keep adding (a, c) whenever (a, b) and (b, c) are present, until nothing new appears. The result is {(1, 2), (3, 4), (2, 3), (1, 3), (2, 4), (1, 4)}: 6 pairs.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "closure"
+    ],
+    "check": {
+      "kind": "transClosure",
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-rel-t048",
+    "subTopicId": "rel",
+    "a": 1.7,
+    "b": 9.31,
+    "c": 0.25,
+    "stem": "R = {(1, 3), (3, 5), (5, 2)}. How many ordered pairs are in the smallest transitive relation that contains R?",
+    "options": [
+      "5",
+      "3",
+      "6",
+      "7"
+    ],
+    "answerIndex": 2,
+    "solution": "Keep adding (a, c) whenever (a, b) and (b, c) are present, until nothing new appears. The result is {(1, 3), (3, 5), (5, 2), (1, 5), (3, 2), (1, 2)}: 6 pairs.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "closure"
+    ],
+    "check": {
+      "kind": "transClosure",
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-rel-t049",
+    "subTopicId": "rel",
+    "a": 1.7,
+    "b": 9.3,
+    "c": 0.25,
+    "stem": "R = {(2, 1), (1, 3)}. How many ordered pairs are in the smallest transitive relation that contains R?",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "4"
+    ],
+    "answerIndex": 0,
+    "solution": "Keep adding (a, c) whenever (a, b) and (b, c) are present, until nothing new appears. The result is {(2, 1), (1, 3), (2, 3)}: 3 pairs.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "closure"
+    ],
+    "check": {
+      "kind": "transClosure",
+      "pairs": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-rel-t050",
+    "subTopicId": "rel",
+    "a": 1.7,
+    "b": 8.81,
+    "c": 0.25,
+    "stem": "R = {(1, 2), (2, 1), (2, 3)}. How many ordered pairs are in the smallest transitive relation that contains R?",
+    "options": [
+      "3",
+      "7",
+      "5",
+      "6"
+    ],
+    "answerIndex": 3,
+    "solution": "Keep adding (a, c) whenever (a, b) and (b, c) are present, until nothing new appears. The result is {(1, 2), (2, 1), (2, 3), (1, 1), (1, 3), (2, 2)}: 6 pairs.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "closure"
+    ],
+    "check": {
+      "kind": "transClosure",
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-rel-t051",
+    "subTopicId": "rel",
+    "a": 1.7,
+    "b": 9.07,
+    "c": 0.25,
+    "stem": "How many antisymmetric relations are there on a set with 2 elements?",
+    "options": [
+      "16",
+      "8",
+      "3",
+      "12"
+    ],
+    "answerIndex": 3,
+    "solution": "Each of the 2 diagonal pairs is free (2 ways). Each of the 1 unordered pairs {a, b} can hold neither, (a, b) only or (b, a) only (3 ways). Total 2^2 × 3^1 = 12.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "counting"
+    ],
+    "check": {
+      "kind": "antisymmetric",
+      "m": 2
+    }
+  },
+  {
+    "id": "srf-rel-t052",
+    "subTopicId": "rel",
+    "a": 1.7,
+    "b": 8.7,
+    "c": 0.25,
+    "stem": "How many antisymmetric relations are there on a set with 3 elements?",
+    "options": [
+      "512",
+      "27",
+      "64",
+      "216"
+    ],
+    "answerIndex": 3,
+    "solution": "Each of the 3 diagonal pairs is free (2 ways). Each of the 3 unordered pairs {a, b} can hold neither, (a, b) only or (b, a) only (3 ways). Total 2^3 × 3^3 = 216.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "counting"
+    ],
+    "check": {
+      "kind": "antisymmetric",
+      "m": 3
+    }
+  },
+  {
+    "id": "srf-rel-t053",
+    "subTopicId": "rel",
+    "a": 1.7,
+    "b": 9.28,
+    "c": 0.25,
+    "stem": "How many relations on a set with 2 elements are both symmetric and antisymmetric?",
+    "options": [
+      "8",
+      "1",
+      "2",
+      "4"
+    ],
+    "answerIndex": 3,
+    "solution": "If (a, b) with a ≠ b were in R, symmetry would add (b, a) and break antisymmetry. So only diagonal pairs can appear, each in or out: 2^2 = 4.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "counting"
+    ],
+    "check": {
+      "kind": "symAntisym",
+      "m": 2
+    }
+  },
+  {
+    "id": "srf-rel-t054",
+    "subTopicId": "rel",
+    "a": 1.7,
+    "b": 9.09,
+    "c": 0.25,
+    "stem": "How many relations on a set with 3 elements are both symmetric and antisymmetric?",
+    "options": [
+      "3",
+      "64",
+      "8",
+      "1"
+    ],
+    "answerIndex": 2,
+    "solution": "If (a, b) with a ≠ b were in R, symmetry would add (b, a) and break antisymmetry. So only diagonal pairs can appear, each in or out: 2^3 = 8.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "counting"
+    ],
+    "check": {
+      "kind": "symAntisym",
+      "m": 3
+    }
+  },
+  {
+    "id": "srf-rel-t055",
+    "subTopicId": "rel",
+    "a": 1.7,
+    "b": 9,
+    "c": 0.25,
+    "stem": "How many relations on a set with 4 elements are both symmetric and antisymmetric?",
+    "options": [
+      "1",
+      "16",
+      "1024",
+      "4"
+    ],
+    "answerIndex": 1,
+    "solution": "If (a, b) with a ≠ b were in R, symmetry would add (b, a) and break antisymmetry. So only diagonal pairs can appear, each in or out: 2^4 = 16.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "counting"
+    ],
+    "check": {
+      "kind": "symAntisym",
+      "m": 4
+    }
+  },
+  {
+    "id": "srf-rel-t056",
+    "subTopicId": "rel",
+    "a": 1.4,
+    "b": 9.48,
+    "c": 0.25,
+    "stem": "How many transitive relations are there on a set with 3 elements?",
+    "options": [
+      "219",
+      "171",
+      "64",
+      "512"
+    ],
+    "answerIndex": 1,
+    "solution": "There is no simple formula. Count by the shape of the relation (or check all 2⁹ = 512 relations by computer): 171 of them are transitive. For 2 elements the count is 13, which you can list by hand.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "counting"
+    ],
+    "check": {
+      "kind": "transitiveRel",
+      "m": 3
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-rel-t057",
+    "subTopicId": "rel",
+    "a": 1.4,
+    "b": 9.47,
+    "c": 0.25,
+    "stem": "How many transitive relations are there on a set with 2 elements?",
+    "options": [
+      "8",
+      "13",
+      "11",
+      "16"
+    ],
+    "answerIndex": 1,
+    "solution": "All 16 relations on {a, b}: the only ones that fail transitivity contain (a, b) and (b, a) but miss (a, a) or (b, b). Those are 3 (missing one or both loops), so 16 − 3 = 13.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "counting"
+    ],
+    "check": {
+      "kind": "transitiveRel",
+      "m": 2
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-rel-t058",
+    "subTopicId": "rel",
+    "a": 1.4,
+    "b": 9.46,
+    "c": 0.25,
+    "stem": "How many relations on {1, 2, 3} are both reflexive and transitive?",
+    "options": [
+      "27",
+      "29",
+      "19",
+      "64"
+    ],
+    "answerIndex": 1,
+    "solution": "Reflexive and transitive relations are “pre-orders”. Group the 3 elements into blocks (like an equivalence) and order the blocks partially. Counting all cases gives 29 (a computer check over the 64 reflexive relations agrees).",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "counting"
+    ],
+    "check": {
+      "kind": "reflTrans",
+      "m": 3
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-rel-t059",
+    "subTopicId": "rel",
+    "a": 1.4,
+    "b": 9.49,
+    "c": 0.25,
+    "stem": "How many relations on {1, 2, 3} are both symmetric and transitive (not necessarily reflexive)?",
+    "options": [
+      "8",
+      "64",
+      "15",
+      "5"
+    ],
+    "answerIndex": 2,
+    "solution": "Such a relation is an equivalence relation on some subset T of {1, 2, 3} (the elements related to anything). Sum over T of the number of partitions of T: 1 + 3·1 + 3·2 + 1·5 = 15.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "counting"
+    ],
+    "check": {
+      "kind": "symTrans",
+      "m": 3
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-rel-t060",
+    "subTopicId": "rel",
+    "a": 1.4,
+    "b": 9.47,
+    "c": 0.25,
+    "stem": "How many relations on a set with 3 elements are reflexive and antisymmetric?",
+    "options": [
+      "8",
+      "64",
+      "28",
+      "27"
+    ],
+    "answerIndex": 3,
+    "solution": "The 3 diagonal pairs are forced in. Each of the 3 unordered pairs {a, b} has 3 options: neither, (a, b) only, (b, a) only. Total 3^3 = 27.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "counting"
+    ],
+    "check": {
+      "kind": "reflAntisym",
+      "m": 3
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-rel-t061",
+    "subTopicId": "rel",
+    "a": 1.4,
+    "b": 9.46,
+    "c": 0.25,
+    "stem": "How many relations on a set with 4 elements are reflexive and antisymmetric?",
+    "options": [
+      "81",
+      "64",
+      "729",
+      "4096"
+    ],
+    "answerIndex": 2,
+    "solution": "The 4 diagonal pairs are forced in. Each of the 6 unordered pairs {a, b} has 3 options: neither, (a, b) only, (b, a) only. Total 3^6 = 729.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "counting"
+    ],
+    "check": {
+      "kind": "reflAntisym",
+      "m": 4
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-types-t062",
+    "subTopicId": "types",
+    "a": 1.7,
+    "b": 6.21,
+    "c": 0.25,
+    "stem": "On A = {1, 2, 3}, R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)}. Which describes R?",
+    "options": [
+      "Symmetric and transitive only",
+      "Transitive only",
+      "Equivalence relation",
+      "Reflexive and symmetric only"
+    ],
+    "answerIndex": 2,
+    "solution": "Check each property: all of (1, 1), (2, 2), (3, 3) are present, so it is reflexive; every pair has its reverse, so it is symmetric; every two-step chain has its shortcut, so it is transitive. So: Equivalence relation.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "properties"
+    ],
+    "check": {
+      "kind": "relKind",
+      "A": [
+        1,
+        2,
+        3
+      ],
+      "R": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-types-t063",
+    "subTopicId": "types",
+    "a": 1.7,
+    "b": 6.06,
+    "c": 0.25,
+    "stem": "On A = {1, 2, 3}, R = {(1, 1), (2, 2), (3, 3), (1, 2)}. Which describes R?",
+    "options": [
+      "Transitive only",
+      "Reflexive and transitive only",
+      "Reflexive only",
+      "None of the three"
+    ],
+    "answerIndex": 1,
+    "solution": "Check each property: all of (1, 1), (2, 2), (3, 3) are present, so it is reflexive; (1, 2) is present but its reverse is not, so it is not symmetric; every two-step chain has its shortcut, so it is transitive. So: Reflexive and transitive only.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "properties"
+    ],
+    "check": {
+      "kind": "relKind",
+      "A": [
+        1,
+        2,
+        3
+      ],
+      "R": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-types-t064",
+    "subTopicId": "types",
+    "a": 1.7,
+    "b": 5.93,
+    "c": 0.25,
+    "stem": "On A = {1, 2, 3}, R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 1), (2, 3), (3, 2)}. Which describes R?",
+    "options": [
+      "None of the three",
+      "Reflexive only",
+      "Reflexive and symmetric only",
+      "Equivalence relation"
+    ],
+    "answerIndex": 2,
+    "solution": "Check each property: all of (1, 1), (2, 2), (3, 3) are present, so it is reflexive; every pair has its reverse, so it is symmetric; (1, 2) and (2, 3) are present but (1, 3) is not, so it is not transitive. So: Reflexive and symmetric only.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "properties"
+    ],
+    "check": {
+      "kind": "relKind",
+      "A": [
+        1,
+        2,
+        3
+      ],
+      "R": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-types-t065",
+    "subTopicId": "types",
+    "a": 1.7,
+    "b": 6.07,
+    "c": 0.25,
+    "stem": "On A = {1, 2, 3}, R = {(1, 2), (2, 1), (1, 1), (2, 2)}. Which describes R?",
+    "options": [
+      "Symmetric and transitive only",
+      "Reflexive only",
+      "Reflexive and symmetric only",
+      "Reflexive and transitive only"
+    ],
+    "answerIndex": 0,
+    "solution": "Check each property: (3, 3) is missing, so it is not reflexive; every pair has its reverse, so it is symmetric; every two-step chain has its shortcut, so it is transitive. So: Symmetric and transitive only.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "properties"
+    ],
+    "check": {
+      "kind": "relKind",
+      "A": [
+        1,
+        2,
+        3
+      ],
+      "R": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-types-t066",
+    "subTopicId": "types",
+    "a": 1.7,
+    "b": 6.14,
+    "c": 0.25,
+    "stem": "On A = {1, 2, 3}, R = {(1, 2), (2, 3), (1, 3)}. Which describes R?",
+    "options": [
+      "Transitive only",
+      "Symmetric only",
+      "Reflexive only",
+      "None of the three"
+    ],
+    "answerIndex": 0,
+    "solution": "Check each property: (1, 1) is missing, so it is not reflexive; (1, 2) is present but its reverse is not, so it is not symmetric; every two-step chain has its shortcut, so it is transitive. So: Transitive only.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "properties"
+    ],
+    "check": {
+      "kind": "relKind",
+      "A": [
+        1,
+        2,
+        3
+      ],
+      "R": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-types-t067",
+    "subTopicId": "types",
+    "a": 1.7,
+    "b": 6.15,
+    "c": 0.25,
+    "stem": "On A = {1, 2, 3}, R = {(1, 2), (2, 1)}. Which describes R?",
+    "options": [
+      "Symmetric and transitive only",
+      "Symmetric only",
+      "Reflexive and transitive only",
+      "Reflexive and symmetric only"
+    ],
+    "answerIndex": 1,
+    "solution": "Check each property: (1, 1) is missing, so it is not reflexive; every pair has its reverse, so it is symmetric; (1, 2) and (2, 1) are present but (1, 1) is not, so it is not transitive. So: Symmetric only.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "properties"
+    ],
+    "check": {
+      "kind": "relKind",
+      "A": [
+        1,
+        2,
+        3
+      ],
+      "R": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-types-t068",
+    "subTopicId": "types",
+    "a": 1.7,
+    "b": 6.27,
+    "c": 0.25,
+    "stem": "On A = {1, 2, 3}, R = {(1, 1), (2, 2), (1, 2), (2, 3)}. Which describes R?",
+    "options": [
+      "Reflexive and transitive only",
+      "Equivalence relation",
+      "Reflexive and symmetric only",
+      "None of the three"
+    ],
+    "answerIndex": 3,
+    "solution": "Check each property: (3, 3) is missing, so it is not reflexive; (1, 2) is present but its reverse is not, so it is not symmetric; (1, 2) and (2, 3) are present but (1, 3) is not, so it is not transitive. So: None of the three.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "properties"
+    ],
+    "check": {
+      "kind": "relKind",
+      "A": [
+        1,
+        2,
+        3
+      ],
+      "R": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-types-t069",
+    "subTopicId": "types",
+    "a": 1.7,
+    "b": 5.91,
+    "c": 0.25,
+    "stem": "On A = {1, 2, 3}, R = {(1, 1), (2, 2), (3, 3)}. Which describes R?",
+    "options": [
+      "Equivalence relation",
+      "Transitive only",
+      "Reflexive and symmetric only",
+      "None of the three"
+    ],
+    "answerIndex": 0,
+    "solution": "Check each property: all of (1, 1), (2, 2), (3, 3) are present, so it is reflexive; every pair has its reverse, so it is symmetric; every two-step chain has its shortcut, so it is transitive. So: Equivalence relation.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "properties"
+    ],
+    "check": {
+      "kind": "relKind",
+      "A": [
+        1,
+        2,
+        3
+      ],
+      "R": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-types-t070",
+    "subTopicId": "types",
+    "a": 1.7,
+    "b": 5.88,
+    "c": 0.25,
+    "stem": "On A = {1, 2, 3}, R = {(1, 2), (2, 3)}. Which describes R?",
+    "options": [
+      "Reflexive and transitive only",
+      "Transitive only",
+      "Symmetric and transitive only",
+      "None of the three"
+    ],
+    "answerIndex": 3,
+    "solution": "Check each property: (1, 1) is missing, so it is not reflexive; (1, 2) is present but its reverse is not, so it is not symmetric; (1, 2) and (2, 3) are present but (1, 3) is not, so it is not transitive. So: None of the three.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "properties"
+    ],
+    "check": {
+      "kind": "relKind",
+      "A": [
+        1,
+        2,
+        3
+      ],
+      "R": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-types-t071",
+    "subTopicId": "types",
+    "a": 1.7,
+    "b": 6.01,
+    "c": 0.25,
+    "stem": "On A = {1, 2, 3}, R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 3), (1, 3)}. Which describes R?",
+    "options": [
+      "Reflexive and transitive only",
+      "Equivalence relation",
+      "Transitive only",
+      "Reflexive and symmetric only"
+    ],
+    "answerIndex": 0,
+    "solution": "Check each property: all of (1, 1), (2, 2), (3, 3) are present, so it is reflexive; (1, 2) is present but its reverse is not, so it is not symmetric; every two-step chain has its shortcut, so it is transitive. So: Reflexive and transitive only.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "properties"
+    ],
+    "check": {
+      "kind": "relKind",
+      "A": [
+        1,
+        2,
+        3
+      ],
+      "R": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-types-t072",
+    "subTopicId": "types",
+    "a": 1.7,
+    "b": 5.67,
+    "c": 0.25,
+    "stem": "On A = {1, …, 5}, how many ordered pairs are in the smallest equivalence relation containing {(1, 2), (2, 3), (4, 5)}?",
+    "options": [
+      "25",
+      "13",
+      "11",
+      "8"
+    ],
+    "answerIndex": 1,
+    "solution": "The given pairs join the elements into classes of sizes 3, 2. Each class of size k gives k² pairs: 3² + 2² = 13.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "classes"
+    ],
+    "check": {
+      "kind": "eqClosure",
+      "m": 5,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-types-t073",
+    "subTopicId": "types",
+    "a": 1.7,
+    "b": 6.11,
+    "c": 0.25,
+    "stem": "On A = {1, …, 5}, how many ordered pairs are in the smallest equivalence relation containing {(1, 2), (3, 4)}?",
+    "options": [
+      "9",
+      "25",
+      "4",
+      "10"
+    ],
+    "answerIndex": 0,
+    "solution": "The given pairs join the elements into classes of sizes 2, 2, 1. Each class of size k gives k² pairs: 2² + 2² + 1² = 9.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "classes"
+    ],
+    "check": {
+      "kind": "eqClosure",
+      "m": 5,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-types-t074",
+    "subTopicId": "types",
+    "a": 1.7,
+    "b": 5.86,
+    "c": 0.25,
+    "stem": "On A = {1, …, 5}, how many ordered pairs are in the smallest equivalence relation containing {(1, 2), (2, 3), (3, 4)}?",
+    "options": [
+      "11",
+      "12",
+      "17",
+      "25"
+    ],
+    "answerIndex": 2,
+    "solution": "The given pairs join the elements into classes of sizes 4, 1. Each class of size k gives k² pairs: 4² + 1² = 17.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "classes"
+    ],
+    "check": {
+      "kind": "eqClosure",
+      "m": 5,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-types-t075",
+    "subTopicId": "types",
+    "a": 1.7,
+    "b": 5.6,
+    "c": 0.25,
+    "stem": "On A = {1, …, 6}, how many ordered pairs are in the smallest equivalence relation containing {(1, 2), (2, 3), (4, 5), (5, 6)}?",
+    "options": [
+      "14",
+      "12",
+      "18",
+      "36"
+    ],
+    "answerIndex": 2,
+    "solution": "The given pairs join the elements into classes of sizes 3, 3. Each class of size k gives k² pairs: 3² + 3² = 18.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "classes"
+    ],
+    "check": {
+      "kind": "eqClosure",
+      "m": 6,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-types-t076",
+    "subTopicId": "types",
+    "a": 1.7,
+    "b": 5.89,
+    "c": 0.25,
+    "stem": "On A = {1, …, 6}, how many ordered pairs are in the smallest equivalence relation containing {(1, 2), (3, 4), (5, 6)}?",
+    "options": [
+      "12",
+      "13",
+      "6",
+      "36"
+    ],
+    "answerIndex": 0,
+    "solution": "The given pairs join the elements into classes of sizes 2, 2, 2. Each class of size k gives k² pairs: 2² + 2² + 2² = 12.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "classes"
+    ],
+    "check": {
+      "kind": "eqClosure",
+      "m": 6,
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "srf-types-t077",
+    "subTopicId": "types",
+    "a": 1.4,
+    "b": 9.45,
+    "c": 0.25,
+    "stem": "How many equivalence relations on {1, 2, …, 4} have 1 and 2 in the same class?",
+    "options": [
+      "15",
+      "8",
+      "5",
+      "11"
+    ],
+    "answerIndex": 2,
+    "solution": "Glue 1 and 2 together into one element. Then any partition of the 3 resulting elements gives one such relation: Bell number B(3) = 5.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "bell-numbers"
+    ],
+    "check": {
+      "kind": "eqWithPair",
+      "m": 4
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-types-t078",
+    "subTopicId": "types",
+    "a": 1.4,
+    "b": 9.5,
+    "c": 0.25,
+    "stem": "How many equivalence relations on {1, 2, …, 5} have 1 and 2 in the same class?",
+    "options": [
+      "52",
+      "38",
+      "16",
+      "15"
+    ],
+    "answerIndex": 3,
+    "solution": "Glue 1 and 2 together into one element. Then any partition of the 4 resulting elements gives one such relation: Bell number B(4) = 15.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "bell-numbers"
+    ],
+    "check": {
+      "kind": "eqWithPair",
+      "m": 5
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-types-t079",
+    "subTopicId": "types",
+    "a": 1.4,
+    "b": 9.48,
+    "c": 0.25,
+    "stem": "How many equivalence relations on {1, 2, …, 6} have 1 and 2 in the same class?",
+    "options": [
+      "52",
+      "32",
+      "203",
+      "152"
+    ],
+    "answerIndex": 0,
+    "solution": "Glue 1 and 2 together into one element. Then any partition of the 5 resulting elements gives one such relation: Bell number B(5) = 52.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "bell-numbers"
+    ],
+    "check": {
+      "kind": "eqWithPair",
+      "m": 6
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-types-t080",
+    "subTopicId": "types",
+    "a": 1.4,
+    "b": 9.49,
+    "c": 0.25,
+    "stem": "How many equivalence relations on a 4-element set have exactly 2 equivalence classes?",
+    "options": [
+      "1",
+      "9",
+      "7",
+      "6"
+    ],
+    "answerIndex": 2,
+    "solution": "This is the number of ways to split 4 elements into 2 non-empty groups, the Stirling number S(4, 2). Using S(n, k) = k·S(n − 1, k) + S(n − 1, k − 1): S(4, 2) = 7.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "stirling"
+    ],
+    "check": {
+      "kind": "eqClasses",
+      "m": 4,
+      "k": 2
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-types-t081",
+    "subTopicId": "types",
+    "a": 1.4,
+    "b": 9.49,
+    "c": 0.25,
+    "stem": "How many equivalence relations on a 5-element set have exactly 2 equivalence classes?",
+    "options": [
+      "17",
+      "15",
+      "10",
+      "1"
+    ],
+    "answerIndex": 1,
+    "solution": "This is the number of ways to split 5 elements into 2 non-empty groups, the Stirling number S(5, 2). Using S(n, k) = k·S(n − 1, k) + S(n − 1, k − 1): S(5, 2) = 15.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "stirling"
+    ],
+    "check": {
+      "kind": "eqClasses",
+      "m": 5,
+      "k": 2
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-types-t082",
+    "subTopicId": "types",
+    "a": 1.4,
+    "b": 9.48,
+    "c": 0.25,
+    "stem": "How many equivalence relations on a 5-element set have exactly 3 equivalence classes?",
+    "options": [
+      "15",
+      "25",
+      "10",
+      "28"
+    ],
+    "answerIndex": 1,
+    "solution": "This is the number of ways to split 5 elements into 3 non-empty groups, the Stirling number S(5, 3). Using S(n, k) = k·S(n − 1, k) + S(n − 1, k − 1): S(5, 3) = 25.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "stirling"
+    ],
+    "check": {
+      "kind": "eqClasses",
+      "m": 5,
+      "k": 3
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-types-t083",
+    "subTopicId": "types",
+    "a": 1.4,
+    "b": 9.48,
+    "c": 0.25,
+    "stem": "How many equivalence relations on a 6-element set have exactly 3 equivalence classes?",
+    "options": [
+      "20",
+      "93",
+      "31",
+      "90"
+    ],
+    "answerIndex": 3,
+    "solution": "This is the number of ways to split 6 elements into 3 non-empty groups, the Stirling number S(6, 3). Using S(n, k) = k·S(n − 1, k) + S(n − 1, k − 1): S(6, 3) = 90.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "stirling"
+    ],
+    "check": {
+      "kind": "eqClasses",
+      "m": 6,
+      "k": 3
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-types-t084",
+    "subTopicId": "types",
+    "a": 1.4,
+    "b": 9.49,
+    "c": 0.25,
+    "stem": "How many equivalence relations on a 4-element set have exactly 3 equivalence classes?",
+    "options": [
+      "9",
+      "4",
+      "6",
+      "7"
+    ],
+    "answerIndex": 2,
+    "solution": "This is the number of ways to split 4 elements into 3 non-empty groups, the Stirling number S(4, 3). Using S(n, k) = k·S(n − 1, k) + S(n − 1, k − 1): S(4, 3) = 6.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "stirling"
+    ],
+    "check": {
+      "kind": "eqClasses",
+      "m": 4,
+      "k": 3
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-fun-t085",
+    "subTopicId": "fun",
+    "a": 1.4,
+    "b": 9.49,
+    "c": 0.25,
+    "stem": "How many integers x with −8 ≤ x ≤ 8 lie in the domain of f(x) = √((x + 2)(x − 1)(x − 4))?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "11"
+    ],
+    "answerIndex": 2,
+    "solution": "Sign chart of the cubic with roots −2, 1, 4: it is ≥ 0 on [−2, 1] and on [4, ∞). Integers from −2 to 1: 4; from 4 to 8: 5. Total 9.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "sign-chart"
+    ],
+    "check": {
+      "kind": "cubicDomain",
+      "p": -2,
+      "q": 1,
+      "r": 4,
+      "s": 1,
+      "lo": -8,
+      "hi": 8
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-fun-t086",
+    "subTopicId": "fun",
+    "a": 1.4,
+    "b": 9.47,
+    "c": 0.25,
+    "stem": "How many integers x with −8 ≤ x ≤ 8 lie in the domain of f(x) = √((x + 3)x(x − 5))?",
+    "options": [
+      "7",
+      "9",
+      "8",
+      "10"
+    ],
+    "answerIndex": 2,
+    "solution": "Sign chart of the cubic with roots −3, 0, 5: it is ≥ 0 on [−3, 0] and on [5, ∞). Integers from −3 to 0: 4; from 5 to 8: 4. Total 8.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "sign-chart"
+    ],
+    "check": {
+      "kind": "cubicDomain",
+      "p": -3,
+      "q": 0,
+      "r": 5,
+      "s": 1,
+      "lo": -8,
+      "hi": 8
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-fun-t087",
+    "subTopicId": "fun",
+    "a": 1.4,
+    "b": 9.46,
+    "c": 0.25,
+    "stem": "How many integers x with −8 ≤ x ≤ 8 lie in the domain of f(x) = √((x + 1)(x − 2)(x − 6))?",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "6"
+    ],
+    "answerIndex": 2,
+    "solution": "Sign chart of the cubic with roots −1, 2, 6: it is ≥ 0 on [−1, 2] and on [6, ∞). Integers from −1 to 2: 4; from 6 to 8: 3. Total 7.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "sign-chart"
+    ],
+    "check": {
+      "kind": "cubicDomain",
+      "p": -1,
+      "q": 2,
+      "r": 6,
+      "s": 1,
+      "lo": -8,
+      "hi": 8
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-fun-t088",
+    "subTopicId": "fun",
+    "a": 1.4,
+    "b": 9.48,
+    "c": 0.25,
+    "stem": "How many integers x with −8 ≤ x ≤ 8 lie in the domain of f(x) = √((x + 4)(x + 1)(x − 3))?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "12"
+    ],
+    "answerIndex": 2,
+    "solution": "Sign chart of the cubic with roots −4, −1, 3: it is ≥ 0 on [−4, −1] and on [3, ∞). Integers from −4 to −1: 4; from 3 to 8: 6. Total 10.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "sign-chart"
+    ],
+    "check": {
+      "kind": "cubicDomain",
+      "p": -4,
+      "q": -1,
+      "r": 3,
+      "s": 1,
+      "lo": -8,
+      "hi": 8
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-fun-t089",
+    "subTopicId": "fun",
+    "a": 1.4,
+    "b": 9.47,
+    "c": 0.25,
+    "stem": "For how many integers n with 1 ≤ n ≤ 60 is ⌊n/2⌋ + ⌊n/3⌋ = ⌊5n/6⌋?",
+    "options": [
+      "50",
+      "54",
+      "10",
+      "51"
+    ],
+    "answerIndex": 0,
+    "solution": "Write n = 6k + t with 0 ≤ t < 6. The equation holds or fails depending only on t, so check t = 0, …, 5 once and count how often each good t appears up to 60. The total is 50.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "greatest-integer"
+    ],
+    "check": {
+      "kind": "floorSum",
+      "N": 60,
+      "p": 2,
+      "q": 3
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-fun-t090",
+    "subTopicId": "fun",
+    "a": 1.4,
+    "b": 9.48,
+    "c": 0.25,
+    "stem": "For how many integers n with 1 ≤ n ≤ 50 is ⌊n/2⌋ + ⌊n/5⌋ = ⌊7n/10⌋?",
+    "options": [
+      "44",
+      "5",
+      "40",
+      "10"
+    ],
+    "answerIndex": 2,
+    "solution": "Write n = 10k + t with 0 ≤ t < 10. The equation holds or fails depending only on t, so check t = 0, …, 9 once and count how often each good t appears up to 50. The total is 40.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "greatest-integer"
+    ],
+    "check": {
+      "kind": "floorSum",
+      "N": 50,
+      "p": 2,
+      "q": 5
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-fun-t091",
+    "subTopicId": "fun",
+    "a": 1.4,
+    "b": 9.5,
+    "c": 0.25,
+    "stem": "For how many integers n with 1 ≤ n ≤ 60 is ⌊n/3⌋ + ⌊n/4⌋ = ⌊7n/12⌋?",
+    "options": [
+      "49",
+      "45",
+      "5",
+      "15"
+    ],
+    "answerIndex": 1,
+    "solution": "Write n = 12k + t with 0 ≤ t < 12. The equation holds or fails depending only on t, so check t = 0, …, 11 once and count how often each good t appears up to 60. The total is 45.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "greatest-integer"
+    ],
+    "check": {
+      "kind": "floorSum",
+      "N": 60,
+      "p": 3,
+      "q": 4
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-fun-t092",
+    "subTopicId": "fun",
+    "a": 1.4,
+    "b": 9.45,
+    "c": 0.25,
+    "stem": "For how many integers n with 1 ≤ n ≤ 100 is ⌊n/2⌋ + ⌊n/3⌋ = ⌊5n/6⌋?",
+    "options": [
+      "85",
+      "84",
+      "88",
+      "16"
+    ],
+    "answerIndex": 1,
+    "solution": "Write n = 6k + t with 0 ≤ t < 6. The equation holds or fails depending only on t, so check t = 0, …, 5 once and count how often each good t appears up to 100. The total is 84.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "greatest-integer"
+    ],
+    "check": {
+      "kind": "floorSum",
+      "N": 100,
+      "p": 2,
+      "q": 3
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-fun-t093",
+    "subTopicId": "fun",
+    "a": 1.4,
+    "b": 9.48,
+    "c": 0.25,
+    "stem": "For how many integers n with 1 ≤ n ≤ 50 does ⌊√n⌋ divide n?",
+    "options": [
+      "16",
+      "14",
+      "19",
+      "22"
+    ],
+    "answerIndex": 2,
+    "solution": "For ⌊√n⌋ = k, n runs from k² to k² + 2k. The multiples of k there are k², k² + k and k² + 2k: three each. Count these blocks up to 50, taking only the part of the last block that fits: 19.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "greatest-integer"
+    ],
+    "check": {
+      "kind": "sqrtDivides",
+      "N": 50
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-fun-t094",
+    "subTopicId": "fun",
+    "a": 1.4,
+    "b": 9.49,
+    "c": 0.25,
+    "stem": "For how many integers n with 1 ≤ n ≤ 100 does ⌊√n⌋ divide n?",
+    "options": [
+      "20",
+      "31",
+      "25",
+      "28"
+    ],
+    "answerIndex": 3,
+    "solution": "For ⌊√n⌋ = k, n runs from k² to k² + 2k. The multiples of k there are k², k² + k and k² + 2k: three each. Count these blocks up to 100, taking only the part of the last block that fits: 28.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "greatest-integer"
+    ],
+    "check": {
+      "kind": "sqrtDivides",
+      "N": 100
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-fun-t095",
+    "subTopicId": "fun",
+    "a": 1.4,
+    "b": 9.49,
+    "c": 0.25,
+    "stem": "For how many integers n with 1 ≤ n ≤ 120 does ⌊√n⌋ divide n?",
+    "options": [
+      "27",
+      "33",
+      "30",
+      "20"
+    ],
+    "answerIndex": 2,
+    "solution": "For ⌊√n⌋ = k, n runs from k² to k² + 2k. The multiples of k there are k², k² + k and k² + 2k: three each. Count these blocks up to 120, taking only the part of the last block that fits: 30.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "greatest-integer"
+    ],
+    "check": {
+      "kind": "sqrtDivides",
+      "N": 120
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-fun-t096",
+    "subTopicId": "fun",
+    "a": 1.7,
+    "b": 8.62,
+    "c": 0.25,
+    "stem": "f(x) = x² − 4x + 5 on the integers x = −3, …, 7. How many different values does f take?",
+    "options": [
+      "7",
+      "11",
+      "4",
+      "6"
+    ],
+    "answerIndex": 3,
+    "solution": "f is symmetric about x = 2: f(2 + t) = f(2 − t). Values repeat in mirror pairs, so count the distinct distances from 2: 6 values.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "range"
+    ],
+    "check": {
+      "kind": "rangeQuadInt",
+      "b": -4,
+      "c": 5,
+      "lo": -3,
+      "hi": 7
+    }
+  },
+  {
+    "id": "srf-fun-t097",
+    "subTopicId": "fun",
+    "a": 1.7,
+    "b": 9.37,
+    "c": 0.25,
+    "stem": "f(x) = x² + 2x − 3 on the integers x = −6, …, 4. How many different values does f take?",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "11"
+    ],
+    "answerIndex": 1,
+    "solution": "f is symmetric about x = −1: f(−1 + t) = f(−1 − t). Values repeat in mirror pairs, so count the distinct distances from −1: 6 values.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "range"
+    ],
+    "check": {
+      "kind": "rangeQuadInt",
+      "b": 2,
+      "c": -3,
+      "lo": -6,
+      "hi": 4
+    }
+  },
+  {
+    "id": "srf-fun-t098",
+    "subTopicId": "fun",
+    "a": 1.7,
+    "b": 8.95,
+    "c": 0.25,
+    "stem": "f(x) = x² − 6x + 2 on the integers x = 0, …, 10. How many different values does f take?",
+    "options": [
+      "9",
+      "8",
+      "11",
+      "6"
+    ],
+    "answerIndex": 1,
+    "solution": "f is symmetric about x = 3: f(3 + t) = f(3 − t). Values repeat in mirror pairs, so count the distinct distances from 3: 8 values.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "range"
+    ],
+    "check": {
+      "kind": "rangeQuadInt",
+      "b": -6,
+      "c": 2,
+      "lo": 0,
+      "hi": 10
+    }
+  },
+  {
+    "id": "srf-onto-t099",
+    "subTopicId": "onto",
+    "a": 1.7,
+    "b": 8.1,
+    "c": 0.25,
+    "stem": "How many onto functions are there from a 4-element set to a 3-element set?",
+    "options": [
+      "24",
+      "81",
+      "36",
+      "78"
+    ],
+    "answerIndex": 2,
+    "solution": "3^4 − 3·2^4 + 3 = 81 − 48 + 3 = 36 (remove functions missing an output, add back those missing two).",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "onto"
+    ],
+    "check": {
+      "kind": "surjections",
+      "m": 4,
+      "n": 3
+    }
+  },
+  {
+    "id": "srf-onto-t100",
+    "subTopicId": "onto",
+    "a": 1.7,
+    "b": 8.38,
+    "c": 0.25,
+    "stem": "How many onto functions are there from a 5-element set to a 2-element set?",
+    "options": [
+      "32",
+      "30",
+      "20",
+      "31"
+    ],
+    "answerIndex": 1,
+    "solution": "All 2^5 = 32 functions, minus the 2 constant ones: 30.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "onto"
+    ],
+    "check": {
+      "kind": "surjections",
+      "m": 5,
+      "n": 2
+    }
+  },
+  {
+    "id": "srf-onto-t101",
+    "subTopicId": "onto",
+    "a": 1.7,
+    "b": 8.24,
+    "c": 0.25,
+    "stem": "How many onto functions are there from a 6-element set to a 2-element set?",
+    "options": [
+      "64",
+      "62",
+      "63",
+      "30"
+    ],
+    "answerIndex": 1,
+    "solution": "All 2^6 = 64 functions, minus the 2 constant ones: 62.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "onto"
+    ],
+    "check": {
+      "kind": "surjections",
+      "m": 6,
+      "n": 2
+    }
+  },
+  {
+    "id": "srf-onto-t102",
+    "subTopicId": "onto",
+    "a": 1.7,
+    "b": 8.34,
+    "c": 0.25,
+    "stem": "How many onto functions are there from a 4-element set to a 2-element set?",
+    "options": [
+      "16",
+      "12",
+      "14",
+      "15"
+    ],
+    "answerIndex": 2,
+    "solution": "All 2^4 = 16 functions, minus the 2 constant ones: 14.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "onto"
+    ],
+    "check": {
+      "kind": "surjections",
+      "m": 4,
+      "n": 2
+    }
+  },
+  {
+    "id": "srf-onto-t103",
+    "subTopicId": "onto",
+    "a": 1.7,
+    "b": 8.04,
+    "c": 0.25,
+    "stem": "How many onto functions are there from a 6-element set to a 3-element set?",
+    "options": [
+      "120",
+      "726",
+      "540",
+      "729"
+    ],
+    "answerIndex": 2,
+    "solution": "3^6 − 3·2^6 + 3 = 729 − 192 + 3 = 540 (remove functions missing an output, add back those missing two).",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "onto"
+    ],
+    "check": {
+      "kind": "surjections",
+      "m": 6,
+      "n": 3
+    }
+  },
+  {
+    "id": "srf-onto-t104",
+    "subTopicId": "onto",
+    "a": 1.7,
+    "b": 8.27,
+    "c": 0.25,
+    "stem": "How many one-one functions are there from {1, …, 3} to {1, …, 6}?",
+    "options": [
+      "120",
+      "216",
+      "20",
+      "60"
+    ],
+    "answerIndex": 0,
+    "solution": "6 × 5 × 4 = 120: each input avoids the outputs already used.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "one-one"
+    ],
+    "check": {
+      "kind": "injections",
+      "m": 3,
+      "n": 6
+    }
+  },
+  {
+    "id": "srf-onto-t105",
+    "subTopicId": "onto",
+    "a": 1.7,
+    "b": 8.26,
+    "c": 0.25,
+    "stem": "How many one-one functions are there from {1, …, 4} to {1, …, 6}?",
+    "options": [
+      "15",
+      "180",
+      "360",
+      "1296"
+    ],
+    "answerIndex": 2,
+    "solution": "6 × 5 × 4 × 3 = 360: each input avoids the outputs already used.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "one-one"
+    ],
+    "check": {
+      "kind": "injections",
+      "m": 4,
+      "n": 6
+    }
+  },
+  {
+    "id": "srf-onto-t106",
+    "subTopicId": "onto",
+    "a": 1.7,
+    "b": 8.17,
+    "c": 0.25,
+    "stem": "How many one-one functions are there from {1, …, 2} to {1, …, 7}?",
+    "options": [
+      "43",
+      "49",
+      "42",
+      "21"
+    ],
+    "answerIndex": 2,
+    "solution": "7 × 6 = 42: each input avoids the outputs already used.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "one-one"
+    ],
+    "check": {
+      "kind": "injections",
+      "m": 2,
+      "n": 7
+    }
+  },
+  {
+    "id": "srf-onto-t107",
+    "subTopicId": "onto",
+    "a": 1.7,
+    "b": 8.94,
+    "c": 0.25,
+    "stem": "How many bijections f of {1, …, 4} satisfy f(i) ≠ i for every i?",
+    "options": [
+      "23",
+      "6",
+      "9",
+      "8"
+    ],
+    "answerIndex": 2,
+    "solution": "These are derangements. Dₙ = (n − 1)(Dₙ₋₁ + Dₙ₋₂) with D₁ = 0, D₂ = 1 gives D₃ = 2, D₄ = 9, D₅ = 44. So the answer is 9.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "derangements"
+    ],
+    "check": {
+      "kind": "derangements",
+      "n": 4
+    }
+  },
+  {
+    "id": "srf-onto-t108",
+    "subTopicId": "onto",
+    "a": 1.7,
+    "b": 8.74,
+    "c": 0.25,
+    "stem": "How many bijections f of {1, …, 5} satisfy f(i) ≠ i for every i?",
+    "options": [
+      "24",
+      "119",
+      "45",
+      "44"
+    ],
+    "answerIndex": 3,
+    "solution": "These are derangements. Dₙ = (n − 1)(Dₙ₋₁ + Dₙ₋₂) with D₁ = 0, D₂ = 1 gives D₃ = 2, D₄ = 9, D₅ = 44. So the answer is 44.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "derangements"
+    ],
+    "check": {
+      "kind": "derangements",
+      "n": 5
+    }
+  },
+  {
+    "id": "srf-onto-t109",
+    "subTopicId": "onto",
+    "a": 1.7,
+    "b": 8.62,
+    "c": 0.25,
+    "stem": "How many functions f : {1, …, 3} → {1, …, 3} satisfy f(f(x)) = x for every x?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ],
+    "answerIndex": 2,
+    "solution": "f must be built from fixed points and disjoint swaps. Count by the number of swaps: 1 + 3 = 4.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "involutions"
+    ],
+    "check": {
+      "kind": "involutions",
+      "n": 3
+    }
+  },
+  {
+    "id": "srf-onto-t110",
+    "subTopicId": "onto",
+    "a": 1.7,
+    "b": 8.72,
+    "c": 0.25,
+    "stem": "How many functions f : {1, …, 4} → {1, …, 4} satisfy f(f(x)) = x for every x?",
+    "options": [
+      "8",
+      "24",
+      "9",
+      "10"
+    ],
+    "answerIndex": 3,
+    "solution": "f must be built from fixed points and disjoint swaps. Count by the number of swaps: 1 + 6 + 3 = 10.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "involutions"
+    ],
+    "check": {
+      "kind": "involutions",
+      "n": 4
+    }
+  },
+  {
+    "id": "srf-onto-t111",
+    "subTopicId": "onto",
+    "a": 1.7,
+    "b": 9.17,
+    "c": 0.25,
+    "stem": "How many functions f : {1, …, 5} → {1, …, 5} satisfy f(f(x)) = x for every x?",
+    "options": [
+      "16",
+      "25",
+      "26",
+      "120"
+    ],
+    "answerIndex": 2,
+    "solution": "f must be built from fixed points and disjoint swaps. Count by the number of swaps: 1 + 10 + 15 = 26.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "involutions"
+    ],
+    "check": {
+      "kind": "involutions",
+      "n": 5
+    }
+  },
+  {
+    "id": "srf-onto-t112",
+    "subTopicId": "onto",
+    "a": 1.7,
+    "b": 8.69,
+    "c": 0.25,
+    "stem": "How many strictly increasing functions are there from {1, …, 3} to {1, …, 5}?",
+    "options": [
+      "10",
+      "60",
+      "125",
+      "35"
+    ],
+    "answerIndex": 0,
+    "solution": "Choose the 3 different values: C(5, 3) = 10. They can be placed in increasing order in only one way.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "monotonic"
+    ],
+    "check": {
+      "kind": "increasingFns",
+      "m": 3,
+      "n": 5
+    }
+  },
+  {
+    "id": "srf-onto-t113",
+    "subTopicId": "onto",
+    "a": 1.7,
+    "b": 8.61,
+    "c": 0.25,
+    "stem": "How many strictly increasing functions are there from {1, …, 3} to {1, …, 6}?",
+    "options": [
+      "216",
+      "120",
+      "20",
+      "56"
+    ],
+    "answerIndex": 2,
+    "solution": "Choose the 3 different values: C(6, 3) = 20. They can be placed in increasing order in only one way.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "monotonic"
+    ],
+    "check": {
+      "kind": "increasingFns",
+      "m": 3,
+      "n": 6
+    }
+  },
+  {
+    "id": "srf-onto-t114",
+    "subTopicId": "onto",
+    "a": 1.7,
+    "b": 9.23,
+    "c": 0.25,
+    "stem": "How many strictly increasing functions are there from {1, …, 2} to {1, …, 6}?",
+    "options": [
+      "21",
+      "36",
+      "30",
+      "15"
+    ],
+    "answerIndex": 3,
+    "solution": "Choose the 2 different values: C(6, 2) = 15. They can be placed in increasing order in only one way.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "monotonic"
+    ],
+    "check": {
+      "kind": "increasingFns",
+      "m": 2,
+      "n": 6
+    }
+  },
+  {
+    "id": "srf-onto-t115",
+    "subTopicId": "onto",
+    "a": 1.7,
+    "b": 9.35,
+    "c": 0.25,
+    "stem": "How many strictly increasing functions are there from {1, …, 4} to {1, …, 6}?",
+    "options": [
+      "126",
+      "360",
+      "1296",
+      "15"
+    ],
+    "answerIndex": 3,
+    "solution": "Choose the 4 different values: C(6, 4) = 15. They can be placed in increasing order in only one way.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "monotonic"
+    ],
+    "check": {
+      "kind": "increasingFns",
+      "m": 4,
+      "n": 6
+    }
+  },
+  {
+    "id": "srf-onto-t116",
+    "subTopicId": "onto",
+    "a": 1.4,
+    "b": 9.49,
+    "c": 0.25,
+    "stem": "How many functions f : {1, …, 3} → {1, …, 3} satisfy f(f(x)) = f(x) for every x?",
+    "options": [
+      "9",
+      "8",
+      "6",
+      "10"
+    ],
+    "answerIndex": 3,
+    "solution": "f(f(x)) = f(x) means every value of f is a fixed point. Choose the set of fixed points (size k), then send each other element to one of them: Σ C(3, k)·k^(3 − k) = 10.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "idempotent"
+    ],
+    "check": {
+      "kind": "idempotent",
+      "n": 3
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-onto-t117",
+    "subTopicId": "onto",
+    "a": 1.4,
+    "b": 9.48,
+    "c": 0.25,
+    "stem": "How many functions f : {1, …, 4} → {1, …, 4} satisfy f(f(x)) = f(x) for every x?",
+    "options": [
+      "24",
+      "64",
+      "16",
+      "41"
+    ],
+    "answerIndex": 3,
+    "solution": "f(f(x)) = f(x) means every value of f is a fixed point. Choose the set of fixed points (size k), then send each other element to one of them: Σ C(4, k)·k^(4 − k) = 41.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "idempotent"
+    ],
+    "check": {
+      "kind": "idempotent",
+      "n": 4
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-onto-t118",
+    "subTopicId": "onto",
+    "a": 1.4,
+    "b": 9.46,
+    "c": 0.25,
+    "stem": "How many onto functions f : {1, …, 5} → {1, …, 3} satisfy f(1) = 1?",
+    "options": [
+      "81",
+      "53",
+      "50",
+      "150"
+    ],
+    "answerIndex": 2,
+    "solution": "By symmetry, the onto functions split equally by the value of f(1). There are 150 onto functions in all, so 150 ÷ 3 = 50.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "onto"
+    ],
+    "check": {
+      "kind": "ontoFixed",
+      "m": 5,
+      "n": 3
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-onto-t119",
+    "subTopicId": "onto",
+    "a": 1.4,
+    "b": 9.46,
+    "c": 0.25,
+    "stem": "How many onto functions f : {1, …, 4} → {1, …, 3} satisfy f(1) = 1?",
+    "options": [
+      "36",
+      "15",
+      "27",
+      "12"
+    ],
+    "answerIndex": 3,
+    "solution": "By symmetry, the onto functions split equally by the value of f(1). There are 36 onto functions in all, so 36 ÷ 3 = 12.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "onto"
+    ],
+    "check": {
+      "kind": "ontoFixed",
+      "m": 4,
+      "n": 3
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-onto-t120",
+    "subTopicId": "onto",
+    "a": 1.4,
+    "b": 9.48,
+    "c": 0.25,
+    "stem": "How many onto functions f : {1, …, 5} → {1, …, 2} satisfy f(1) = 1?",
+    "options": [
+      "16",
+      "15",
+      "30",
+      "17"
+    ],
+    "answerIndex": 1,
+    "solution": "By symmetry, the onto functions split equally by the value of f(1). There are 30 onto functions in all, so 30 ÷ 2 = 15.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "onto"
+    ],
+    "check": {
+      "kind": "ontoFixed",
+      "m": 5,
+      "n": 2
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-onto-t121",
+    "subTopicId": "onto",
+    "a": 1.4,
+    "b": 9.47,
+    "c": 0.25,
+    "stem": "How many functions f : {1, …, 3} → {1, …, 3} satisfy f(i) ≥ i for every i?",
+    "options": [
+      "8",
+      "10",
+      "6",
+      "27"
+    ],
+    "answerIndex": 2,
+    "solution": "f(1) has 3 choices, f(2) has 2, …, f(3) has 1. The choices are independent, so 3 × 2 × 1 = 6.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "counting"
+    ],
+    "check": {
+      "kind": "geqIndex",
+      "n": 3
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-onto-t122",
+    "subTopicId": "onto",
+    "a": 1.4,
+    "b": 9.48,
+    "c": 0.25,
+    "stem": "How many functions f : {1, …, 4} → {1, …, 4} satisfy f(i) ≥ i for every i?",
+    "options": [
+      "35",
+      "16",
+      "24",
+      "256"
+    ],
+    "answerIndex": 2,
+    "solution": "f(1) has 4 choices, f(2) has 3, …, f(4) has 1. The choices are independent, so 4 × 3 × 2 × 1 = 24.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "counting"
+    ],
+    "check": {
+      "kind": "geqIndex",
+      "n": 4
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-comp-t123",
+    "subTopicId": "comp",
+    "a": 1.4,
+    "b": 9.46,
+    "c": 0.25,
+    "stem": "How many functions f : {1, …, 3} → {1, …, 3} satisfy f(f(f(x))) = x for every x?",
+    "options": [
+      "3",
+      "6",
+      "2",
+      "5"
+    ],
+    "answerIndex": 0,
+    "solution": "f must be a bijection made of fixed points and 3-cycles. A 3-cycle on 3 chosen elements can go 2 ways. Identity: 1; one 3-cycle: 2. Total 3.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "cycles"
+    ],
+    "check": {
+      "kind": "orderThree",
+      "n": 3
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-comp-t124",
+    "subTopicId": "comp",
+    "a": 1.4,
+    "b": 9.45,
+    "c": 0.25,
+    "stem": "How many functions f : {1, …, 4} → {1, …, 4} satisfy f(f(f(x))) = x for every x?",
+    "options": [
+      "11",
+      "2",
+      "24",
+      "9"
+    ],
+    "answerIndex": 3,
+    "solution": "f must be a bijection made of fixed points and 3-cycles. A 3-cycle on 3 chosen elements can go 2 ways. Identity: 1; one 3-cycle: C(4, 3) × 2 = 8. Total 9.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "cycles"
+    ],
+    "check": {
+      "kind": "orderThree",
+      "n": 4
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-comp-t125",
+    "subTopicId": "comp",
+    "a": 1.4,
+    "b": 9.49,
+    "c": 0.25,
+    "stem": "How many functions f : {1, …, 5} → {1, …, 5} satisfy f(f(f(x))) = x for every x?",
+    "options": [
+      "2",
+      "21",
+      "120",
+      "23"
+    ],
+    "answerIndex": 1,
+    "solution": "f must be a bijection made of fixed points and 3-cycles. A 3-cycle on 3 chosen elements can go 2 ways. Identity: 1; one 3-cycle: C(5, 3) × 2 = 20. Total 21.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "cycles"
+    ],
+    "check": {
+      "kind": "orderThree",
+      "n": 5
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-comp-t126",
+    "subTopicId": "comp",
+    "a": 1.4,
+    "b": 9.46,
+    "c": 0.25,
+    "stem": "f(x) = 1/(1 − x). Let fⁿ mean f applied n times. Find f^100(2).",
+    "options": [
+      "0",
+      "1/2",
+      "2",
+      "−1"
+    ],
+    "answerIndex": 3,
+    "solution": "Apply f repeatedly to 2: 2 → −1 → 1/2 → 2. The values repeat every 3 steps. 100 = 3 × 33 + 1, so f^100(2) = f^1(2) = −1.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "periodic"
+    ],
+    "check": {
+      "kind": "iterateMobius",
+      "a": 0,
+      "b": 1,
+      "c": -1,
+      "d": 1,
+      "x": 2,
+      "n": 100
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-comp-t127",
+    "subTopicId": "comp",
+    "a": 1.4,
+    "b": 9.46,
+    "c": 0.25,
+    "stem": "f(x) = 1/(1 − x). Let fⁿ mean f applied n times. Find f^2026(3).",
+    "options": [
+      "0",
+      "−1/2",
+      "3",
+      "2/3"
+    ],
+    "answerIndex": 1,
+    "solution": "Apply f repeatedly to 3: 3 → −1/2 → 2/3 → 3. The values repeat every 3 steps. 2026 = 3 × 675 + 1, so f^2026(3) = f^1(3) = −1/2.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "periodic"
+    ],
+    "check": {
+      "kind": "iterateMobius",
+      "a": 0,
+      "b": 1,
+      "c": -1,
+      "d": 1,
+      "x": 3,
+      "n": 2026
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-comp-t128",
+    "subTopicId": "comp",
+    "a": 1.4,
+    "b": 9.46,
+    "c": 0.25,
+    "stem": "f(x) = (x − 1)/(x + 1). Let fⁿ mean f applied n times. Find f^2026(2).",
+    "options": [
+      "−3",
+      "2",
+      "1/3",
+      "−1/2"
+    ],
+    "answerIndex": 3,
+    "solution": "Apply f repeatedly to 2: 2 → 1/3 → −1/2 → −3 → 2. The values repeat every 4 steps. 2026 = 4 × 506 + 2, so f^2026(2) = f^2(2) = −1/2.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "periodic"
+    ],
+    "check": {
+      "kind": "iterateMobius",
+      "a": 1,
+      "b": -1,
+      "c": 1,
+      "d": 1,
+      "x": 2,
+      "n": 2026
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-comp-t129",
+    "subTopicId": "comp",
+    "a": 1.4,
+    "b": 9.46,
+    "c": 0.25,
+    "stem": "f(x) = (x − 1)/(x + 1). Let fⁿ mean f applied n times. Find f^99(3).",
+    "options": [
+      "1/2",
+      "3",
+      "−2",
+      "−1/3"
+    ],
+    "answerIndex": 2,
+    "solution": "Apply f repeatedly to 3: 3 → 1/2 → −1/3 → −2 → 3. The values repeat every 4 steps. 99 = 4 × 24 + 3, so f^99(3) = f^3(3) = −2.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "periodic"
+    ],
+    "check": {
+      "kind": "iterateMobius",
+      "a": 1,
+      "b": -1,
+      "c": 1,
+      "d": 1,
+      "x": 3,
+      "n": 99
+    },
+    "tier": "challenge"
+  },
+  {
+    "id": "srf-comp-t130",
+    "subTopicId": "comp",
+    "a": 1.7,
+    "b": 9.01,
+    "c": 0.25,
+    "stem": "f(x) = 2x + 3 and g(x) = 3x + 6. For how many integers x with −50 ≤ x ≤ 50 is f(g(x)) = g(f(x))?",
+    "options": [
+      "50",
+      "1",
+      "101",
+      "0"
+    ],
+    "answerIndex": 2,
+    "solution": "f(g(x)) = 2(3x + 6) + 3 = 6x + 15; g(f(x)) = 6x + 15. The x-terms match, so the two are equal for every x: all 101 integers.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "commuting"
+    ],
+    "check": {
+      "kind": "composeEqual",
+      "a": 2,
+      "b": 3,
+      "c": 3,
+      "d": 6
+    }
+  },
+  {
+    "id": "srf-comp-t131",
+    "subTopicId": "comp",
+    "a": 1.7,
+    "b": 9.35,
+    "c": 0.25,
+    "stem": "f(x) = 3x − 1 and g(x) = 2x + 1. For how many integers x with −50 ≤ x ≤ 50 is f(g(x)) = g(f(x))?",
+    "options": [
+      "1",
+      "101",
+      "0",
+      "50"
+    ],
+    "answerIndex": 2,
+    "solution": "f(g(x)) = 3(2x + 1) − 1 = 6x + 2; g(f(x)) = 6x − 1. The x-terms match, so the two are equal for no x, since the constants differ: 0 integers.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "commuting"
+    ],
+    "check": {
+      "kind": "composeEqual",
+      "a": 3,
+      "b": -1,
+      "c": 2,
+      "d": 1
+    }
+  },
+  {
+    "id": "srf-comp-t132",
+    "subTopicId": "comp",
+    "a": 1.7,
+    "b": 9.25,
+    "c": 0.25,
+    "stem": "f(x) = 4x + 1 and g(x) = 7x + 2. For how many integers x with −50 ≤ x ≤ 50 is f(g(x)) = g(f(x))?",
+    "options": [
+      "0",
+      "1",
+      "101",
+      "50"
+    ],
+    "answerIndex": 2,
+    "solution": "f(g(x)) = 4(7x + 2) + 1 = 28x + 9; g(f(x)) = 28x + 9. The x-terms match, so the two are equal for every x: all 101 integers.",
+    "status": "approved",
+    "source": "claude_generated",
+    "tags": [
+      "commuting"
+    ],
+    "check": {
+      "kind": "composeEqual",
+      "a": 4,
+      "b": 1,
+      "c": 7,
+      "d": 2
+    }
+  }
+]

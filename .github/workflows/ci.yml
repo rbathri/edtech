@@ -25,6 +25,8 @@ jobs:
           node-version: 22
       - name: Check every question (structure, re-solve answers, duplicates)
         run: node content/tools/check-bank.mjs content/packs/maths-srf
+      - name: Check every lesson and formula sheet (coverage, diagrams, worked-example answers re-computed)
+        run: node content/tools/check-lessons.mjs content/packs/maths-srf
       - name: Install
         run: npm ci
       - name: Engine tests
@@ -37,6 +39,8 @@ jobs:
           node db/seed.mjs content/packs/maths-srf > /tmp/seed.sql
           psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -q -f /tmp/seed.sql
           psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -q -f /tmp/seed.sql   # re-run must be safe
+          node db/update.mjs content/packs/maths-srf > /tmp/update.sql
+          psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -q -f /tmp/update.sql # the live-database update must be safe too
           psql "$DATABASE_URL" -c "select count(*) as questions from item"
       - name: Web app tests (login codes, onboarding, diagnostic, SWOT, plan)
         run: npm test -w @edtech/web

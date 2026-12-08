@@ -1,0 +1,676 @@
+[
+  {
+    "subTopicId": "power",
+    "level": 5,
+    "title": "The power set",
+    "intro": "How many different groups can you make from three friends, if a group may have any number of them, even none? The answer is 8, and the reason behind it is one of the most useful counting ideas in mathematics. Today we meet the power set, the set of all subsets, and learn why a set with k elements has exactly 2ᵏ subsets.",
+    "sections": [
+      {
+        "heading": "All the subsets of a set",
+        "body": [
+          "The power set of A, written P(A), is the set whose elements are all the subsets of A, including ∅ and A itself.",
+          "For A = {a, b}: P(A) = {∅, {a}, {b}, {a, b}}. Notice that the elements of P(A) are themselves sets.",
+          "So {a} ∈ P(A), but a ∉ P(A). And ∅ ∈ P(A) always."
+        ]
+      },
+      {
+        "heading": "Why there are 2ᵏ subsets",
+        "body": [
+          "To build a subset, go through the elements one by one and decide: in or out. Each element gives 2 choices.",
+          "With k elements the choices multiply: 2 × 2 × … × 2 = 2ᵏ. So n(A) = k gives n(P(A)) = 2ᵏ.",
+          "The table below lists all 8 subsets of {a, b, c} as rows of in and out choices."
+        ],
+        "diagram": {
+          "type": "table",
+          "head": [
+            "a",
+            "b",
+            "c",
+            "subset"
+          ],
+          "rows": [
+            [
+              "out",
+              "out",
+              "out",
+              "∅"
+            ],
+            [
+              "in",
+              "out",
+              "out",
+              "{a}"
+            ],
+            [
+              "out",
+              "in",
+              "out",
+              "{b}"
+            ],
+            [
+              "out",
+              "out",
+              "in",
+              "{c}"
+            ],
+            [
+              "in",
+              "in",
+              "out",
+              "{a, b}"
+            ],
+            [
+              "in",
+              "out",
+              "in",
+              "{a, c}"
+            ],
+            [
+              "out",
+              "in",
+              "in",
+              "{b, c}"
+            ],
+            [
+              "in",
+              "in",
+              "in",
+              "{a, b, c}"
+            ]
+          ],
+          "caption": "Each of a, b, c is in or out: 2 × 2 × 2 = 8 subsets."
+        }
+      },
+      {
+        "heading": "Proper and non-empty subsets",
+        "body": [
+          "A proper subset of A is any subset except A itself. There are 2ᵏ − 1 of them.",
+          "If we also leave out ∅, we get the proper non-empty subsets: 2ᵏ − 2.",
+          "Non-empty subsets (A allowed, ∅ not allowed): 2ᵏ − 1 again."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Count the subsets",
+        "problem": "A = {a, b, c}. How many elements does P(A) have, and how many proper non-empty subsets does A have?",
+        "steps": [
+          "n(A) = 3, so n(P(A)) = 2³ = 8.",
+          "Proper non-empty subsets leave out ∅ and A itself.",
+          "8 − 2 = 6."
+        ],
+        "answer": "P(A) has 8 elements; A has 6 proper non-empty subsets.",
+        "check": {
+          "kind": "properNonEmpty",
+          "m": 3,
+          "expect": 6
+        }
+      },
+      {
+        "title": "From the size of the power set",
+        "problem": "The power set of A has 64 elements. How many elements does A have?",
+        "steps": [
+          "n(P(A)) = 2ⁿ, where n = n(A).",
+          "2ⁿ = 64 = 2⁶.",
+          "So n = 6."
+        ],
+        "answer": "A has 6 elements.",
+        "check": {
+          "kind": "compute",
+          "expr": "range(0, 10).find(k => 2 ** k === 64)",
+          "expect": 6
+        }
+      },
+      {
+        "title": "Power set of a power set",
+        "problem": "If A = {1}, write P(A) and find n(P(P(A))).",
+        "steps": [
+          "P(A) = {∅, {1}}, which has 2 elements.",
+          "P(P(A)) is the power set of a 2-element set.",
+          "n(P(P(A))) = 2² = 4."
+        ],
+        "answer": "P(A) = {∅, {1}} and n(P(P(A))) = 4.",
+        "check": {
+          "kind": "compute",
+          "expr": "power(power([1])).length",
+          "expect": 4
+        }
+      }
+    ],
+    "keyNotes": [
+      "P(A) = the set of all subsets of A, including ∅ and A.",
+      "n(A) = k ⇒ n(P(A)) = 2ᵏ.",
+      "Proper subsets: 2ᵏ − 1. Proper non-empty: 2ᵏ − 2.",
+      "Elements of P(A) are sets: {a} ∈ P(A).",
+      "∅ ∈ P(A) for every A, so P(A) is never empty."
+    ],
+    "applications": [
+      {
+        "title": "Pizza toppings",
+        "text": "With 5 toppings, a shop can make 2⁵ = 32 different pizzas, counting the plain one with no topping."
+      },
+      {
+        "title": "Switches",
+        "text": "A panel of 8 on/off switches has 2⁸ = 256 settings, one for each subset of switches that are on."
+      }
+    ],
+    "mistakes": [
+      "Forgetting ∅ or A itself when listing P(A).",
+      "Writing a ∈ P(A) instead of {a} ∈ P(A).",
+      "Using 2k instead of 2ᵏ."
+    ]
+  },
+  {
+    "subTopicId": "power",
+    "level": 6,
+    "title": "The Cartesian product",
+    "intro": "If a shop sells 4 shirt colours and 2 trouser colours, how many different outfits can you make? Each outfit is an ordered pair (shirt, trouser), and the set of all such pairs is a Cartesian product. Today we learn how to build A × B, count it, and see it as a grid of points. Relations and functions are built on top of it.",
+    "sections": [
+      {
+        "heading": "Building A × B",
+        "body": [
+          "The Cartesian product A × B is the set of all ordered pairs (a, b) with a ∈ A and b ∈ B.",
+          "For A = {1, 2} and B = {x, y, z}: A × B = {(1, x), (1, y), (1, z), (2, x), (2, y), (2, z)}.",
+          "If either set is empty, there are no pairs at all: A × ∅ = ∅."
+        ],
+        "diagram": {
+          "type": "table",
+          "head": [
+            "A × B",
+            "x",
+            "y",
+            "z"
+          ],
+          "rows": [
+            [
+              "1",
+              "(1, x)",
+              "(1, y)",
+              "(1, z)"
+            ],
+            [
+              "2",
+              "(2, x)",
+              "(2, y)",
+              "(2, z)"
+            ]
+          ],
+          "caption": "A × B as a table: one row for each a, one column for each b. 2 rows × 3 columns = 6 pairs."
+        }
+      },
+      {
+        "heading": "Counting and order",
+        "body": [
+          "Each of the n(A) first entries pairs with each of the n(B) second entries, so n(A × B) = n(A) · n(B).",
+          "Order matters: (1, x) ∈ A × B but (x, 1) ∈ B × A. So A × B ≠ B × A, unless A = B or one of them is empty. Their sizes are always equal, though.",
+          "A × A is often written A². For A = R, R × R is the whole coordinate plane."
+        ]
+      },
+      {
+        "heading": "Subsets of A × B",
+        "body": [
+          "A × B is a set with n(A) · n(B) elements, so it has 2^(n(A) · n(B)) subsets.",
+          "These subsets are exactly the relations from A to B, which we study next."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Write out A × B",
+        "problem": "A = {1, 2, 3} and B = {4, 5}. Write A × B and find its size.",
+        "diagram": {
+          "type": "grid",
+          "min": 0,
+          "max": 6,
+          "points": [
+            {
+              "x": 1,
+              "y": 4
+            },
+            {
+              "x": 1,
+              "y": 5
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 4
+            },
+            {
+              "x": 3,
+              "y": 5,
+              "label": "(3, 5)"
+            }
+          ],
+          "caption": "The 6 pairs of A × B drawn as points: x from A, y from B."
+        },
+        "steps": [
+          "Take 1 with each of 4, 5: (1, 4), (1, 5).",
+          "Then 2: (2, 4), (2, 5). Then 3: (3, 4), (3, 5).",
+          "n(A × B) = 3 × 2 = 6."
+        ],
+        "answer": "A × B = {(1, 4), (1, 5), (2, 4), (2, 5), (3, 4), (3, 5)}, with 6 pairs.",
+        "check": {
+          "kind": "compute",
+          "expr": "cart([1,2,3],[4,5]).length",
+          "expect": 6
+        }
+      },
+      {
+        "title": "Subsets of a product",
+        "problem": "n(A) = 4 and n(B) = 2. How many subsets does A × B have?",
+        "steps": [
+          "n(A × B) = 4 × 2 = 8.",
+          "A set with 8 elements has 2⁸ subsets.",
+          "2⁸ = 256."
+        ],
+        "answer": "256 subsets.",
+        "check": {
+          "kind": "relationsAB",
+          "m": 4,
+          "n": 2,
+          "expect": 256
+        }
+      },
+      {
+        "title": "Finding the sets",
+        "problem": "A × B = {(a, 1), (a, 2), (b, 1), (b, 2), (c, 1), (c, 2)}. Find A and B.",
+        "steps": [
+          "A is the set of first entries: {a, b, c}.",
+          "B is the set of second entries: {1, 2}.",
+          "Check: 3 × 2 = 6 pairs, as given."
+        ],
+        "answer": "A = {a, b, c} and B = {1, 2}.",
+        "check": {
+          "kind": "compute",
+          "expr": "cart(['a','b','c'],[1,2]).length",
+          "expect": 6,
+          "silent": true
+        }
+      }
+    ],
+    "keyNotes": [
+      "A × B = {(a, b) : a ∈ A, b ∈ B}.",
+      "n(A × B) = n(A) · n(B).",
+      "A × B ≠ B × A in general, but n(A × B) = n(B × A).",
+      "A × ∅ = ∅.",
+      "A × B has 2^(n(A)·n(B)) subsets."
+    ],
+    "applications": [
+      {
+        "title": "Outfits and menus",
+        "text": "4 shirts × 2 trousers = 8 outfits. A thali with 3 sabzis and 2 dals gives 3 × 2 = 6 choices of one each."
+      },
+      {
+        "title": "Chessboard",
+        "text": "Files {a, …, h} × ranks {1, …, 8} gives the 64 squares of a chessboard."
+      }
+    ],
+    "mistakes": [
+      "Writing (b, a) in A × B.",
+      "Adding n(A) + n(B) instead of multiplying.",
+      "Thinking A × B = B × A."
+    ]
+  },
+  {
+    "subTopicId": "power",
+    "level": 7,
+    "title": "Cartesian products of unions and intersections",
+    "intro": "Cartesian products behave nicely with unions and intersections, and that lets us count pairs without listing them. Today we learn the distributive rules and the neat fact that (A × B) ∩ (B × A) is just (A ∩ B) squared. These identities show up in CUET, CA Foundation and JEE Main every year.",
+    "sections": [
+      {
+        "heading": "Distributive laws",
+        "body": [
+          "A × (B ∪ C) = (A × B) ∪ (A × C): pairing A with “B or C” is the same as pairing with B, or with C.",
+          "A × (B ∩ C) = (A × B) ∩ (A × C).",
+          "A × (B − C) = (A × B) − (A × C)."
+        ]
+      },
+      {
+        "heading": "When is a pair in both A × B and B × A?",
+        "body": [
+          "(x, y) ∈ A × B needs x ∈ A and y ∈ B. (x, y) ∈ B × A needs x ∈ B and y ∈ A.",
+          "Both together: x ∈ A ∩ B and y ∈ A ∩ B. So (A × B) ∩ (B × A) = (A ∩ B) × (A ∩ B).",
+          "Its size is n(A ∩ B)², whatever n(A) and n(B) are."
+        ],
+        "diagram": {
+          "type": "venn2",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "regions": {
+            "a": "only A",
+            "ab": "A ∩ B",
+            "b": "only B"
+          },
+          "shade": [
+            "ab"
+          ],
+          "caption": "A pair lies in both A × B and B × A only if both of its entries come from the shaded overlap A ∩ B."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "title": "Common pairs",
+        "problem": "A = {1, 2, 3, 4, 5} and B = {4, 5, 6, 7}. How many pairs are in (A × B) ∩ (B × A)?",
+        "steps": [
+          "A ∩ B = {4, 5}, so n(A ∩ B) = 2.",
+          "(A × B) ∩ (B × A) = (A ∩ B) × (A ∩ B).",
+          "Its size is 2² = 4: (4, 4), (4, 5), (5, 4), (5, 5)."
+        ],
+        "answer": "4 pairs.",
+        "check": {
+          "kind": "compute",
+          "expr": "inter(cart([1,2,3,4,5],[4,5,6,7]), cart([4,5,6,7],[1,2,3,4,5])).length",
+          "expect": 4
+        }
+      },
+      {
+        "title": "A union inside",
+        "problem": "A = {a, b}, B = {1, 2, 3}, C = {3, 4}. Find n(A × (B ∪ C)).",
+        "steps": [
+          "B ∪ C = {1, 2, 3, 4}, so n(B ∪ C) = 4.",
+          "n(A × (B ∪ C)) = n(A) × n(B ∪ C) = 2 × 4.",
+          "= 8. (Check: n(A × B) + n(A × C) − n(A × (B ∩ C)) = 6 + 4 − 2 = 8.)"
+        ],
+        "answer": "8 pairs.",
+        "check": {
+          "kind": "compute",
+          "expr": "cart(['a','b'], union([1,2,3],[3,4])).length",
+          "expect": 8
+        }
+      },
+      {
+        "title": "Overlap from the product",
+        "problem": "n(A) = 7, n(B) = 9 and (A × B) ∩ (B × A) has 16 elements. Find n(A ∩ B).",
+        "steps": [
+          "n((A × B) ∩ (B × A)) = n(A ∩ B)².",
+          "n(A ∩ B)² = 16.",
+          "n(A ∩ B) = 4."
+        ],
+        "answer": "n(A ∩ B) = 4.",
+        "check": {
+          "kind": "compute",
+          "expr": "range(0, 7).find(k => k * k === 16)",
+          "expect": 4
+        }
+      }
+    ],
+    "keyNotes": [
+      "A × (B ∪ C) = (A × B) ∪ (A × C).",
+      "A × (B ∩ C) = (A × B) ∩ (A × C).",
+      "(A × B) ∩ (B × A) = (A ∩ B) × (A ∩ B), size n(A ∩ B)².",
+      "(A × B) ∩ (C × D) = (A ∩ C) × (B ∩ D).",
+      "Count before you list: sizes multiply."
+    ],
+    "applications": [
+      {
+        "title": "Timetable clashes",
+        "text": "Pairs of (teacher, period) that appear in both of two timetables are found with the intersection rule for products."
+      },
+      {
+        "title": "Databases",
+        "text": "Joining two tables in SQL starts from a Cartesian product; filtering it is an intersection."
+      }
+    ],
+    "mistakes": [
+      "Answering n(A ∩ B) instead of n(A ∩ B)².",
+      "Thinking (A × B) ∩ (B × A) is empty when A ≠ B.",
+      "Adding sizes of products instead of multiplying."
+    ]
+  },
+  {
+    "subTopicId": "power",
+    "level": 8,
+    "title": "Counting special subsets",
+    "intro": "JEE Main counting questions often ask for subsets with a condition: they must contain some elements, avoid others, or have at least two elements. The trick is always the same: decide the fixed elements first, then let the rest choose freely. Today we build that habit with clear formulas.",
+    "sections": [
+      {
+        "heading": "Fix what is forced, free the rest",
+        "body": [
+          "If r given elements must be left out, only the other n − r elements are free: 2ⁿ⁻ʳ subsets.",
+          "If r given elements must be included, again only the other n − r choose freely: 2ⁿ⁻ʳ subsets.",
+          "Contains element a but not element b: 2ⁿ⁻²."
+        ]
+      },
+      {
+        "heading": "Subsets by size",
+        "body": [
+          "The number of subsets with exactly k elements is C(n, k), read “n choose k”.",
+          "Adding over all sizes gives C(n, 0) + C(n, 1) + … + C(n, n) = 2ⁿ.",
+          "At least 2 elements: remove ∅ and the n singletons, so 2ⁿ − n − 1."
+        ],
+        "diagram": {
+          "type": "table",
+          "head": [
+            "size k",
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "rows": [
+            [
+              "C(4, k)",
+              "1",
+              "4",
+              "6",
+              "4",
+              "1"
+            ]
+          ],
+          "highlight": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "caption": "Subsets of a 4-element set by size. The highlighted ones have at least 2 elements: 6 + 4 + 1 = 11 = 16 − 4 − 1."
+        }
+      },
+      {
+        "heading": "Pairs of subsets",
+        "body": [
+          "Ordered pairs (X, Y) of subsets of an n-set with X ⊆ Y: each element is in X and Y, in Y only, or in neither. 3 choices each: 3ⁿ.",
+          "Ordered pairs with X ∩ Y = ∅: each element is in X, in Y, or in neither: also 3ⁿ.",
+          "All ordered pairs (X, Y) with no condition: 4ⁿ."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "At least two elements",
+        "problem": "How many subsets of an 8-element set have at least 2 elements?",
+        "steps": [
+          "All subsets: 2⁸ = 256.",
+          "Remove ∅ (1 subset) and the singletons (8 subsets).",
+          "256 − 1 − 8 = 247."
+        ],
+        "answer": "247 subsets.",
+        "check": {
+          "kind": "atLeastTwo",
+          "m": 8,
+          "expect": 247
+        }
+      },
+      {
+        "title": "Avoid given elements",
+        "problem": "A = {1, 2, …, 10}. How many subsets of A contain none of 1, 2 and 3?",
+        "steps": [
+          "1, 2 and 3 are forced out.",
+          "The other 7 elements choose freely: in or out.",
+          "2⁷ = 128."
+        ],
+        "answer": "128 subsets.",
+        "check": {
+          "kind": "avoidFirst",
+          "m": 10,
+          "t": 3,
+          "expect": 128
+        }
+      },
+      {
+        "title": "Nested pairs",
+        "problem": "S = {1, 2, 3, 4}. How many ordered pairs (X, Y) of subsets of S have X ⊆ Y?",
+        "steps": [
+          "Each element has 3 options: in both X and Y, in Y only, or in neither. It cannot be in X only.",
+          "The 4 elements decide independently: 3⁴.",
+          "= 81."
+        ],
+        "answer": "81 ordered pairs.",
+        "check": {
+          "kind": "compute",
+          "expr": "power([1,2,3,4]).flatMap(X => power([1,2,3,4]).map(Y => [X, Y])).filter(([X, Y]) => subset(X, Y)).length",
+          "expect": 81
+        }
+      }
+    ],
+    "keyNotes": [
+      "r elements forced out (or forced in): 2ⁿ⁻ʳ subsets.",
+      "Exactly k elements: C(n, k). All sizes together: 2ⁿ.",
+      "At least 2 elements: 2ⁿ − n − 1.",
+      "Pairs (X, Y) with X ⊆ Y, or with X ∩ Y = ∅: 3ⁿ.",
+      "Decide the forced elements first, then multiply the free choices."
+    ],
+    "applications": [
+      {
+        "title": "Team selection",
+        "text": "From 10 players, if the captain must play and one injured player cannot, the number of possible squads is 2⁸ = 256."
+      },
+      {
+        "title": "Access control",
+        "text": "Software permissions are subsets of features. Rules like “must include login” fix some elements and leave the rest free."
+      }
+    ],
+    "mistakes": [
+      "Subtracting only ∅ for “at least two”, forgetting the singletons.",
+      "Using 2ⁿ for pairs X ⊆ Y; the right count is 3ⁿ.",
+      "Counting the forced elements as free choices."
+    ]
+  },
+  {
+    "subTopicId": "power",
+    "level": 9,
+    "title": "Power-set counting at JEE Advanced depth",
+    "intro": "JEE Advanced turns subset counting into puzzles: subsets whose sum or size meets a condition, pairs of subsets with a given overlap, and chains of subsets. The tools are the ones you know, in or out choices and C(n, k), used with care. Today we learn to set up each element’s choices before counting.",
+    "sections": [
+      {
+        "heading": "Give each element a status",
+        "body": [
+          "For two subsets X and Y of an n-set, each element is in one of four places: X only, Y only, both, neither.",
+          "A condition on X and Y becomes a rule about these places. For example |X ∩ Y| = 1 means exactly one element is in “both”, and every other element picks from the other three places.",
+          "So the count is C(n, 1) × 3ⁿ⁻¹ = n · 3ⁿ⁻¹."
+        ],
+        "diagram": {
+          "type": "venn2",
+          "labels": [
+            "X",
+            "Y"
+          ],
+          "regions": {
+            "a": "X only",
+            "ab": "both",
+            "b": "Y only",
+            "out": "neither"
+          },
+          "caption": "Every element of S lands in exactly one of these four places. Conditions on X and Y restrict which places are allowed."
+        }
+      },
+      {
+        "heading": "Odd and even sized subsets",
+        "body": [
+          "For n ≥ 1, exactly half of the 2ⁿ subsets have an even number of elements and half have an odd number: 2ⁿ⁻¹ each.",
+          "Reason: pair each subset with the one you get by switching one fixed element in or out. This changes the size by 1, so it pairs even with odd."
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Overlap of exactly one",
+        "problem": "S = {1, 2, 3, 4}. How many ordered pairs (X, Y) of subsets of S have exactly one element in common?",
+        "steps": [
+          "Choose the common element: 4 ways.",
+          "Each of the other 3 elements goes to X only, Y only or neither: 3³ = 27 ways.",
+          "4 × 27 = 108."
+        ],
+        "answer": "108 ordered pairs.",
+        "check": {
+          "kind": "compute",
+          "expr": "power([1,2,3,4]).flatMap(X => power([1,2,3,4]).map(Y => [X, Y])).filter(([X, Y]) => inter(X, Y).length === 1).length",
+          "expect": 108
+        }
+      },
+      {
+        "title": "Odd-sized subsets",
+        "problem": "How many subsets of {1, 2, …, 7} have an odd number of elements?",
+        "steps": [
+          "n = 7, so there are 2⁷ = 128 subsets.",
+          "Exactly half have odd size.",
+          "128 ÷ 2 = 64. (Also C(7,1) + C(7,3) + C(7,5) + C(7,7) = 7 + 35 + 21 + 1 = 64.)"
+        ],
+        "answer": "64 subsets.",
+        "check": {
+          "kind": "compute",
+          "expr": "power(range(1,7)).filter(X => X.length % 2 === 1).length",
+          "expect": 64
+        }
+      },
+      {
+        "title": "Subsets with a given sum",
+        "problem": "How many subsets of {1, 2, 3, 4, 5, 6} have elements adding up to 10?",
+        "steps": [
+          "Go by size. Two elements: 4 + 6. That is 1 subset.",
+          "Three elements: 1 + 3 + 6, 1 + 4 + 5, 2 + 3 + 5. That is 3 subsets.",
+          "Four elements: 1 + 2 + 3 + 4. That is 1 subset. Five or more elements add to at least 15.",
+          "Total: 1 + 3 + 1 = 5."
+        ],
+        "answer": "5 subsets.",
+        "check": {
+          "kind": "compute",
+          "expr": "power(range(1,6)).filter(X => X.reduce((a, b) => a + b, 0) === 10).length",
+          "expect": 5
+        }
+      }
+    ],
+    "keyNotes": [
+      "For pairs of subsets, give each element a place: X only, Y only, both, neither.",
+      "|X ∩ Y| = k: C(n, k) · 3ⁿ⁻ᵏ ordered pairs.",
+      "Even-sized subsets = odd-sized subsets = 2ⁿ⁻¹ (n ≥ 1).",
+      "Sum conditions: list by size, smallest sizes first, and stop when the minimum sum is too big.",
+      "Always test a formula on a tiny case such as n = 2."
+    ],
+    "applications": [
+      {
+        "title": "Shared playlists",
+        "text": "Two friends pick songs from the same list. Counting pairs of playlists with exactly one song in common uses the four-place idea."
+      },
+      {
+        "title": "Error-checking codes",
+        "text": "Parity bits in computer memory rely on even and odd sized subsets of bits."
+      }
+    ],
+    "mistakes": [
+      "Using 2 places instead of 4 when two subsets are involved.",
+      "Forgetting C(n, k) when choosing which elements are shared.",
+      "Missing subsets in a sum list by not going size by size."
+    ]
+  }
+]

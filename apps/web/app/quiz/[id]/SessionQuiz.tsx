@@ -49,7 +49,7 @@ export function SessionQuiz({ initial }: { initial: SessionView }) {
         <span>Question {v.answered + 1} of {v.total}</span>{mmss && <b>{mmss}</b>}
       </div>
       <div className="bar" style={{ margin: '8px 0 12px' }}><i style={{ width: `${Math.round((100 * v.answered) / v.total)}%` }} /></div>
-      <p className="small mute">{q.subTopic} · level {q.level}</p>
+      <p className="small mute">{q.subTopic} · level {q.level}{q.tier && <> · <span className="chip">{q.tier}</span></>}</p>
       <p style={{ fontSize: 18 }}>{q.stem}</p>
       <div className="opts">
         {q.options.map((o, i) => {
