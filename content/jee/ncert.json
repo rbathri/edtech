@@ -1,0 +1,755 @@
+{
+ "about": "NCERT chapters, Class 9 to 12, rationalised books in use from 2023-24. Class 6 to 8 are listed as topics in syllabus.json (foundation), not chapters, because the new NCERT Class 6-8 books (2024-26) renamed and regrouped chapters. Ids: m = Mathematics, p = Physics, c = Chemistry, s = Science (Class 9-10), then class and chapter number.",
+ "chapters": {
+  "m9-01": {
+   "subject": "Mathematics",
+   "class": 9,
+   "chapter": 1,
+   "name": "Number Systems"
+  },
+  "m9-02": {
+   "subject": "Mathematics",
+   "class": 9,
+   "chapter": 2,
+   "name": "Polynomials"
+  },
+  "m9-03": {
+   "subject": "Mathematics",
+   "class": 9,
+   "chapter": 3,
+   "name": "Coordinate Geometry"
+  },
+  "m9-04": {
+   "subject": "Mathematics",
+   "class": 9,
+   "chapter": 4,
+   "name": "Linear Equations in Two Variables"
+  },
+  "m9-05": {
+   "subject": "Mathematics",
+   "class": 9,
+   "chapter": 5,
+   "name": "Introduction to Euclid's Geometry"
+  },
+  "m9-06": {
+   "subject": "Mathematics",
+   "class": 9,
+   "chapter": 6,
+   "name": "Lines and Angles"
+  },
+  "m9-07": {
+   "subject": "Mathematics",
+   "class": 9,
+   "chapter": 7,
+   "name": "Triangles"
+  },
+  "m9-08": {
+   "subject": "Mathematics",
+   "class": 9,
+   "chapter": 8,
+   "name": "Quadrilaterals"
+  },
+  "m9-09": {
+   "subject": "Mathematics",
+   "class": 9,
+   "chapter": 9,
+   "name": "Circles"
+  },
+  "m9-10": {
+   "subject": "Mathematics",
+   "class": 9,
+   "chapter": 10,
+   "name": "Heron's Formula"
+  },
+  "m9-11": {
+   "subject": "Mathematics",
+   "class": 9,
+   "chapter": 11,
+   "name": "Surface Areas and Volumes"
+  },
+  "m9-12": {
+   "subject": "Mathematics",
+   "class": 9,
+   "chapter": 12,
+   "name": "Statistics"
+  },
+  "m10-01": {
+   "subject": "Mathematics",
+   "class": 10,
+   "chapter": 1,
+   "name": "Real Numbers"
+  },
+  "m10-02": {
+   "subject": "Mathematics",
+   "class": 10,
+   "chapter": 2,
+   "name": "Polynomials"
+  },
+  "m10-03": {
+   "subject": "Mathematics",
+   "class": 10,
+   "chapter": 3,
+   "name": "Pair of Linear Equations in Two Variables"
+  },
+  "m10-04": {
+   "subject": "Mathematics",
+   "class": 10,
+   "chapter": 4,
+   "name": "Quadratic Equations"
+  },
+  "m10-05": {
+   "subject": "Mathematics",
+   "class": 10,
+   "chapter": 5,
+   "name": "Arithmetic Progressions"
+  },
+  "m10-06": {
+   "subject": "Mathematics",
+   "class": 10,
+   "chapter": 6,
+   "name": "Triangles"
+  },
+  "m10-07": {
+   "subject": "Mathematics",
+   "class": 10,
+   "chapter": 7,
+   "name": "Coordinate Geometry"
+  },
+  "m10-08": {
+   "subject": "Mathematics",
+   "class": 10,
+   "chapter": 8,
+   "name": "Introduction to Trigonometry"
+  },
+  "m10-09": {
+   "subject": "Mathematics",
+   "class": 10,
+   "chapter": 9,
+   "name": "Some Applications of Trigonometry"
+  },
+  "m10-10": {
+   "subject": "Mathematics",
+   "class": 10,
+   "chapter": 10,
+   "name": "Circles"
+  },
+  "m10-11": {
+   "subject": "Mathematics",
+   "class": 10,
+   "chapter": 11,
+   "name": "Areas Related to Circles"
+  },
+  "m10-12": {
+   "subject": "Mathematics",
+   "class": 10,
+   "chapter": 12,
+   "name": "Surface Areas and Volumes"
+  },
+  "m10-13": {
+   "subject": "Mathematics",
+   "class": 10,
+   "chapter": 13,
+   "name": "Statistics"
+  },
+  "m10-14": {
+   "subject": "Mathematics",
+   "class": 10,
+   "chapter": 14,
+   "name": "Probability"
+  },
+  "m11-01": {
+   "subject": "Mathematics",
+   "class": 11,
+   "chapter": 1,
+   "name": "Sets"
+  },
+  "m11-02": {
+   "subject": "Mathematics",
+   "class": 11,
+   "chapter": 2,
+   "name": "Relations and Functions"
+  },
+  "m11-03": {
+   "subject": "Mathematics",
+   "class": 11,
+   "chapter": 3,
+   "name": "Trigonometric Functions"
+  },
+  "m11-04": {
+   "subject": "Mathematics",
+   "class": 11,
+   "chapter": 4,
+   "name": "Complex Numbers and Quadratic Equations"
+  },
+  "m11-05": {
+   "subject": "Mathematics",
+   "class": 11,
+   "chapter": 5,
+   "name": "Linear Inequalities"
+  },
+  "m11-06": {
+   "subject": "Mathematics",
+   "class": 11,
+   "chapter": 6,
+   "name": "Permutations and Combinations"
+  },
+  "m11-07": {
+   "subject": "Mathematics",
+   "class": 11,
+   "chapter": 7,
+   "name": "Binomial Theorem"
+  },
+  "m11-08": {
+   "subject": "Mathematics",
+   "class": 11,
+   "chapter": 8,
+   "name": "Sequences and Series"
+  },
+  "m11-09": {
+   "subject": "Mathematics",
+   "class": 11,
+   "chapter": 9,
+   "name": "Straight Lines"
+  },
+  "m11-10": {
+   "subject": "Mathematics",
+   "class": 11,
+   "chapter": 10,
+   "name": "Conic Sections"
+  },
+  "m11-11": {
+   "subject": "Mathematics",
+   "class": 11,
+   "chapter": 11,
+   "name": "Introduction to Three Dimensional Geometry"
+  },
+  "m11-12": {
+   "subject": "Mathematics",
+   "class": 11,
+   "chapter": 12,
+   "name": "Limits and Derivatives"
+  },
+  "m11-13": {
+   "subject": "Mathematics",
+   "class": 11,
+   "chapter": 13,
+   "name": "Statistics"
+  },
+  "m11-14": {
+   "subject": "Mathematics",
+   "class": 11,
+   "chapter": 14,
+   "name": "Probability"
+  },
+  "m12-01": {
+   "subject": "Mathematics",
+   "class": 12,
+   "chapter": 1,
+   "name": "Relations and Functions"
+  },
+  "m12-02": {
+   "subject": "Mathematics",
+   "class": 12,
+   "chapter": 2,
+   "name": "Inverse Trigonometric Functions"
+  },
+  "m12-03": {
+   "subject": "Mathematics",
+   "class": 12,
+   "chapter": 3,
+   "name": "Matrices"
+  },
+  "m12-04": {
+   "subject": "Mathematics",
+   "class": 12,
+   "chapter": 4,
+   "name": "Determinants"
+  },
+  "m12-05": {
+   "subject": "Mathematics",
+   "class": 12,
+   "chapter": 5,
+   "name": "Continuity and Differentiability"
+  },
+  "m12-06": {
+   "subject": "Mathematics",
+   "class": 12,
+   "chapter": 6,
+   "name": "Application of Derivatives"
+  },
+  "m12-07": {
+   "subject": "Mathematics",
+   "class": 12,
+   "chapter": 7,
+   "name": "Integrals"
+  },
+  "m12-08": {
+   "subject": "Mathematics",
+   "class": 12,
+   "chapter": 8,
+   "name": "Application of Integrals"
+  },
+  "m12-09": {
+   "subject": "Mathematics",
+   "class": 12,
+   "chapter": 9,
+   "name": "Differential Equations"
+  },
+  "m12-10": {
+   "subject": "Mathematics",
+   "class": 12,
+   "chapter": 10,
+   "name": "Vector Algebra"
+  },
+  "m12-11": {
+   "subject": "Mathematics",
+   "class": 12,
+   "chapter": 11,
+   "name": "Three Dimensional Geometry"
+  },
+  "m12-12": {
+   "subject": "Mathematics",
+   "class": 12,
+   "chapter": 12,
+   "name": "Linear Programming"
+  },
+  "m12-13": {
+   "subject": "Mathematics",
+   "class": 12,
+   "chapter": 13,
+   "name": "Probability"
+  },
+  "s9-01": {
+   "subject": "Science",
+   "class": 9,
+   "chapter": 1,
+   "name": "Matter in Our Surroundings"
+  },
+  "s9-02": {
+   "subject": "Science",
+   "class": 9,
+   "chapter": 2,
+   "name": "Is Matter Around Us Pure?"
+  },
+  "s9-03": {
+   "subject": "Science",
+   "class": 9,
+   "chapter": 3,
+   "name": "Atoms and Molecules"
+  },
+  "s9-04": {
+   "subject": "Science",
+   "class": 9,
+   "chapter": 4,
+   "name": "Structure of the Atom"
+  },
+  "s9-05": {
+   "subject": "Science",
+   "class": 9,
+   "chapter": 5,
+   "name": "The Fundamental Unit of Life"
+  },
+  "s9-06": {
+   "subject": "Science",
+   "class": 9,
+   "chapter": 6,
+   "name": "Tissues"
+  },
+  "s9-07": {
+   "subject": "Science",
+   "class": 9,
+   "chapter": 7,
+   "name": "Motion"
+  },
+  "s9-08": {
+   "subject": "Science",
+   "class": 9,
+   "chapter": 8,
+   "name": "Force and Laws of Motion"
+  },
+  "s9-09": {
+   "subject": "Science",
+   "class": 9,
+   "chapter": 9,
+   "name": "Gravitation"
+  },
+  "s9-10": {
+   "subject": "Science",
+   "class": 9,
+   "chapter": 10,
+   "name": "Work and Energy"
+  },
+  "s9-11": {
+   "subject": "Science",
+   "class": 9,
+   "chapter": 11,
+   "name": "Sound"
+  },
+  "s9-12": {
+   "subject": "Science",
+   "class": 9,
+   "chapter": 12,
+   "name": "Improvement in Food Resources"
+  },
+  "s10-01": {
+   "subject": "Science",
+   "class": 10,
+   "chapter": 1,
+   "name": "Chemical Reactions and Equations"
+  },
+  "s10-02": {
+   "subject": "Science",
+   "class": 10,
+   "chapter": 2,
+   "name": "Acids, Bases and Salts"
+  },
+  "s10-03": {
+   "subject": "Science",
+   "class": 10,
+   "chapter": 3,
+   "name": "Metals and Non-metals"
+  },
+  "s10-04": {
+   "subject": "Science",
+   "class": 10,
+   "chapter": 4,
+   "name": "Carbon and its Compounds"
+  },
+  "s10-05": {
+   "subject": "Science",
+   "class": 10,
+   "chapter": 5,
+   "name": "Life Processes"
+  },
+  "s10-06": {
+   "subject": "Science",
+   "class": 10,
+   "chapter": 6,
+   "name": "Control and Coordination"
+  },
+  "s10-07": {
+   "subject": "Science",
+   "class": 10,
+   "chapter": 7,
+   "name": "How do Organisms Reproduce?"
+  },
+  "s10-08": {
+   "subject": "Science",
+   "class": 10,
+   "chapter": 8,
+   "name": "Heredity"
+  },
+  "s10-09": {
+   "subject": "Science",
+   "class": 10,
+   "chapter": 9,
+   "name": "Light – Reflection and Refraction"
+  },
+  "s10-10": {
+   "subject": "Science",
+   "class": 10,
+   "chapter": 10,
+   "name": "The Human Eye and the Colourful World"
+  },
+  "s10-11": {
+   "subject": "Science",
+   "class": 10,
+   "chapter": 11,
+   "name": "Electricity"
+  },
+  "s10-12": {
+   "subject": "Science",
+   "class": 10,
+   "chapter": 12,
+   "name": "Magnetic Effects of Electric Current"
+  },
+  "s10-13": {
+   "subject": "Science",
+   "class": 10,
+   "chapter": 13,
+   "name": "Our Environment"
+  },
+  "p11-01": {
+   "subject": "Physics",
+   "class": 11,
+   "chapter": 1,
+   "name": "Units and Measurements"
+  },
+  "p11-02": {
+   "subject": "Physics",
+   "class": 11,
+   "chapter": 2,
+   "name": "Motion in a Straight Line"
+  },
+  "p11-03": {
+   "subject": "Physics",
+   "class": 11,
+   "chapter": 3,
+   "name": "Motion in a Plane"
+  },
+  "p11-04": {
+   "subject": "Physics",
+   "class": 11,
+   "chapter": 4,
+   "name": "Laws of Motion"
+  },
+  "p11-05": {
+   "subject": "Physics",
+   "class": 11,
+   "chapter": 5,
+   "name": "Work, Energy and Power"
+  },
+  "p11-06": {
+   "subject": "Physics",
+   "class": 11,
+   "chapter": 6,
+   "name": "System of Particles and Rotational Motion"
+  },
+  "p11-07": {
+   "subject": "Physics",
+   "class": 11,
+   "chapter": 7,
+   "name": "Gravitation"
+  },
+  "p11-08": {
+   "subject": "Physics",
+   "class": 11,
+   "chapter": 8,
+   "name": "Mechanical Properties of Solids"
+  },
+  "p11-09": {
+   "subject": "Physics",
+   "class": 11,
+   "chapter": 9,
+   "name": "Mechanical Properties of Fluids"
+  },
+  "p11-10": {
+   "subject": "Physics",
+   "class": 11,
+   "chapter": 10,
+   "name": "Thermal Properties of Matter"
+  },
+  "p11-11": {
+   "subject": "Physics",
+   "class": 11,
+   "chapter": 11,
+   "name": "Thermodynamics"
+  },
+  "p11-12": {
+   "subject": "Physics",
+   "class": 11,
+   "chapter": 12,
+   "name": "Kinetic Theory"
+  },
+  "p11-13": {
+   "subject": "Physics",
+   "class": 11,
+   "chapter": 13,
+   "name": "Oscillations"
+  },
+  "p11-14": {
+   "subject": "Physics",
+   "class": 11,
+   "chapter": 14,
+   "name": "Waves"
+  },
+  "p12-01": {
+   "subject": "Physics",
+   "class": 12,
+   "chapter": 1,
+   "name": "Electric Charges and Fields"
+  },
+  "p12-02": {
+   "subject": "Physics",
+   "class": 12,
+   "chapter": 2,
+   "name": "Electrostatic Potential and Capacitance"
+  },
+  "p12-03": {
+   "subject": "Physics",
+   "class": 12,
+   "chapter": 3,
+   "name": "Current Electricity"
+  },
+  "p12-04": {
+   "subject": "Physics",
+   "class": 12,
+   "chapter": 4,
+   "name": "Moving Charges and Magnetism"
+  },
+  "p12-05": {
+   "subject": "Physics",
+   "class": 12,
+   "chapter": 5,
+   "name": "Magnetism and Matter"
+  },
+  "p12-06": {
+   "subject": "Physics",
+   "class": 12,
+   "chapter": 6,
+   "name": "Electromagnetic Induction"
+  },
+  "p12-07": {
+   "subject": "Physics",
+   "class": 12,
+   "chapter": 7,
+   "name": "Alternating Current"
+  },
+  "p12-08": {
+   "subject": "Physics",
+   "class": 12,
+   "chapter": 8,
+   "name": "Electromagnetic Waves"
+  },
+  "p12-09": {
+   "subject": "Physics",
+   "class": 12,
+   "chapter": 9,
+   "name": "Ray Optics and Optical Instruments"
+  },
+  "p12-10": {
+   "subject": "Physics",
+   "class": 12,
+   "chapter": 10,
+   "name": "Wave Optics"
+  },
+  "p12-11": {
+   "subject": "Physics",
+   "class": 12,
+   "chapter": 11,
+   "name": "Dual Nature of Radiation and Matter"
+  },
+  "p12-12": {
+   "subject": "Physics",
+   "class": 12,
+   "chapter": 12,
+   "name": "Atoms"
+  },
+  "p12-13": {
+   "subject": "Physics",
+   "class": 12,
+   "chapter": 13,
+   "name": "Nuclei"
+  },
+  "p12-14": {
+   "subject": "Physics",
+   "class": 12,
+   "chapter": 14,
+   "name": "Semiconductor Electronics: Materials, Devices and Simple Circuits"
+  },
+  "c11-01": {
+   "subject": "Chemistry",
+   "class": 11,
+   "chapter": 1,
+   "name": "Some Basic Concepts of Chemistry"
+  },
+  "c11-02": {
+   "subject": "Chemistry",
+   "class": 11,
+   "chapter": 2,
+   "name": "Structure of Atom"
+  },
+  "c11-03": {
+   "subject": "Chemistry",
+   "class": 11,
+   "chapter": 3,
+   "name": "Classification of Elements and Periodicity in Properties"
+  },
+  "c11-04": {
+   "subject": "Chemistry",
+   "class": 11,
+   "chapter": 4,
+   "name": "Chemical Bonding and Molecular Structure"
+  },
+  "c11-05": {
+   "subject": "Chemistry",
+   "class": 11,
+   "chapter": 5,
+   "name": "Thermodynamics"
+  },
+  "c11-06": {
+   "subject": "Chemistry",
+   "class": 11,
+   "chapter": 6,
+   "name": "Equilibrium"
+  },
+  "c11-07": {
+   "subject": "Chemistry",
+   "class": 11,
+   "chapter": 7,
+   "name": "Redox Reactions"
+  },
+  "c11-08": {
+   "subject": "Chemistry",
+   "class": 11,
+   "chapter": 8,
+   "name": "Organic Chemistry – Some Basic Principles and Techniques"
+  },
+  "c11-09": {
+   "subject": "Chemistry",
+   "class": 11,
+   "chapter": 9,
+   "name": "Hydrocarbons"
+  },
+  "c12-01": {
+   "subject": "Chemistry",
+   "class": 12,
+   "chapter": 1,
+   "name": "Solutions"
+  },
+  "c12-02": {
+   "subject": "Chemistry",
+   "class": 12,
+   "chapter": 2,
+   "name": "Electrochemistry"
+  },
+  "c12-03": {
+   "subject": "Chemistry",
+   "class": 12,
+   "chapter": 3,
+   "name": "Chemical Kinetics"
+  },
+  "c12-04": {
+   "subject": "Chemistry",
+   "class": 12,
+   "chapter": 4,
+   "name": "The d- and f-Block Elements"
+  },
+  "c12-05": {
+   "subject": "Chemistry",
+   "class": 12,
+   "chapter": 5,
+   "name": "Coordination Compounds"
+  },
+  "c12-06": {
+   "subject": "Chemistry",
+   "class": 12,
+   "chapter": 6,
+   "name": "Haloalkanes and Haloarenes"
+  },
+  "c12-07": {
+   "subject": "Chemistry",
+   "class": 12,
+   "chapter": 7,
+   "name": "Alcohols, Phenols and Ethers"
+  },
+  "c12-08": {
+   "subject": "Chemistry",
+   "class": 12,
+   "chapter": 8,
+   "name": "Aldehydes, Ketones and Carboxylic Acids"
+  },
+  "c12-09": {
+   "subject": "Chemistry",
+   "class": 12,
+   "chapter": 9,
+   "name": "Amines"
+  },
+  "c12-10": {
+   "subject": "Chemistry",
+   "class": 12,
+   "chapter": 10,
+   "name": "Biomolecules"
+  }
+ }
+}

@@ -1,0 +1,185 @@
+# Source: https://questions.examside.com/past-years/jee/jee-main/mathematics/functions (read 2026-12-08). Facts only; summaries are ours.
+2026-04-08	evening	num	Find value of polynomial f given logarithmic conditions
+2026-04-05	morning	num	Count one-one functions meeting stated set conditions
+2026-04-02	morning	num	Find value where a function's domain is given
+2025-04-08	evening	num	Find size of a set defined via function domains
+2024-04-09	evening	num	Count one-one functions between two sets
+2024-04-09	morning	num	Largest natural number satisfying a functional inequality
+2024-04-08	morning	num	Sum infinite GP using range-derived parameters
+2024-04-05	morning	num	Find value involving greatest integer and fractional part
+2024-04-04	evening	num	Find value after repeated composition of a function
+2024-01-30	morning	num	Count functions with minimal power-set condition
+2023-04-11	evening	num	Count functions satisfying a set-based condition
+2023-04-08	evening	num	Count onto functions with a given restriction
+2023-04-08	evening	num	Find value from a logarithmic function's domain
+2023-01-30	evening	num	Count functions with a monotone-type condition
+2023-01-30	morning	num	Count one-one functions from power set
+2023-01-30	morning	num	Find value of piecewise-defined function via sum
+2023-01-29	morning	num	Find value from a functional equation
+2023-01-29	morning	num	Find value for differentiable function relation
+2023-01-25	morning	num	Find coefficient sum for cubic-based function
+2022-07-28	morning	num	Find absolute difference between quadratic roots
+2022-07-27	evening	num	Count functions with divisibility-type condition
+2022-07-27	morning	num	Find value of sum involving quadratic function
+2022-07-25	evening	num	Find value for quadratic with common root
+2022-06-29	evening	num	Find value using degree-2 and degree-1 polynomials
+2022-06-29	morning	num	Find constant in a functional equation
+2022-06-28	evening	num	Count onto symmetric functions on a set
+2022-06-27	evening	num	Find value for function on ten-element set
+2022-06-27	morning	num	Find function value at a given point
+2022-06-25	morning	num	Find greatest integer of composed function value
+2022-06-24	morning	num	Count one-one functions with linear condition
+2021-07-27	morning	num	Count multiplicative functions on a set
+2021-07-22	evening	num	Count bijections with linear condition
+2021-02-24	evening	num	Find value of expression from given sums
+2020-09-06	evening	num	Find n in exponential functional equation
+2020-09-05	evening	num	Count non-injective onto-type functions
+2026-04-06	evening	mcq	Identify property of a defined function
+2026-04-06	morning	mcq	Find sum from greatest integer function domain
+2026-04-04	evening	mcq	Assess statements about a one-one function
+2026-04-04	evening	mcq	Find value from functional equation with parameter
+2026-04-04	morning	mcq	Find value from greatest integer domain condition
+2026-04-04	morning	mcq	Count non-onto functions between sets
+2026-01-28	evening	mcq	Judge one-one and many-one function statements
+2026-01-28	evening	mcq	Sum elements of range of sgn-based function
+2026-01-28	morning	mcq	Find value from composed function relation
+2026-01-24	evening	mcq	Find value from functional equation
+2026-01-24	morning	mcq	Find domain-based function property
+2026-01-23	evening	mcq	Count onto functions between two sets
+2026-01-22	evening	mcq	Find greatest integer function property
+2026-01-22	evening	mcq	Find domain of composed logarithmic function
+2026-01-22	evening	mcq	Find n from functional equations
+2026-01-22	morning	mcq	Find value from inverse trig function domain
+2025-04-07	evening	mcq	Find range of rational function
+2025-04-04	evening	mcq	Find domain of composed log functions
+2025-04-04	morning	mcq	Find range condition for defined function
+2025-04-03	evening	mcq	Find value from functional equation
+2025-04-03	evening	mcq	Find value from log domain condition
+2025-04-03	morning	mcq	Find domain of log function
+2025-04-02	evening	mcq	Find domain of reciprocal square-root function
+2025-01-29	evening	mcq	Find domain of log-based function
+2025-01-28	evening	mcq	Find sum of squares of polynomial constants
+2025-01-28	evening	mcq	Find onto-function condition for sets
+2025-01-28	evening	mcq	Find value with trig-based function
+2025-01-28	morning	mcq	Find value from functional composition
+2025-01-28	morning	mcq	Find value of function at a point
+2025-01-24	evening	mcq	Identify function property on real line
+2025-01-24	morning	mcq	Find value of rational function sum
+2025-01-23	morning	mcq	Find domain of composed function
+2025-01-22	evening	mcq	Count many-one functions between sets
+2024-04-09	evening	mcq	Find range of function with trig term
+2024-04-09	morning	mcq	Find domain of inverse sine function
+2024-04-08	evening	mcq	Determine property of piecewise function
+2024-04-08	morning	mcq	Count one-one maps into prime-factor range
+2024-04-06	evening	mcq	Find range of trig rational function
+2024-04-06	morning	mcq	Identify function property
+2024-04-05	evening	mcq	Determine composed function relation
+2024-04-05	morning	mcq	Count one-one maps with set condition
+2024-02-01	evening	mcq	Find domain of square-root rational function
+2024-02-01	morning	mcq	Find composed function values
+2024-01-31	morning	mcq	Find value from rational function relation
+2024-01-30	evening	mcq	Find value from log-based domain
+2024-01-30	morning	mcq	Find domain of inverse cosine function
+2024-01-29	morning	mcq	Find range of piecewise function
+2024-01-27	evening	mcq	Find domain of composed function
+2024-01-27	morning	mcq	Find highest prime factor function property
+2023-04-13	evening	mcq	Find range of inverse trig function
+2023-04-13	morning	mcq	Find value from two related functions
+2023-04-12	morning	mcq	Find range condition with greatest integer
+2023-04-11	evening	mcq	Find domain of function with ceiling
+2023-04-10	morning	mcq	Find least value of function
+2023-04-06	evening	mcq	Compare domain and range statements
+2023-02-01	evening	mcq	Find value from differentiable function
+2023-01-31	evening	mcq	Find range of real function
+2023-01-31	evening	mcq	Find minimum of greatest integer function
+2023-01-31	morning	mcq	Find range from domain condition
+2023-01-30	evening	mcq	Find range of square-root function
+2023-01-30	morning	mcq	Find value from differentiable relation
+2023-01-29	evening	mcq	Find value from functional relation
+2023-01-29	morning	mcq	Find domain of log-rational function
+2023-01-29	morning	mcq	Find value from functional equation
+2023-01-25	evening	mcq	Count functions satisfying a condition
+2023-01-25	evening	mcq	Find parameter giving given range
+2023-01-25	evening	mcq	Find divisor sum from functions
+2023-01-24	evening	mcq	Find n from functional equation
+2023-01-24	evening	mcq	Find value of function from definition
+2022-07-30	evening	mcq	Find range of function on given set
+2022-07-28	evening	mcq	Find value of quadratic-based function
+2022-07-28	morning	mcq	Find value from parameter condition
+2022-07-27	morning	mcq	Identify property of prime-power functions
+2022-07-25	evening	mcq	Count bijections with sum condition
+2022-07-25	morning	mcq	Count functions with sum-based condition
+2022-06-28	morning	mcq	Identify property of function on naturals
+2022-06-26	evening	mcq	Identify composed function fog
+2022-06-26	morning	mcq	Find value from functional relation
+2022-06-25	morning	mcq	Find value from functional equation
+2022-06-25	morning	mcq	Find range where inequality holds
+2021-09-01	evening	mcq	Find range of logarithmic function
+2021-08-31	evening	mcq	Find product of function values
+2021-07-27	evening	mcq	Find function value from functional equation
+2021-07-25	evening	mcq	Find composed inverse condition
+2021-07-25	morning	mcq	Identify property of defined function
+2021-07-20	evening	mcq	Find parameter where function is involution
+2021-07-20	morning	mcq	Find sum of values from greatest integer domain
+2021-03-18	evening	mcq	Find sum of x values from inverse condition
+2021-03-18	morning	mcq	Find domain of cosec-based function
+2021-03-18	morning	mcq	Find domain of combined functions
+2021-03-17	morning	mcq	Find inverse of given function
+2021-03-16	morning	mcq	Find parameter range for critical points
+2021-02-26	evening	mcq	Count functions with set-based condition
+2021-02-26	evening	mcq	Find domain of composed inverse-sine function
+2021-02-25	evening	mcq	Find sum of a series of function values
+2021-02-25	evening	mcq	Compare one-one function counts
+2021-02-25	morning	mcq	Identify false statement about functions
+2021-02-24	morning	mcq	Find composed function f(g(x))
+2020-09-06	evening	mcq	Find constant in functional identity
+2020-09-06	morning	mcq	Find sum of series from functional equation
+2020-09-02	evening	mcq	Find n with given function sum
+2020-01-08	evening	mcq	Find range of function on interval
+2020-01-08	morning	mcq	Find inverse function of given form
+2020-01-07	morning	mcq	Find function from composition relation
+2019-04-12	morning	mcq	Find composed function value
+2019-04-10	morning	mcq	Identify false statement about inverse images
+2019-04-10	morning	mcq	Find set where composed function increases
+2019-04-09	evening	mcq	Find domain of trig function
+2019-04-09	morning	mcq	Find natural number from functional sum
+2019-04-09	morning	mcq	Find value of A for surjective function
+2019-04-08	evening	mcq	Find even part of exponential function sum
+2019-04-08	morning	mcq	Find derivative-based function value
+2019-01-11	evening	mcq	Count onto functions with divisibility condition
+2019-01-11	evening	mcq	Identify property of function on positive reals
+2019-01-11	morning	mcq	Find range of rational function
+2019-01-10	evening	mcq	Find composed function fog
+2019-01-09	evening	mcq	Find function value on non-integer domain
+2019-01-09	morning	mcq	Find J(x) from composed relation
+2018-04-15	evening	mcq	Identify function relation on restricted domain
+2017-04-09	morning	mcq	Find domain condition for function on naturals
+2017	offline	mcq	Nature of a function on an interval
+2017	offline	mcq	Quadratic coefficients satisfying a functional equation value
+2016-04-09	morning	mcq	Sum of iterated function values at points
+2016	offline	mcq	Functional equation with reciprocal argument; solutions of f(x) = f(-x)
+2014-04-19	morning	mcq	Property of a function defined on the reals
+2014-04-19	morning	mcq	Period of a sine-based periodic function
+2014-04-11	morning	mcq	Odd function value at a given point
+2013-04-09	morning	mcq	Correct statement about a relation on a set
+2012-05-26	online	mcq	Bijection and onto statements
+2012-05-19	online	mcq	Count of one-to-one functions between power sets
+2012-05-07	online	mcq	Range of a rational function
+2011	offline	mcq	Domain of a square-root reciprocal function
+2009	offline	mcq	Bijection statements about a rational function
+2009	offline	mcq	Behaviour of a cubic function over reals
+2008	offline	mcq	Invertibility and inverse of a linear map
+2007	offline	mcq	Largest interval where a function is defined
+2005	offline	mcq	Interval making a function bijective
+2005	offline	mcq	Value of functional equation at reflected argument
+2004	offline	mcq	Range of a rational function
+2004	offline	mcq	Interval for onto sine-based function
+2004	offline	mcq	Symmetry of a function about a line
+2004	offline	mcq	Domain of a sine-based function
+2003	offline	mcq	Nature of a logarithmic function
+2003	offline	mcq	Domain of a function with fractions
+2003	offline	mcq	Additive function value given f(1) = 7
+2003	offline	mcq	Function from naturals to integers classification
+2002	offline	mcq	Period of a trigonometric function
+2002	offline	mcq	Identifying the non-periodic function
+2002	offline	mcq	Domain of an inverse sine-log function

@@ -1,0 +1,261 @@
+{
+ "about": "Index of past JEE Main / AIEEE / JEE Advanced questions for this unit. We store facts about each question (exam, date, shift, topic, answer, a one-line summary in our own words) and a link to where it can be checked, not the original wording. Each one points to a twin in questions.pyq.json: our own question on the same idea with new numbers. refStatus: checked = date and shift confirmed on at least one public listing; to_verify = from memory, confirm against the official paper. check (where present) re-computes the official answer from the question's facts, as a test that the facts are recorded right.",
+ "pyqs": [
+  {
+   "id": "aieee-2004-rel-sym",
+   "exam": "AIEEE",
+   "year": 2004,
+   "subTopicId": "types",
+   "b": 8.0,
+   "skills": [
+    "k-refl-sym-trans"
+   ],
+   "summary": "A relation with five pairs on {1, 2, 3, 4}; decide which of reflexive, symmetric, transitive fails.",
+   "answer": "Not symmetric",
+   "refStatus": "checked",
+   "refs": [
+    "https://questions.examside.com/past-years/jee/question/let-r1342242331-be-a-relation-on-t-jee-main-mathematics-lg4ktzf2tip0h7ab"
+   ],
+   "twin": "srf-types-p001"
+  },
+  {
+   "id": "aieee-2005-rel-rt",
+   "exam": "AIEEE",
+   "year": 2005,
+   "subTopicId": "types",
+   "b": 8.1,
+   "skills": [
+    "k-refl-sym-trans"
+   ],
+   "summary": "A relation on {3, 6, 9, 12} given as a list of pairs; classify it.",
+   "answer": "Reflexive and transitive only",
+   "refStatus": "checked",
+   "refs": [
+    "https://cracku.in/185-let-r-3-3-6-6-9-9-12-12-6-12-3-9-3-12-3-6-be-a-rel-x-nta-jee-main-2005"
+   ],
+   "twin": "srf-types-p002",
+   "check": {
+    "kind": "relKind",
+    "A": [
+     3,
+     6,
+     9,
+     12
+    ],
+    "R": [
+     [
+      3,
+      3
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      12,
+      12
+     ],
+     [
+      6,
+      12
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      3,
+      12
+     ],
+     [
+      3,
+      6
+     ]
+    ]
+   },
+   "checkAnswer": "Reflexive and transitive only"
+  },
+  {
+   "id": "jm-2016-funceq",
+   "exam": "JEE Main",
+   "year": 2016,
+   "session": "offline",
+   "subTopicId": "fun",
+   "b": 8.4,
+   "skills": [
+    "k-functional-eq"
+   ],
+   "summary": "f(x) + 2f(1/x) = 3x; how many x have f(x) = f(−x)?",
+   "answer": "Exactly two",
+   "refStatus": "to_verify",
+   "refs": [
+    "https://byjus.com/question-answer/if-f-x-2f-left-frac-1-x-right-3x-x-neq-0-and-s-4"
+   ],
+   "twin": "srf-fun-p001",
+   "check": {
+    "kind": "recipFuncEqSym",
+    "a": 2,
+    "k": 3
+   },
+   "checkAnswer": "Exactly two elements"
+  },
+  {
+   "id": "jm-2017-onto-rational",
+   "exam": "JEE Main",
+   "year": 2017,
+   "date": "2017-04-02",
+   "session": "offline",
+   "subTopicId": "onto",
+   "b": 8.3,
+   "skills": [
+    "k-one-one-onto",
+    "k-range-rational"
+   ],
+   "summary": "f(x) = x/(1 + x²) from R to [−1/2, 1/2]: one-one? onto?",
+   "answer": "Onto but not one-one",
+   "refStatus": "checked",
+   "refs": [
+    "https://cracku.in/77-the-function-f-r-to-left-frac12-frac12right-define-x-nta-jee-main-2-apr-2017-offline"
+   ],
+   "twin": "srf-onto-p001"
+  },
+  {
+   "id": "ja-2018-p2-onto-count",
+   "exam": "JEE Advanced",
+   "year": 2018,
+   "paper": 2,
+   "subTopicId": "onto",
+   "b": 9.2,
+   "skills": [
+    "k-surjection-count",
+    "k-count-functions"
+   ],
+   "summary": "|X| = 5, |Y| = 7: one-one functions X → Y versus onto functions Y → X, combined and divided by 5!.",
+   "answer": "119 (numerical answer)",
+   "refStatus": "checked",
+   "refs": [
+    "https://competishun.com/let-x-be-a-set-with-exactly-5-elements-and-y-be-a-set-with-exactly-7-elements-if-alpha-is-the-number-of-oneone-functions-from-x-to-y-and-beta-is-the-number-of-onto-functions-from-y-to-x-then-the-value/"
+   ],
+   "twin": "srf-onto-p002",
+   "check": {
+    "kind": "surjMinusInj",
+    "m": 5,
+    "n": 7
+   },
+   "checkAnswer": "119"
+  },
+  {
+   "id": "jm-2019-01-10-s1-venn",
+   "exam": "JEE Main",
+   "year": 2019,
+   "date": "2019-01-10",
+   "shift": 1,
+   "subTopicId": "venn",
+   "b": 8.0,
+   "skills": [
+    "k-venn-three",
+    "k-divisibility"
+   ],
+   "summary": "Students 1 to 140 pick courses by divisibility by 2, 3 and 5; how many pick none?",
+   "answer": "38",
+   "refStatus": "checked",
+   "refs": [
+    "https://cracku.in/77-in-a-class-of-140-students-numbered-1-to-140-all-e-x-nta-jee-main-10-jan-2019-shift-1"
+   ],
+   "twin": "srf-venn-p001",
+   "check": {
+    "kind": "noneOfThree",
+    "N": 140,
+    "p": 2,
+    "q": 3,
+    "r": 5
+   },
+   "checkAnswer": "38"
+  },
+  {
+   "id": "jm-2019-01-12-s2-power",
+   "exam": "JEE Main",
+   "year": 2019,
+   "date": "2019-01-12",
+   "shift": 2,
+   "subTopicId": "power",
+   "b": 8.2,
+   "skills": [
+    "k-power-set",
+    "k-cartesian",
+    "x-exponent-zero",
+    "x-factorise-quadratic",
+    "k-intervals"
+   ],
+   "summary": "A = integer roots of an exponent equal to 1, B = integers in a linear inequality; count subsets of A × B.",
+   "answer": "2¹⁵",
+   "refStatus": "checked",
+   "refs": [
+    "https://sathee.iitk.ac.in/jee-pyq/2019/12-jan-2019-evening/mathematics/jee_main_12_jan_2019_evening_ques_30"
+   ],
+   "twin": "srf-power-p001",
+   "check": {
+    "kind": "expRootsProduct",
+    "p": -2,
+    "s": 5,
+    "t": 6,
+    "lo": -3,
+    "m": 2,
+    "k": -1,
+    "hi": 9
+   },
+   "checkAnswer": "2¹⁵"
+  },
+  {
+   "id": "jm-2019-04-09-s2-domain",
+   "exam": "JEE Main",
+   "year": 2019,
+   "date": "2019-04-09",
+   "shift": 2,
+   "subTopicId": "fun",
+   "b": 8.2,
+   "skills": [
+    "k-domain-combined"
+   ],
+   "summary": "Domain of 1/(4 − x²) + log₁₀(x³ − x).",
+   "answer": "(−1, 0) ∪ (1, 2) ∪ (2, ∞)",
+   "refStatus": "checked",
+   "refs": [
+    "https://cracku.in/79-the-domain-of-the-definition-of-the-function-fx-fr-x-nta-jee-main-9-apr-2019-shift-2"
+   ],
+   "twin": "srf-fun-p002"
+  },
+  {
+   "id": "jm-2021-03-16-s2-equiv",
+   "exam": "JEE Main",
+   "year": 2021,
+   "date": "2021-03-16",
+   "shift": 2,
+   "subTopicId": "types",
+   "b": 8.3,
+   "skills": [
+    "k-equiv-on-pairs"
+   ],
+   "summary": "On A × A with A = {2, …, 30}, (a, b) ~ (c, d) iff ad = bc; count pairs related to (4, 3).",
+   "answer": "7",
+   "refStatus": "checked",
+   "refs": [
+    "https://sathee.iitk.ac.in/jee-pyq/chapter-wise/maths/sets_and_relations/sets_and_relations_ques_1",
+    "https://cracku.in/67-let-a-2-3-4-5-ldots-30-and-sim-be-an-equivalence-r-x-nta-jee-main-16-mar-2021-shift-2"
+   ],
+   "twin": "srf-types-p003",
+   "check": {
+    "kind": "ratioPairs",
+    "lo": 2,
+    "hi": 30,
+    "a": 4,
+    "b": 3
+   },
+   "checkAnswer": "7"
+  }
+ ]
+}

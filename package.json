@@ -8,10 +8,12 @@
   "scripts": {
     "check:questions": "node content/tools/check-bank.mjs content/packs/maths-srf",
     "build:questions": "node content/tools/build-foundation.mjs && node content/tools/build-upper.mjs && node content/tools/build-class9.mjs && node content/tools/build-tiers.mjs && npm run check:questions",
-    "test": "npm run check:questions && npm run check:lessons && npm test -w @edtech/engine && npm test -w @edtech/web",
+    "test": "npm run check:questions && npm run check:pyq && npm run check:jee && npm run check:lessons && npm test -w @edtech/engine && npm test -w @edtech/web",
     "db:seed": "node db/seed.mjs content/packs/maths-srf",
     "build": "npm run build -w @edtech/engine && npm run build -w @edtech/web",
     "dev": "npm run build -w @edtech/engine && npm run dev -w @edtech/web",
+    "check:pyq": "node content/tools/check-pyq.mjs content/packs/maths-srf",
+    "check:jee": "node content/tools/check-jee.mjs content/jee",
     "check:lessons": "node content/tools/check-lessons.mjs content/packs/maths-srf",
     "db:update": "node db/update.mjs content/packs/maths-srf"
   }

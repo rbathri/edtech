@@ -1,0 +1,196 @@
+# Source: https://questions.examside.com/past-years/jee/jee-main/mathematics/application-of-derivatives (read 2026-12-08). Facts only; summaries are ours.
+# gap: before 2012-05-07 (older questions, plus numerical questions from 2020 on; source page cut off at 120,000 characters)
+2026-04-05	morning	mcq	Differentiable function minimum value
+2026-04-04	evening	mcq	Trigonometric expression interval
+2026-04-02	evening	mcq	Degree five polynomial extrema
+2026-04-02	morning	mcq	Critical points count
+2026-01-24	evening	mcq	Differentiability monotonicity statements
+2026-01-23	evening	mcq	Least trigonometric value
+2026-01-23	morning	mcq	Maximum minimum function
+2026-01-22	morning	mcq	Minimum value interval
+2026-01-21	evening	mcq	Twice differentiable monotonicity
+2025-04-08	evening	mcq	Strictly increasing intervals
+2025-04-07	evening	mcq	Quartic polynomial value
+2025-04-07	morning	mcq	Absolute extrema critical points
+2025-04-04	evening	mcq	Local maxima minima points
+2025-04-03	evening	mcq	Local extrema count
+2025-04-02	morning	mcq	Local extrema ratio
+2025-01-28	morning	mcq	Sum local minima
+2025-01-24	evening	mcq	Increasing decreasing intervals
+2025-01-24	morning	mcq	Largest inscribed rectangle
+2025-01-23	evening	mcq	Melting ice cream layer
+2025-01-22	evening	mcq	Local extrema counts
+2024-04-08	evening	mcq	Local extrema roots
+2024-04-08	morning	mcq	Local maxima interval
+2024-04-08	morning	mcq	Critical points count
+2024-04-08	morning	mcq	Monotonicity statements
+2024-04-06	evening	mcq	Maximum value point
+2024-04-06	morning	mcq	Strictly increasing interval
+2024-04-05	morning	mcq	Inscribed rectangle sides
+2024-04-05	morning	mcq	Sine function monotonicity
+2024-04-04	evening	mcq	Function minimum maximum
+2024-04-04	morning	mcq	Sum max min
+2024-02-01	morning	mcq	Strictly increasing function
+2024-01-31	evening	mcq	Distance point line
+2024-01-30	evening	mcq	Cubic maximum minimum
+2024-01-30	morning	mcq	Maximum triangle area
+2024-01-29	evening	mcq	Function real domain
+2024-01-29	evening	mcq	Function extrema count
+2024-01-29	morning	mcq	Curve axis intersection
+2024-01-27	evening	mcq	Decreasing increasing intervals
+2023-04-13	morning	mcq	Trigonometric maximum value
+2023-04-12	morning	mcq	Local maximum value
+2023-04-11	morning	mcq	Differentiable function statements
+2023-04-10	evening	mcq	Composite function monotonicity
+2023-04-10	morning	mcq	Open box volume
+2023-02-01	evening	mcq	Sum absolute extrema
+2023-01-31	morning	mcq	Wire cut square circle
+2023-01-30	evening	mcq	Common extreme point
+2023-01-30	morning	mcq	Normal lines parallel
+2023-01-25	evening	mcq	Maxima minima parameter
+2023-01-25	morning	mcq	Local minima maximum
+2023-01-25	morning	mcq	Increasing one-one statements
+2022-07-29	morning	mcq	Local minima inflection
+2022-07-28	evening	mcq	Function real behavior
+2022-07-28	morning	mcq	Minimum value parameter
+2022-07-26	evening	mcq	Non-decreasing parameter
+2022-07-26	morning	mcq	Maximum point set
+2022-07-25	morning	mcq	Absolute maximum value
+2022-07-25	morning	mcq	Curve touching axis
+2022-06-30	morning	mcq	Maximum value line
+2022-06-30	morning	mcq	Function f statements
+2022-06-29	evening	mcq	Power function not true
+2022-06-29	morning	mcq	Wire square triangle
+2022-06-28	morning	num	Real solutions count
+2022-06-26	evening	mcq	Cuboid hemisphere volume
+2022-06-26	morning	mcq	Absolute min max sum
+2022-06-26	morning	mcq	Tangent to curve
+2022-06-26	morning	mcq	Range function sum
+2022-06-25	evening	mcq	Conical vessel surface
+2022-06-25	evening	mcq	Tangent angle curve
+2022-06-24	evening	mcq	Largest lambda increasing
+2022-06-24	morning	mcq	Balloon radius growth
+2022-06-24	morning	mcq	Function statement incorrect
+2022-06-24	morning	mcq	Tangent through origin
+2022-06-24	morning	mcq	Absolute max min sum
+2021-09-01	evening	mcq	Function derivative statements
+2021-08-31	evening	mcq	Continuous twice differentiable
+2021-08-31	morning	mcq	Real roots count
+2021-08-27	evening	mcq	Open box maximum
+2021-08-27	morning	mcq	Wire square hexagon
+2021-08-26	evening	mcq	Local maximum value
+2021-07-25	morning	mcq	Trigonometric function property
+2021-07-22	evening	mcq	Increasing function interval
+2021-07-20	evening	mcq	Sum local minima
+2021-07-20	morning	mcq	Determinant maximum minimum
+2021-07-20	morning	mcq	Quadratic increasing parameter
+2021-03-17	evening	mcq	Function property
+2021-03-16	evening	mcq	Logarithmic increasing interval
+2021-02-26	evening	mcq	Tangent slope curve
+2021-02-26	morning	mcq	Maximum slope point
+2021-02-26	morning	mcq	Function value condition
+2021-02-25	morning	mcq	Curves right angle
+2021-02-25	morning	mcq	Rolle theorem constants
+2021-02-24	evening	mcq	Tangent line curve
+2021-02-24	evening	mcq	Increasing real set
+2021-02-24	evening	mcq	Parabola tangent coefficients
+2021-02-24	morning	mcq	Function monotonic behavior
+2021-02-24	morning	mcq	Tangent meets cubic
+2020-09-06	evening	mcq	Exactly one extremum
+2020-09-06	evening	mcq	Twice differentiable property
+2020-09-06	evening	mcq	Tangent parallel segment
+2020-09-06	morning	mcq	Car average speed
+2020-09-05	evening	mcq	Point on tangent
+2020-09-05	evening	mcq	Critical point parameter
+2020-09-05	morning	mcq	Farthest point ellipse
+2020-09-04	evening	mcq	Largest rectangle parabola
+2020-09-04	morning	mcq	Twice differentiable inequality
+2020-09-03	evening	mcq	Quartic roots squares
+2020-09-03	evening	mcq	Cube surface rate
+2020-09-03	morning	mcq	Increasing function interval
+2020-09-02	evening	mcq	Piecewise function
+2020-09-02	evening	mcq	Normal to curve
+2020-09-02	morning	mcq	Tangent parallel line
+2020-09-02	morning	mcq	Normal nearest parabola
+2020-09-02	morning	mcq	Cubic polynomial extrema
+2020-01-09	morning	mcq	Ice layer thickness
+2020-01-09	morning	mcq	Mean value inequality
+2020-01-08	evening	mcq	Perpendicular length normal
+2020-01-08	evening	mcq	Rolle theorem existence
+2020-01-08	morning	mcq	Rolle theorem second derivative
+2020-01-08	morning	mcq	Inverse cosine function
+2020-01-07	evening	mcq	Lagrange mean value
+2020-01-07	evening	mcq	Degree five polynomial
+2020-01-07	morning	mcq	Function range bounds
+2019-04-12	morning	mcq	Minimum k increasing
+2019-04-12	morning	mcq	Ladder sliding rate
+2019-04-10	evening	mcq	Ice thickness rate
+2019-04-10	evening	mcq	Tangent parallel line
+2019-04-09	evening	mcq	Water level rate
+2019-04-09	morning	mcq	Polynomial equal values
+2019-04-09	morning	mcq	Tangent parallel segment
+2019-04-09	morning	mcq	Tangent perpendicular line
+2019-04-08	evening	mcq	Cylinder maximum volume
+2019-04-08	morning	mcq	Local extrema sets
+2019-04-08	morning	mcq	Twice differentiable sum
+2019-01-12	evening	mcq	Monotonic parameter root
+2019-01-12	evening	mcq	Tangent parallel point
+2019-01-11	evening	mcq	Function with constants
+2019-01-11	morning	mcq	Cubic function maximum
+2019-01-10	evening	mcq	Tangent to exponential curve
+2019-01-10	evening	mcq	Helicopter nearest shooting distance
+2019-01-10	morning	mcq	Shortest distance to curve
+2019-01-09	morning	mcq	Cone maximum volume
+2018-04-16	morning	mcq	Absolute max-min cubic
+2018	offline	mcq	Orthogonal curves intersection
+2018	offline	mcq	Local minimum of h
+2018-04-15	morning	mcq	Cone in sphere
+2017-04-09	morning	mcq	Cubic monotonicity
+2017-04-09	morning	mcq	Tangent axis intercept ratio
+2017-04-08	morning	mcq	Tangent to conic
+2017	offline	mcq	Normal at y-intercept
+2017	offline	mcq	Sector maximum area
+2016-04-10	morning	mcq	Increasing trig interval
+2016-04-10	morning	mcq	Normal through point
+2016-04-09	morning	mcq	Parametric tangent second intersection
+2016-04-09	morning	mcq	Parabola minimum distance
+2016	offline	mcq	Normal to inverse tangent
+2016	offline	mcq	Wire into square circle
+2015-04-11	morning	mcq	Normal at x equals zero
+2015-04-11	morning	mcq	Function min and max
+2015-04-11	morning	mcq	Stone greatest height
+2015-04-10	morning	mcq	Normal distance from origin
+2015-04-10	morning	mcq	Rolle's theorem coefficients
+2015	offline	mcq	Normal to conic
+2015	offline	mcq	Quartic extreme values
+2014-04-19	morning	mcq	Spherical ball radius rate
+2014-04-12	morning	mcq	Differentiable functions inequality
+2014-04-11	morning	mcq	Horizontal tangent parameter
+2014-04-11	morning	mcq	Ships separation rate
+2014-04-11	morning	mcq	Cylinder in sphere
+2014-04-09	morning	mcq	Rolle's theorem coefficients
+2014-04-09	morning	mcq	Exponential equation roots
+2014	offline	mcq	Extreme points parameter
+2014	offline	mcq	Differentiable functions relation
+2013-04-25	morning	mcq	Balloon surface rate
+2013-04-25	morning	mcq	Function inequality range
+2013-04-25	morning	mcq	Cosine curve tangent
+2013-04-23	morning	mcq	Orthogonal curves parameter
+2013-04-23	morning	mcq	Bus economical speed
+2013-04-22	morning	mcq	Increasing function statements
+2013-04-22	morning	mcq	Right triangle maximum area
+2013-04-09	morning	mcq	Sphere volume rate
+2013-04-09	morning	mcq	Equation root statements
+2013	offline	mcq	Cubic two distinct roots
+2013	offline	mcq	Tangent axis intercepts
+2012-05-26	online	mcq	Local extremum statements
+2012-05-26	online	mcq	Circular plate area rate
+2012-05-19	online	mcq	Quadratic root Rolle
+2012-05-19	online	mcq	Fish stock weight rate
+2012-05-12	online	mcq	Rectangle rate changes
+2012-05-12	online	mcq	Derivative of xe^x
+2012-05-07	online	mcq	Sine inequality statements
+2012-05-07	online	mcq	Iron sheet radius rate
+2012	offline	mcq	Balloon radius decrease rate
+2012	offline	mcq	Extreme values statements
+2012	offline	mcq	Triangle area slope

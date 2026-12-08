@@ -1,0 +1,1057 @@
+{
+ "about": "Every unit of the JEE Main syllabus (Mathematics 14 units, Physics 20, Chemistry 20), linked to the NCERT Class 9-12 chapters (ncert.json) and Class 6-8 foundation topics it builds on, and to the units it needs first. JEE Advanced questions are tagged to the same units. examsideSlugs: chapter pages on the public listing used to index JEE Main and AIEEE questions. Class 6-8 entries are topics: the new NCERT 6-8 books renamed chapters.",
+ "units": [
+  {
+   "id": "m-srf",
+   "subject": "Mathematics",
+   "name": "Sets, relations and functions",
+   "ncert": [
+    "m11-01",
+    "m11-02",
+    "m12-01",
+    "m9-01"
+   ],
+   "foundation": [
+    "Class 6: Number system, factors and multiples",
+    "Class 7: Integers",
+    "Class 8: Sets (ICSE reference)"
+   ],
+   "prerequisites": [],
+   "examsideSlugs": [
+    "sets-and-relations",
+    "functions"
+   ],
+   "pack": "maths-srf"
+  },
+  {
+   "id": "m-complex-quad",
+   "subject": "Mathematics",
+   "name": "Complex numbers and quadratic equations",
+   "ncert": [
+    "m11-04",
+    "m10-04",
+    "m10-02",
+    "m9-02"
+   ],
+   "foundation": [
+    "Class 7: Simple equations",
+    "Class 8: Algebraic expressions and identities",
+    "Class 8: Exponents and powers"
+   ],
+   "prerequisites": [
+    "m-srf"
+   ],
+   "examsideSlugs": [
+    "complex-numbers",
+    "quadratic-equation-and-inequalities",
+    "logarithm"
+   ]
+  },
+  {
+   "id": "m-matrices",
+   "subject": "Mathematics",
+   "name": "Matrices and determinants",
+   "ncert": [
+    "m12-03",
+    "m12-04",
+    "m10-03",
+    "m9-04"
+   ],
+   "foundation": [
+    "Class 7: Simple equations",
+    "Class 8: Linear equations in one variable"
+   ],
+   "prerequisites": [
+    "m-srf"
+   ],
+   "examsideSlugs": [
+    "matrices-and-determinants"
+   ]
+  },
+  {
+   "id": "m-pnc",
+   "subject": "Mathematics",
+   "name": "Permutations and combinations",
+   "ncert": [
+    "m11-06"
+   ],
+   "foundation": [
+    "Class 6: Patterns and counting",
+    "Class 8: Factors and multiples"
+   ],
+   "prerequisites": [
+    "m-srf"
+   ],
+   "examsideSlugs": [
+    "permutations-and-combinations"
+   ]
+  },
+  {
+   "id": "m-binomial",
+   "subject": "Mathematics",
+   "name": "Binomial theorem and its simple applications",
+   "ncert": [
+    "m11-07",
+    "m11-06"
+   ],
+   "foundation": [
+    "Class 8: Algebraic identities and expansions",
+    "Class 8: Exponents and powers"
+   ],
+   "prerequisites": [
+    "m-pnc"
+   ],
+   "examsideSlugs": [
+    "binomial-theorem",
+    "mathematical-induction"
+   ]
+  },
+  {
+   "id": "m-sequences",
+   "subject": "Mathematics",
+   "name": "Sequence and series",
+   "ncert": [
+    "m11-08",
+    "m10-05"
+   ],
+   "foundation": [
+    "Class 6: Number patterns",
+    "Class 7: Fractions and decimals"
+   ],
+   "prerequisites": [
+    "m-complex-quad"
+   ],
+   "examsideSlugs": [
+    "sequences-and-series"
+   ]
+  },
+  {
+   "id": "m-limits",
+   "subject": "Mathematics",
+   "name": "Limit, continuity and differentiability",
+   "ncert": [
+    "m11-12",
+    "m12-05",
+    "m12-06"
+   ],
+   "foundation": [
+    "Class 7: Rational numbers",
+    "Class 8: Graphs (introduction)"
+   ],
+   "prerequisites": [
+    "m-srf",
+    "m-trig",
+    "m-sequences"
+   ],
+   "examsideSlugs": [
+    "limits-continuity-and-differentiability",
+    "differentiation",
+    "application-of-derivatives"
+   ]
+  },
+  {
+   "id": "m-integrals",
+   "subject": "Mathematics",
+   "name": "Integral calculus",
+   "ncert": [
+    "m12-07",
+    "m12-08",
+    "m10-11"
+   ],
+   "foundation": [
+    "Class 8: Mensuration (area)"
+   ],
+   "prerequisites": [
+    "m-limits"
+   ],
+   "examsideSlugs": [
+    "indefinite-integrals",
+    "definite-integration",
+    "area-under-the-curves"
+   ]
+  },
+  {
+   "id": "m-diffeq",
+   "subject": "Mathematics",
+   "name": "Differential equations",
+   "ncert": [
+    "m12-09"
+   ],
+   "foundation": [],
+   "prerequisites": [
+    "m-integrals"
+   ],
+   "examsideSlugs": [
+    "differential-equations"
+   ]
+  },
+  {
+   "id": "m-coord",
+   "subject": "Mathematics",
+   "name": "Co-ordinate geometry",
+   "ncert": [
+    "m11-09",
+    "m11-10",
+    "m10-07",
+    "m9-03"
+   ],
+   "foundation": [
+    "Class 6: Basic geometrical ideas",
+    "Class 8: Introduction to graphs"
+   ],
+   "prerequisites": [
+    "m-complex-quad",
+    "m-trig"
+   ],
+   "examsideSlugs": [
+    "straight-lines-and-pair-of-straight-lines",
+    "circle",
+    "parabola",
+    "ellipse",
+    "hyperbola"
+   ]
+  },
+  {
+   "id": "m-3d",
+   "subject": "Mathematics",
+   "name": "Three dimensional geometry",
+   "ncert": [
+    "m11-11",
+    "m12-11"
+   ],
+   "foundation": [
+    "Class 8: Visualising solid shapes"
+   ],
+   "prerequisites": [
+    "m-coord",
+    "m-vectors"
+   ],
+   "examsideSlugs": [
+    "3d-geometry"
+   ]
+  },
+  {
+   "id": "m-vectors",
+   "subject": "Mathematics",
+   "name": "Vector algebra",
+   "ncert": [
+    "m12-10"
+   ],
+   "foundation": [
+    "Class 7: Lines and angles"
+   ],
+   "prerequisites": [
+    "m-coord",
+    "m-trig"
+   ],
+   "examsideSlugs": [
+    "vector-algebra"
+   ]
+  },
+  {
+   "id": "m-stats-prob",
+   "subject": "Mathematics",
+   "name": "Statistics and probability",
+   "ncert": [
+    "m11-13",
+    "m11-14",
+    "m12-13",
+    "m10-13",
+    "m10-14",
+    "m9-12"
+   ],
+   "foundation": [
+    "Class 6: Data handling",
+    "Class 7: Data handling (mean, median, mode)",
+    "Class 8: Data handling and chance"
+   ],
+   "prerequisites": [
+    "m-pnc"
+   ],
+   "examsideSlugs": [
+    "statistics",
+    "probability"
+   ]
+  },
+  {
+   "id": "m-trig",
+   "subject": "Mathematics",
+   "name": "Trigonometry",
+   "ncert": [
+    "m11-03",
+    "m12-02",
+    "m10-08",
+    "m10-09"
+   ],
+   "foundation": [
+    "Class 7: Lines and angles",
+    "Class 7: Triangles and their properties",
+    "Class 8: Squares and square roots"
+   ],
+   "prerequisites": [
+    "m-srf"
+   ],
+   "examsideSlugs": [
+    "trigonometric-ratio-and-identites",
+    "trigonometric-functions-and-equations",
+    "inverse-trigonometric-functions",
+    "properties-of-triangle",
+    "height-and-distance"
+   ]
+  },
+  {
+   "id": "m-reasoning",
+   "subject": "Mathematics",
+   "name": "Mathematical reasoning (removed from JEE Main after 2023)",
+   "ncert": [
+    "m11-01"
+   ],
+   "foundation": [],
+   "prerequisites": [
+    "m-srf"
+   ],
+   "examsideSlugs": [
+    "mathematical-reasoning"
+   ],
+   "notes": "Not in the current JEE Main syllabus; kept so older questions have a home."
+  },
+  {
+   "id": "p-units",
+   "subject": "Physics",
+   "name": "Units and measurements",
+   "ncert": [
+    "p11-01"
+   ],
+   "foundation": [
+    "Class 6: Measurement of length and motion"
+   ],
+   "prerequisites": [],
+   "examsideSlugs": [
+    "units-and-measurements"
+   ]
+  },
+  {
+   "id": "p-kinematics",
+   "subject": "Physics",
+   "name": "Kinematics",
+   "ncert": [
+    "p11-02",
+    "p11-03",
+    "s9-07"
+   ],
+   "foundation": [
+    "Class 7: Motion and time"
+   ],
+   "prerequisites": [
+    "p-units",
+    "m-vectors",
+    "m-limits"
+   ],
+   "examsideSlugs": [
+    "motion-in-a-straight-line",
+    "motion-in-a-plane",
+    "circular-motion",
+    "vector-algebra"
+   ]
+  },
+  {
+   "id": "p-laws",
+   "subject": "Physics",
+   "name": "Laws of motion",
+   "ncert": [
+    "p11-04",
+    "s9-08"
+   ],
+   "foundation": [
+    "Class 8: Force and pressure",
+    "Class 8: Friction"
+   ],
+   "prerequisites": [
+    "p-kinematics"
+   ],
+   "examsideSlugs": [
+    "laws-of-motion"
+   ]
+  },
+  {
+   "id": "p-wep",
+   "subject": "Physics",
+   "name": "Work, energy and power",
+   "ncert": [
+    "p11-05",
+    "s9-10"
+   ],
+   "foundation": [
+    "Class 7: Heat and energy (introduction)"
+   ],
+   "prerequisites": [
+    "p-laws"
+   ],
+   "examsideSlugs": [
+    "work-power-and-energy"
+   ]
+  },
+  {
+   "id": "p-rotation",
+   "subject": "Physics",
+   "name": "Rotational motion",
+   "ncert": [
+    "p11-06"
+   ],
+   "foundation": [],
+   "prerequisites": [
+    "p-wep",
+    "m-vectors",
+    "m-integrals"
+   ],
+   "examsideSlugs": [
+    "rotational-motion",
+    "center-of-mass"
+   ]
+  },
+  {
+   "id": "p-gravitation",
+   "subject": "Physics",
+   "name": "Gravitation",
+   "ncert": [
+    "p11-07",
+    "s9-09"
+   ],
+   "foundation": [],
+   "prerequisites": [
+    "p-laws",
+    "p-wep"
+   ],
+   "examsideSlugs": [
+    "gravitation"
+   ]
+  },
+  {
+   "id": "p-solids-liquids",
+   "subject": "Physics",
+   "name": "Properties of solids and liquids",
+   "ncert": [
+    "p11-08",
+    "p11-09",
+    "p11-10"
+   ],
+   "foundation": [
+    "Class 7: Heat (temperature and transfer)",
+    "Class 8: Force and pressure"
+   ],
+   "prerequisites": [
+    "p-laws",
+    "p-wep"
+   ],
+   "examsideSlugs": [
+    "elasticity",
+    "fluid-mechanics",
+    "thermal-properties-of-matter"
+   ]
+  },
+  {
+   "id": "p-thermo",
+   "subject": "Physics",
+   "name": "Thermodynamics",
+   "ncert": [
+    "p11-11"
+   ],
+   "foundation": [
+    "Class 7: Heat"
+   ],
+   "prerequisites": [
+    "p-solids-liquids"
+   ],
+   "examsideSlugs": [
+    "thermodynamics"
+   ]
+  },
+  {
+   "id": "p-ktg",
+   "subject": "Physics",
+   "name": "Kinetic theory of gases",
+   "ncert": [
+    "p11-12",
+    "s9-01"
+   ],
+   "foundation": [
+    "Class 6: States of matter (particles)"
+   ],
+   "prerequisites": [
+    "p-thermo"
+   ],
+   "examsideSlugs": [
+    "kinetic-theory-of-gases"
+   ]
+  },
+  {
+   "id": "p-oscillations-waves",
+   "subject": "Physics",
+   "name": "Oscillations and waves",
+   "ncert": [
+    "p11-13",
+    "p11-14",
+    "s9-11"
+   ],
+   "foundation": [
+    "Class 8: Sound"
+   ],
+   "prerequisites": [
+    "p-laws",
+    "m-trig"
+   ],
+   "examsideSlugs": [
+    "simple-harmonic-motion",
+    "waves"
+   ]
+  },
+  {
+   "id": "p-electrostatics",
+   "subject": "Physics",
+   "name": "Electrostatics",
+   "ncert": [
+    "p12-01",
+    "p12-02"
+   ],
+   "foundation": [
+    "Class 8: Some natural phenomena (static charge)"
+   ],
+   "prerequisites": [
+    "p-laws",
+    "m-vectors",
+    "m-integrals"
+   ],
+   "examsideSlugs": [
+    "electrostatics",
+    "capacitor"
+   ]
+  },
+  {
+   "id": "p-current",
+   "subject": "Physics",
+   "name": "Current electricity",
+   "ncert": [
+    "p12-03",
+    "s10-11"
+   ],
+   "foundation": [
+    "Class 7: Electric current and its effects",
+    "Class 6: Electricity and circuits"
+   ],
+   "prerequisites": [
+    "p-electrostatics"
+   ],
+   "examsideSlugs": [
+    "current-electricity"
+   ]
+  },
+  {
+   "id": "p-magnetism",
+   "subject": "Physics",
+   "name": "Magnetic effects of current and magnetism",
+   "ncert": [
+    "p12-04",
+    "p12-05",
+    "s10-12"
+   ],
+   "foundation": [
+    "Class 6: Fun with magnets"
+   ],
+   "prerequisites": [
+    "p-current",
+    "m-vectors"
+   ],
+   "examsideSlugs": [
+    "magnetics",
+    "magnetic-properties-of-matter"
+   ]
+  },
+  {
+   "id": "p-emi-ac",
+   "subject": "Physics",
+   "name": "Electromagnetic induction and alternating currents",
+   "ncert": [
+    "p12-06",
+    "p12-07"
+   ],
+   "foundation": [],
+   "prerequisites": [
+    "p-magnetism",
+    "m-diffeq"
+   ],
+   "examsideSlugs": [
+    "electromagnetic-induction",
+    "alternating-current"
+   ]
+  },
+  {
+   "id": "p-em-waves",
+   "subject": "Physics",
+   "name": "Electromagnetic waves",
+   "ncert": [
+    "p12-08"
+   ],
+   "foundation": [],
+   "prerequisites": [
+    "p-emi-ac",
+    "p-oscillations-waves"
+   ],
+   "examsideSlugs": [
+    "electromagnetic-waves"
+   ]
+  },
+  {
+   "id": "p-optics",
+   "subject": "Physics",
+   "name": "Optics",
+   "ncert": [
+    "p12-09",
+    "p12-10",
+    "s10-09",
+    "s10-10"
+   ],
+   "foundation": [
+    "Class 8: Light",
+    "Class 6: Light, shadows and reflections"
+   ],
+   "prerequisites": [
+    "p-oscillations-waves",
+    "m-trig"
+   ],
+   "examsideSlugs": [
+    "geometrical-optics",
+    "wave-optics"
+   ]
+  },
+  {
+   "id": "p-dual",
+   "subject": "Physics",
+   "name": "Dual nature of matter and radiation",
+   "ncert": [
+    "p12-11"
+   ],
+   "foundation": [],
+   "prerequisites": [
+    "p-optics",
+    "p-wep"
+   ],
+   "examsideSlugs": [
+    "dual-nature-of-radiation"
+   ]
+  },
+  {
+   "id": "p-atoms-nuclei",
+   "subject": "Physics",
+   "name": "Atoms and nuclei",
+   "ncert": [
+    "p12-12",
+    "p12-13",
+    "s9-04"
+   ],
+   "foundation": [],
+   "prerequisites": [
+    "p-dual",
+    "p-electrostatics"
+   ],
+   "examsideSlugs": [
+    "atoms-and-nuclei"
+   ]
+  },
+  {
+   "id": "p-semiconductors",
+   "subject": "Physics",
+   "name": "Electronic devices",
+   "ncert": [
+    "p12-14"
+   ],
+   "foundation": [],
+   "prerequisites": [
+    "p-current"
+   ],
+   "examsideSlugs": [
+    "electronic-devices",
+    "communication-systems"
+   ]
+  },
+  {
+   "id": "p-experimental",
+   "subject": "Physics",
+   "name": "Experimental skills",
+   "ncert": [
+    "p11-01"
+   ],
+   "foundation": [
+    "Class 6: Measurement of length and motion"
+   ],
+   "prerequisites": [
+    "p-units"
+   ],
+   "examsideSlugs": []
+  },
+  {
+   "id": "c-basic",
+   "subject": "Chemistry",
+   "name": "Some basic concepts in chemistry",
+   "ncert": [
+    "c11-01",
+    "s9-03"
+   ],
+   "foundation": [
+    "Class 6: Separation of substances",
+    "Class 7: Physical and chemical changes"
+   ],
+   "prerequisites": [
+    "m-srf"
+   ],
+   "examsideSlugs": [
+    "some-basic-concepts-of-chemistry",
+    "gaseous-state"
+   ],
+   "notes": "Gaseous state (states of matter) was removed from JEE Main in 2024; older questions on it are filed here."
+  },
+  {
+   "id": "c-atomic",
+   "subject": "Chemistry",
+   "name": "Atomic structure",
+   "ncert": [
+    "c11-02",
+    "s9-04"
+   ],
+   "foundation": [
+    "Class 6: States of matter (particles)"
+   ],
+   "prerequisites": [
+    "c-basic",
+    "p-dual"
+   ],
+   "examsideSlugs": [
+    "structure-of-atom"
+   ]
+  },
+  {
+   "id": "c-bonding",
+   "subject": "Chemistry",
+   "name": "Chemical bonding and molecular structure",
+   "ncert": [
+    "c11-04"
+   ],
+   "foundation": [],
+   "prerequisites": [
+    "c-atomic",
+    "c-periodicity"
+   ],
+   "examsideSlugs": [
+    "chemical-bonding-and-molecular-structure"
+   ]
+  },
+  {
+   "id": "c-thermo",
+   "subject": "Chemistry",
+   "name": "Chemical thermodynamics",
+   "ncert": [
+    "c11-05"
+   ],
+   "foundation": [
+    "Class 8: Combustion and flame"
+   ],
+   "prerequisites": [
+    "c-basic",
+    "p-thermo"
+   ],
+   "examsideSlugs": [
+    "thermodynamics"
+   ]
+  },
+  {
+   "id": "c-solutions",
+   "subject": "Chemistry",
+   "name": "Solutions",
+   "ncert": [
+    "c12-01",
+    "s9-02"
+   ],
+   "foundation": [
+    "Class 6: Separation of substances"
+   ],
+   "prerequisites": [
+    "c-basic"
+   ],
+   "examsideSlugs": [
+    "solutions",
+    "solid-state",
+    "surface-chemistry"
+   ],
+   "notes": "Solid state and surface chemistry were removed from JEE Main in 2024; older questions are filed here."
+  },
+  {
+   "id": "c-equilibrium",
+   "subject": "Chemistry",
+   "name": "Equilibrium",
+   "ncert": [
+    "c11-06",
+    "s10-02"
+   ],
+   "foundation": [
+    "Class 7: Acids, bases and salts"
+   ],
+   "prerequisites": [
+    "c-thermo"
+   ],
+   "examsideSlugs": [
+    "chemical-equilibrium",
+    "ionic-equilibrium"
+   ]
+  },
+  {
+   "id": "c-redox-electro",
+   "subject": "Chemistry",
+   "name": "Redox reactions and electrochemistry",
+   "ncert": [
+    "c11-07",
+    "c12-02",
+    "s10-01"
+   ],
+   "foundation": [
+    "Class 8: Chemical effects of electric current"
+   ],
+   "prerequisites": [
+    "c-basic",
+    "c-equilibrium"
+   ],
+   "examsideSlugs": [
+    "redox-reactions",
+    "electrochemistry"
+   ]
+  },
+  {
+   "id": "c-kinetics",
+   "subject": "Chemistry",
+   "name": "Chemical kinetics",
+   "ncert": [
+    "c12-03"
+   ],
+   "foundation": [],
+   "prerequisites": [
+    "c-basic",
+    "m-diffeq"
+   ],
+   "examsideSlugs": [
+    "chemical-kinetics-and-nuclear-chemistry"
+   ]
+  },
+  {
+   "id": "c-periodicity",
+   "subject": "Chemistry",
+   "name": "Classification of elements and periodicity in properties",
+   "ncert": [
+    "c11-03"
+   ],
+   "foundation": [
+    "Class 8: Metals and non-metals"
+   ],
+   "prerequisites": [
+    "c-atomic"
+   ],
+   "examsideSlugs": [
+    "periodic-table-and-periodicity"
+   ]
+  },
+  {
+   "id": "c-pblock",
+   "subject": "Chemistry",
+   "name": "p-Block elements",
+   "ncert": [
+    "c11-03"
+   ],
+   "foundation": [
+    "Class 8: Metals and non-metals"
+   ],
+   "prerequisites": [
+    "c-periodicity",
+    "c-bonding"
+   ],
+   "examsideSlugs": [
+    "p-block-elements",
+    "s-block-elements",
+    "hydrogen",
+    "environmental-chemistry"
+   ],
+   "notes": "p-block was cut from the rationalised NCERT Class 11-12 books but is still in the JEE syllabus: the app must teach it without an NCERT chapter. s-block, hydrogen and environmental chemistry (removed from JEE Main in 2024) are filed here."
+  },
+  {
+   "id": "c-dfblock",
+   "subject": "Chemistry",
+   "name": "d- and f-Block elements",
+   "ncert": [
+    "c12-04",
+    "s10-03"
+   ],
+   "foundation": [
+    "Class 8: Metals and non-metals"
+   ],
+   "prerequisites": [
+    "c-periodicity"
+   ],
+   "examsideSlugs": [
+    "d-and-f-block-elements",
+    "isolation-of-elements"
+   ],
+   "notes": "Metallurgy (isolation of elements, removed from JEE Main in 2024) is filed here."
+  },
+  {
+   "id": "c-coordination",
+   "subject": "Chemistry",
+   "name": "Co-ordination compounds",
+   "ncert": [
+    "c12-05"
+   ],
+   "foundation": [],
+   "prerequisites": [
+    "c-dfblock",
+    "c-bonding"
+   ],
+   "examsideSlugs": [
+    "coordination-compounds"
+   ]
+  },
+  {
+   "id": "c-purification",
+   "subject": "Chemistry",
+   "name": "Purification and characterisation of organic compounds",
+   "ncert": [
+    "c11-08"
+   ],
+   "foundation": [
+    "Class 6: Separation of substances"
+   ],
+   "prerequisites": [
+    "c-basic"
+   ],
+   "examsideSlugs": [
+    "practical-organic-chemistry"
+   ]
+  },
+  {
+   "id": "c-goc",
+   "subject": "Chemistry",
+   "name": "Some basic principles of organic chemistry",
+   "ncert": [
+    "c11-08",
+    "s10-04"
+   ],
+   "foundation": [
+    "Class 8: Coal and petroleum"
+   ],
+   "prerequisites": [
+    "c-bonding"
+   ],
+   "examsideSlugs": [
+    "basics-of-organic-chemistry"
+   ]
+  },
+  {
+   "id": "c-hydrocarbons",
+   "subject": "Chemistry",
+   "name": "Hydrocarbons",
+   "ncert": [
+    "c11-09",
+    "s10-04"
+   ],
+   "foundation": [
+    "Class 8: Coal and petroleum"
+   ],
+   "prerequisites": [
+    "c-goc"
+   ],
+   "examsideSlugs": [
+    "hydrocarbons"
+   ]
+  },
+  {
+   "id": "c-halogens",
+   "subject": "Chemistry",
+   "name": "Organic compounds containing halogens",
+   "ncert": [
+    "c12-06"
+   ],
+   "foundation": [],
+   "prerequisites": [
+    "c-hydrocarbons"
+   ],
+   "examsideSlugs": [
+    "haloalkanes-and-haloarenes"
+   ]
+  },
+  {
+   "id": "c-oxygen",
+   "subject": "Chemistry",
+   "name": "Organic compounds containing oxygen",
+   "ncert": [
+    "c12-07",
+    "c12-08"
+   ],
+   "foundation": [],
+   "prerequisites": [
+    "c-hydrocarbons",
+    "c-equilibrium"
+   ],
+   "examsideSlugs": [
+    "alcohols-phenols-and-ethers",
+    "aldehydes-ketones-and-carboxylic-acids"
+   ]
+  },
+  {
+   "id": "c-nitrogen",
+   "subject": "Chemistry",
+   "name": "Organic compounds containing nitrogen",
+   "ncert": [
+    "c12-09"
+   ],
+   "foundation": [],
+   "prerequisites": [
+    "c-oxygen"
+   ],
+   "examsideSlugs": [
+    "compounds-containing-nitrogen"
+   ]
+  },
+  {
+   "id": "c-biomolecules",
+   "subject": "Chemistry",
+   "name": "Biomolecules",
+   "ncert": [
+    "c12-10"
+   ],
+   "foundation": [
+    "Class 7: Nutrition (food components)"
+   ],
+   "prerequisites": [
+    "c-oxygen",
+    "c-nitrogen"
+   ],
+   "examsideSlugs": [
+    "biomolecules",
+    "polymers",
+    "chemistry-in-everyday-life"
+   ]
+  },
+  {
+   "id": "c-practical",
+   "subject": "Chemistry",
+   "name": "Principles related to practical chemistry",
+   "ncert": [
+    "c11-08"
+   ],
+   "foundation": [
+    "Class 6: Separation of substances"
+   ],
+   "prerequisites": [
+    "c-purification",
+    "c-equilibrium"
+   ],
+   "examsideSlugs": [
+    "salt-analysis"
+   ]
+  }
+ ]
+}

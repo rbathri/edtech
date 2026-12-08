@@ -1,0 +1,247 @@
+# Source: https://questions.examside.com/past-years/jee/jee-main/mathematics/definite-integration (read 2026-12-08). Facts only; summaries are ours.
+# gap: before 2006-12-31 (older questions, plus all numerical questions; source page cut off at 120,000 characters)
+2026-04-08	evening	mcq	Integral with square root
+2026-04-08	evening	mcq	Continuity of piecewise function
+2026-04-06	evening	mcq	Singular matrix max-min
+2026-04-06	evening	mcq	Integral over negative one to one
+2026-04-06	morning	mcq	Trigonometric definite integral
+2026-04-05	evening	mcq	A.P. and minimum value
+2026-04-05	morning	mcq	Improper integral with logarithm
+2026-04-05	morning	mcq	Trigonometric integral pi/6
+2026-04-04	evening	mcq	Complex roots of equation
+2026-04-04	evening	mcq	Inverse cotangent integral
+2026-04-04	morning	mcq	Polynomial degree functional equation
+2026-04-04	morning	mcq	Greatest integer integral
+2026-04-02	evening	mcq	Sine and cosine fourth powers
+2026-04-02	morning	mcq	Greatest integer function value
+2026-01-28	evening	mcq	Greatest integer function
+2026-01-28	morning	mcq	Polynomial functional equation
+2026-01-23	morning	mcq	Trigonometric integral pi/24
+2026-01-22	morning	mcq	Greatest integer over trig
+2026-01-22	morning	mcq	Differentiable function condition
+2026-01-21	morning	mcq	Trigonometric integral symmetric bounds
+2025-04-08	evening	mcq	Integral from one to 3/2
+2025-04-08	evening	mcq	Positive function integral
+2025-04-07	morning	mcq	Integral 0 to pi
+2025-04-04	evening	mcq	Function composition integral
+2025-04-04	morning	mcq	Integral over negative one to one
+2025-04-03	evening	mcq	Integral 0 to pi
+2025-04-03	morning	mcq	Domain of function
+2025-04-02	evening	mcq	Differentiable function condition
+2025-04-02	evening	mcq	Curve line intersection
+2025-04-02	evening	mcq	Integral 0 to one
+2025-01-29	evening	mcq	Range of function
+2025-01-29	morning	mcq	Integral 0 to pi/4
+2025-01-28	evening	mcq	Twice differentiable function
+2025-01-28	evening	mcq	Continuous function positive axis
+2025-01-28	morning	mcq	Trigonometric integral symmetric bounds
+2025-01-24	morning	mcq	Beta-type integral
+2025-01-23	evening	mcq	Integral 0 to pi/2
+2025-01-23	morning	mcq	Exponential integral
+2025-01-22	morning	mcq	Tangent function sums
+2024-04-09	evening	mcq	Integral with cosine
+2024-04-09	evening	mcq	Limit at pi/2
+2024-04-09	evening	mcq	Logarithm integral
+2024-04-08	evening	mcq	Roots of equation
+2024-04-08	morning	mcq	Integral with parameter k
+2024-04-06	morning	mcq	Trigonometric integral pi/4
+2024-04-05	evening	mcq	Beta function
+2024-04-05	morning	mcq	Trigonometric integral pi/4
+2024-04-05	morning	mcq	Integral over negative pi to pi
+2024-04-04	evening	mcq	Function defined by integral
+2024-04-04	evening	mcq	Cosine integral negative one
+2024-04-04	morning	mcq	Piecewise defined function
+2024-02-01	evening	mcq	Integral 0 to pi/3
+2024-02-01	evening	mcq	Integral 0 to one
+2024-02-01	morning	mcq	Integral 0 to pi/4
+2024-01-31	evening	mcq	Two functions comparison
+2024-01-30	evening	mcq	Function defined piecewise
+2024-01-30	evening	mcq	Thrice differentiable function
+2024-01-30	evening	mcq	Differentiable real constants
+2024-01-30	evening	mcq	Function value integral
+2024-01-30	morning	mcq	Limit of sum
+2024-01-30	morning	mcq	Differentiable function condition
+2024-01-29	morning	mcq	Limit at pi/2
+2024-01-29	morning	mcq	Integral from negative pi/2
+2024-01-27	evening	mcq	Integral 0 to a
+2024-01-27	morning	mcq	Integral 0 to one
+2024-01-27	morning	mcq	Orthocentre of triangle
+2023-04-15	morning	mcq	Integral 0 to one
+2023-04-13	evening	mcq	Exponential trig integral
+2023-04-13	morning	mcq	Limit statements
+2023-04-13	morning	mcq	Integral 0 to infinity
+2023-04-11	evening	mcq	Continuous function integral
+2023-04-11	evening	mcq	Greatest integer function
+2023-04-11	morning	mcq	Logarithm integral
+2023-04-10	evening	mcq	Continuous function integral
+2023-04-06	evening	mcq	Functional equation with pi
+2023-04-06	morning	mcq	Function derivative limit
+2023-02-01	evening	mcq	Integral pi/4 bounds
+2023-02-01	morning	mcq	Limit of sum
+2023-01-31	evening	mcq	Integral 0 to alpha
+2023-01-31	evening	mcq	Phi function integral
+2023-01-31	morning	mcq	Alpha beta integral
+2023-01-31	morning	mcq	Trigonometric integral pi/3
+2023-01-30	evening	mcq	Limit of sum
+2023-01-30	morning	mcq	Greatest integer function
+2023-01-29	evening	mcq	Integral 1 to 2
+2023-01-29	evening	mcq	Tangent integral
+2023-01-29	morning	mcq	Function satisfying equation
+2023-01-29	morning	mcq	Greatest integer function
+2023-01-25	evening	mcq	Integral 1 to 2
+2023-01-25	morning	mcq	Minimum value of function
+2023-01-24	evening	mcq	Integral with radicals
+2022-07-30	evening	mcq	Derivative of x^tan x
+2022-07-30	evening	mcq	Sum of constants
+2022-07-30	evening	mcq	Limit of sum
+2022-07-29	evening	mcq	Greatest integer function
+2022-07-29	morning	mcq	Integral 0 to pi/2
+2022-07-29	morning	mcq	Function with log
+2022-07-28	evening	mcq	Integral with parameter
+2022-07-28	morning	mcq	Minimum of function
+2022-07-27	evening	mcq	Function f behavior
+2022-07-27	evening	mcq	Greatest integer function
+2022-07-27	morning	mcq	Function limit
+2022-07-27	morning	mcq	Definite integral
+2022-07-27	morning	mcq	Continuity at point
+2022-07-26	evening	mcq	Trigonometric integral
+2022-07-26	morning	mcq	Limit of sum
+2022-07-25	evening	mcq	Limit of sum
+2022-07-25	evening	mcq	Greatest integer function
+2022-07-25	morning	mcq	Piecewise function integral
+2022-06-30	morning	mcq	Limit of sum
+2022-06-29	evening	mcq	Continuous function curve
+2022-06-29	evening	mcq	Definite integral
+2022-06-29	morning	mcq	Function with greatest integer
+2022-06-29	morning	mcq	Definite integral
+2022-06-28	evening	mcq	Differentiable function
+2022-06-28	evening	mcq	Functional equation integral
+2022-06-28	morning	mcq	Greatest integer integral
+2022-06-27	evening	mcq	Local extrema count
+2022-06-27	evening	mcq	Differentiable function
+2022-06-27	evening	mcq	Greatest integer integral
+2022-06-27	morning	mcq	Definite integral
+2022-06-25	evening	mcq	Sequence of integrals
+2022-06-25	morning	mcq	Trigonometric integral
+2022-06-24	evening	mcq	Integral pi to 2pi
+2022-06-24	evening	mcq	Limit of sum
+2021-09-01	evening	mcq	Continuous function identity
+2021-09-01	evening	mcq	Matrix of integrals
+2021-09-01	evening	mcq	Functional equation
+2021-08-31	evening	mcq	Greatest integer function
+2021-08-31	morning	mcq	Non-negative function
+2021-08-27	evening	mcq	Integral with square root
+2021-08-27	morning	mcq	Product limit
+2021-08-27	morning	mcq	Logarithm integral
+2021-08-26	evening	mcq	Greatest integer integral
+2021-08-26	evening	mcq	Trigonometric integral pi/2
+2021-08-26	morning	mcq	Definite integral
+2021-08-26	morning	mcq	Limit of sum
+2021-07-27	evening	mcq	Twice differentiable function
+2021-07-27	morning	mcq	Limit of sum
+2021-07-27	morning	mcq	Definite integral
+2021-07-25	evening	mcq	Matrix of integrals
+2021-07-25	evening	mcq	Logarithm integral
+2021-07-25	morning	mcq	Trigonometric integral pi/24
+2021-07-25	morning	mcq	Greatest integer function
+2021-07-22	evening	mcq	Integral 0 to 100pi
+2021-07-20	evening	mcq	Greatest integer function
+2021-07-20	evening	mcq	Complex number real part
+2021-07-20	evening	mcq	Function f value
+2021-07-20	evening	mcq	Function g integral
+2021-07-20	morning	mcq	Positive real constant a
+2021-07-20	morning	mcq	Logarithm integral
+2021-03-18	evening	mcq	Function g interval
+2021-03-17	evening	mcq	Differentiable function F
+2021-03-17	evening	mcq	Sine integral
+2021-03-17	morning	mcq	Function g statements
+2021-03-16	evening	mcq	Exponential integral
+2021-03-16	evening	mcq	Quadratic polynomial remainder
+2021-02-26	evening	mcq	Differentiable function f
+2021-02-26	evening	mcq	Logarithm function integral
+2021-02-26	morning	mcq	Cosine integral
+2021-02-26	morning	mcq	Sum of integrals
+2021-02-25	evening	mcq	In integral sequence
+2021-02-25	evening	mcq	Limit of sum
+2021-02-25	morning	mcq	Greatest integer integral
+2021-02-24	evening	mcq	Integral 1 to 3
+2021-02-24	evening	mcq	Differentiable function f
+2021-02-24	evening	mcq	Twice differentiable function
+2021-02-24	morning	mcq	Limit with integral
+2020-09-06	evening	mcq	Integral 1 to 2
+2020-09-06	morning	mcq	Limit with integral
+2020-09-06	morning	mcq	I1 I2 integral relation
+2020-09-05	morning	mcq	Definite integral value
+2020-09-04	evening	mcq	Trig integral evaluation
+2020-09-04	morning	mcq	Composite function integral
+2020-09-03	evening	mcq	Find k integral
+2020-09-03	morning	mcq	Symmetric integral evaluation
+2020-01-09	evening	mcq	Continuity of integral function
+2020-01-09	morning	mcq	Integral of x sin8x
+2020-01-09	morning	mcq	Quadratic coefficient integral
+2020-01-08	evening	mcq	Rational root integral
+2020-01-08	evening	mcq	Limit with integral
+2020-01-07	evening	mcq	Find alpha integral
+2020-01-07	evening	mcq	Trig equation roots
+2019-04-12	evening	mcq	Alpha bounds integral
+2019-04-12	morning	mcq	Cotangent integral constants
+2019-04-12	morning	mcq	Differentiable function limit
+2019-04-10	evening	mcq	Secant squared integral
+2019-04-10	morning	mcq	Floor function integral
+2019-04-10	morning	mcq	Limit as n infinity
+2019-04-09	evening	mcq	Differentiable function value
+2019-04-09	evening	mcq	Inverse cotangent integral
+2019-04-09	morning	mcq	Sine ratio integral
+2019-04-08	evening	mcq	Even function integral
+2019-04-08	morning	mcq	Log function integral
+2019-01-12	evening	mcq	Log integral 1 to e
+2019-01-12	evening	mcq	Limit as x infinity
+2019-01-12	morning	mcq	Symmetric function integral
+2019-01-11	evening	mcq	Trig definite integral
+2019-01-11	morning	mcq	Floor function integral
+2019-01-10	evening	mcq	Greatest integer integral
+2019-01-10	evening	mcq	Integral equation derivative
+2019-01-10	morning	mcq	Minimize integral parameters
+2019-01-09	evening	mcq	Differentiable functional equation
+2019-01-09	evening	mcq	Find k tan integral
+2019-01-09	morning	mcq	Cosine cube integral
+2018-04-16	morning	mcq	Integral function derivative
+2018	offline	mcq	Sine 2018 integral
+2018-04-15	evening	mcq	Definite integral value
+2018-04-15	evening	mcq	Exponential integral pair
+2018-04-15	morning	mcq	Definite integral evaluation
+2017-04-09	morning	mcq	Find k integral
+2017-04-09	morning	mcq	Limit find a
+2017-04-08	morning	mcq	Trig integral evaluation
+2017	offline	mcq	Integral over pi interval
+2016-04-10	morning	mcq	Floor integral 4 to 10
+2016-04-10	morning	mcq	Integral equation y(x)
+2016-04-09	morning	mcq	Inverse tangent integral
+2016	offline	mcq	Limit as n infinity
+2015-04-11	morning	mcq	Symmetric function integral
+2015-04-11	morning	mcq	Continuous function integral
+2015-04-10	morning	mcq	Log integral f(x)
+2015	offline	mcq	Log ratio integral
+2014-04-19	morning	mcq	Integral with parameter a
+2014-04-12	morning	mcq	Floor function integral
+2014-04-12	morning	mcq	Integral equation f(x)
+2014-04-11	morning	mcq	Recursive integral sequence
+2014-04-09	morning	mcq	Trig integral evaluation
+2014	offline	mcq	Integral square root trig
+2013-04-25	morning	mcq	Integral with parameter x
+2013-04-25	morning	mcq	Area under continuous function
+2013-04-23	morning	mcq	Sine integral evaluation
+2013-04-22	morning	mcq	Square root tangent integral
+2013-04-09	morning	mcq	Variable limit integral
+2013	offline	mcq	Integral assertion reasoning
+2012-05-26	online	mcq	Floor function integral
+2012-05-19	online	mcq	Greatest integer integral
+2012-05-12	online	mcq	Exponential tan integral
+2012-05-07	online	mcq	Integral equation for f
+2011	offline	mcq	Log over quadratic integral
+2010	offline	mcq	Functional equation p(x)
+2009	offline	mcq	Floor cotangent integral
+2008	offline	mcq	Compare two integrals
+2007	offline	mcq	Functional integral f(1/2)
+2007	offline	mcq	Solve integral equation
+2006	offline	mcq	Integral sqrt ratio
