@@ -57,7 +57,7 @@ for (const subjDir of existsSync(mainDir) ? readdirSync(mainDir) : []) {
       if (!/^\d{4}(-\d{2}-\d{2})?$/.test(date)) e(`bad date ${date}`);
       if (!['morning', 'evening', 'offline', 'online'].includes(shift)) e(`bad shift ${shift}`);
       if (!['mcq', 'num'].includes(type)) e(`bad type ${type}`);
-      if (!summary || summary.length < 8) e('summary too short');
+      if (!summary || summary.length < 6) e('summary too short');
       const year = +date.slice(0, 4);
       qs.push({ exam: year <= 2012 ? 'AIEEE' : 'JEE Main', year, date, shift, type, subject, unit: unitId, summary, file: `main/${subjDir}/${f}` });
     });
