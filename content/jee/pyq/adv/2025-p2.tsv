@@ -1,0 +1,49 @@
+# Source: official JEE Advanced 2025 Paper 2, https://jeeadv.ac.in/past_qps/2025_2_English.pdf (read 2026-12-08). Facts only; topics are ours.
+Mathematics	1	single	m-limits	Limit with parameter-dependent expression
+Mathematics	2	single	m-integrals	Area of bounded region
+Mathematics	3	single	m-trig	Count inverse trig solutions
+Mathematics	4	single	m-coord	Locus and tangent to conic
+Mathematics	5	multi	m-matrices	Matrix equation determinant conditions
+Mathematics	6	multi	m-coord	Parabola chord midpoints and area
+Mathematics	7	multi	m-coord	Ellipse circle chord geometry
+Mathematics	8	multi	m-limits	Local extrema of piecewise function
+Mathematics	9	num	m-diffeq	First-order differential equation solution
+Mathematics	10	num	m-binomial	Largest binomial coefficient
+Mathematics	11	num	m-stats-prob	Conditional probability defective bulbs
+Mathematics	12	num	m-vectors	Coplanarity of transformed vectors
+Mathematics	13	num	m-complex-quad	Argument of complex sum
+Mathematics	14	num	m-limits	Derivative of composite inverse function
+Mathematics	15	num	m-trig	Sum of trigonometric reciprocals
+Mathematics	16	num	m-integrals	Definite integral with inverse tangent
+Physics	1	single	p-units	Dimensions of derived quantity
+Physics	2	single	p-electrostatics	Flux through imaginary plane
+Physics	3	single	p-oscillations-waves	Frequency ratio of rod oscillations
+Physics	4	single	p-gravitation	Relative rate of orbit change
+Physics	5	multi	p-electrostatics	Grounded sphere and point charge
+Physics	6	multi	p-optics	Mirror slab image distance
+Physics	7	multi	p-electrostatics	Field and potential between sheets
+Physics	8	multi	p-thermo	Carnot engine and heat pump
+Physics	9	num	p-magnetism	Magnetic moment to angular momentum ratio
+Physics	10	num	p-atoms-nuclei	Photon energy positronium formation
+Physics	11	num	p-thermo	Heat absorbed in cyclic process
+Physics	12	num	p-gravitation	Satellite period as observed
+Physics	13	num	p-thermo	Piston equilibrium pressure constant
+Physics	14	num	p-optics	Young's double slit wedge shift
+Physics	15	num	p-laws	Projectile distance under viscous drag
+Physics	16	num	p-oscillations-waves	Beat frequency from pendulums
+Chemistry	1	single	c-coordination	Nitroprusside ligand conversion
+Chemistry	2	single	c-pblock	Hydrolysis products of interhalogens
+Chemistry	3	single	c-goc	Unsaturated carbon count products
+Chemistry	4	single	c-oxygen	Reaction giving dicarboxylic acid
+Chemistry	5	multi	c-bonding	Intermolecular forces statements
+Chemistry	6	multi	c-pblock	Compounds containing P-H bonds
+Chemistry	7	multi	c-nitrogen	Amine reaction sequence statements
+Chemistry	8	multi	c-goc	Organic reaction sequence statements
+Chemistry	9	num	c-solutions	Density of ccp metal
+Chemistry	10	num	c-equilibrium	Solubility of barium iodate
+Chemistry	11	num	c-solutions	Freundlich adsorption concentration
+Chemistry	12	num	c-kinetics	Pseudo first order relative error
+Chemistry	13	num	c-solutions	Osmotic pressure molar mass
+Chemistry	14	num	c-redox-electro	Butane fuel cell potential
+Chemistry	15	num	c-coordination	Sum of spin magnetic moments
+Chemistry	16	int	c-biomolecules	Ribose units in octasaccharide

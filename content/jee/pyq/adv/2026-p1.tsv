@@ -1,0 +1,49 @@
+# Source: official JEE Advanced 2026 Paper 1, https://jeeadv.ac.in/past_qps/2026_1_English.pdf (read 2026-12-08). Facts only; topics are ours.
+Mathematics	1	single	m-limits	Monotonicity and extrema of function
+Mathematics	2	single	m-coord	Parabola circle ellipse circumradius
+Mathematics	3	single	m-matrices	Row operations on identity
+Mathematics	4	single	m-trig	Inverse trigonometric principal values
+Mathematics	5	multi	m-stats-prob	Conditional probability two boxes
+Mathematics	6	multi	m-3d	Plane through line perpendicular
+Mathematics	7	multi	m-limits	Continuity and differentiability of product
+Mathematics	8	multi	m-matrices	Matrix powers and sums
+Mathematics	9	int	m-pnc	Equivalence relations counting
+Mathematics	10	int	m-limits	Discontinuity and nondifferentiability count
+Mathematics	11	int	m-pnc	Distributing identical pens
+Mathematics	12	num	m-trig	Cosine product numerical value
+Mathematics	13	match	m-complex-quad	Quadratic roots from complex roots
+Mathematics	14	match	m-trig	Counting trigonometric equation solutions
+Mathematics	15	match	m-vectors	Orthogonal matrix and vector products
+Mathematics	16	match	m-coord	Circles tangents conics passing points
+Physics	1	single	p-rotation	Rolling discs contact time
+Physics	2	single	p-emi-ac	LC resonant frequency with coils
+Physics	3	single	p-rotation	Cylinder losing contact at corner
+Physics	4	single	p-optics	Lens power versus liquid index
+Physics	5	multi	p-atoms-nuclei	Hydrogen atom Lyman transition quantities
+Physics	6	multi	p-kinematics	Projectile through fixed point
+Physics	7	multi	p-thermo	Efficiency of gas cycle
+Physics	8	multi	p-em-waves	Electromagnetic wave propagation properties
+Physics	9	num	p-oscillations-waves	Small oscillations time period constant
+Physics	10	num	p-thermo	Carnot engines net efficiency
+Physics	11	num	p-thermo	Conducting partition temperature difference time
+Physics	12	num	p-magnetism	Magnetic field of rotating charged cone
+Physics	13	match	p-oscillations-waves	Tube lengths sound maxima
+Physics	14	match	p-optics	Optical effects physical phenomena
+Physics	15	match	p-emi-ac	Induced current in rotating loops
+Physics	16	match	p-rotation	Moment of inertia of rod structures
+Chemistry	1	single	c-thermo	Work in two-step compression
+Chemistry	2	single	c-kinetics	Reversible first-order reaction graphs
+Chemistry	3	single	c-bonding	Dipole moment ordering of species
+Chemistry	4	single	c-oxygen	LiBH4 reduction stereochemical products
+Chemistry	5	multi	c-atomic	Orbital energies hydrogen and lithium
+Chemistry	6	multi	c-pblock	Statements about compounds X Y Z
+Chemistry	7	multi	c-pblock	PtF6 reaction with oxygen
+Chemistry	8	multi	c-hydrocarbons	Reaction sequence product statements
+Chemistry	9	num	c-basic	Mixed gas cylinders pressure ratio
+Chemistry	10	int	c-coordination	Square planar complex isomer count
+Chemistry	11	int	c-oxygen	Carbonyl groups in products
+Chemistry	12	int	c-hydrocarbons	Collinear carbons in alkyne product
+Chemistry	13	match	c-thermo	Processes with enthalpy entropy signs
+Chemistry	14	match	c-bonding	Molecular shapes and species counts
+Chemistry	15	match	c-hydrocarbons	Ozonolysis cyclization products
+Chemistry	16	match	c-goc	Major organic reaction products

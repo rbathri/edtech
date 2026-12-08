@@ -1,0 +1,49 @@
+# Source: official JEE Advanced 2025 Paper 1, https://jeeadv.ac.in/past_qps/2025_1_English.pdf (read 2026-12-08). Facts only; topics are ours.
+Mathematics	1	single	m-srf	Polynomial coefficients from functional equation
+Mathematics	2	single	m-stats-prob	Conditional probability with three students
+Mathematics	3	single	m-limits	Differentiability and monotonicity of piecewise function
+Mathematics	4	single	m-matrices	Counting orthogonal commuting integer matrices
+Mathematics	5	multi	m-3d	Line of intersection and plane geometry
+Mathematics	6	multi	m-srf	Injectivity and surjectivity of composed maps
+Mathematics	7	multi	m-complex-quad	Locus of complex modulus ratio
+Mathematics	8	int	m-pnc	Counting reflexive symmetric relations
+Mathematics	9	num	m-vectors	Ratio of segment lengths in triangle
+Mathematics	10	int	m-pnc	Counting seven-digit ternary numbers
+Mathematics	11	num	m-limits	Limit with integral and trigonometric terms
+Mathematics	12	num	m-sequences	Exponential functional equation with AP
+Mathematics	13	num	m-diffeq	Limit using first-order linear ODE solutions
+Mathematics	14	match	m-stats-prob	Mean deviation and variance of distribution
+Mathematics	15	match	m-limits	Continuity monotonicity minima matching
+Mathematics	16	match	m-vectors	Cross product relations and magnitudes
+Physics	1	single	p-oscillations-waves	Rolling disk spring oscillation frequency
+Physics	2	single	p-laws	Maximum deflection in elastic collision
+Physics	3	single	p-emi-ac	Induced EMF in rotating loop
+Physics	4	single	p-experimental	Vernier caliper diameter reading
+Physics	5	multi	p-emi-ac	Square loop entering magnetic field
+Physics	6	multi	p-units	Significant figures in volume calculation
+Physics	7	multi	p-oscillations-waves	Wave reflection and transmission across strings
+Physics	8	num	p-laws	Elevator apparent weight variation
+Physics	9	num	p-em-waves	Magnetic field amplitude from photon energy
+Physics	10	num	p-thermo	Radiative heat transfer between black plates
+Physics	11	num	p-optics	Polarization angle in glass sphere
+Physics	12	num	p-experimental	Absolute error in slit width
+Physics	13	num	p-dual	De Broglie wavelength thermal neutron
+Physics	14	match	p-electrostatics	Dipole pair fields at midpoint
+Physics	15	match	p-emi-ac	AC load impedance and current matching
+Physics	16	match	p-atoms-nuclei	Energy dependence on atomic number
+Chemistry	1	single	c-pblock	Ammonium nitrite and nitrate heating products
+Chemistry	2	single	c-coordination	Absorption wavelength ordering of complexes
+Chemistry	3	single	c-redox-electro	Permanganate and iodide reaction product
+Chemistry	4	single	c-goc	Most acidic hydrogen in hydrocarbons
+Chemistry	5	multi	c-bonding	Molecular orbital statements for diatomics
+Chemistry	6	multi	c-dfblock	Diamagnetic ion pair identification
+Chemistry	7	multi	c-halogens	Halide reaction sequence statements
+Chemistry	8	num	c-redox-electro	Current for dichromate reduction electrolysis
+Chemistry	9	num	c-equilibrium	Hydrogen ion concentration in weak acid
+Chemistry	10	num	c-thermo	Van der Waals cubic coefficient ratio
+Chemistry	11	num	c-thermo	Expansion work during water electrolysis
+Chemistry	12	num	c-biomolecules	Nitrogen from nylon monomer Dumas
+Chemistry	13	num	c-goc	Mass of product in reaction sequence
+Chemistry	14	match	c-practical	Group reagents for metal ion precipitation
+Chemistry	15	match	c-goc	Named reactions and reactant matching
+Chemistry	16	match	c-biomolecules	Compound tests and observations matching

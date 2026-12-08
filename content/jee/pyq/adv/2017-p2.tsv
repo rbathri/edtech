@@ -1,0 +1,55 @@
+# Source: official JEE Advanced 2017 Paper 2, https://jeeadv.ac.in/past_qps/2017_2.pdf (read 2026-12-08). Facts only; topics are ours.
+Physics	1	single	p-kinematics	Expanding sphere velocity proportionality
+Physics	2	single	p-rotation	Rolling polygon centre-of-mass height
+Physics	3	single	p-dual	Photoelectron de Broglie wavelength change
+Physics	4	single	p-magnetism	Star-shaped loop centre field
+Physics	5	single	p-kinematics	Vector relation from figure
+Physics	6	single	p-gravitation	Rocket escape from Sun-Earth
+Physics	7	single	p-experimental	Fractional error in well depth
+Physics	8	multi	p-magnetism	Charged particle circular path region
+Physics	9	multi	p-emi-ac	RMS voltmeter across AC terminals
+Physics	10	multi	p-electrostatics	Flux through hemispherical surface
+Physics	11	multi	p-optics	Two-source interference fringes on circle
+Physics	12	multi	p-current	RL circuit steady-state currents
+Physics	13	multi	p-rotation	Slipping bar motion analysis
+Physics	14	multi	p-rotation	Wheel climbing step torque
+Physics	15	para	p-electrostatics	RC circuit energy and heat
+Physics	16	para	p-electrostatics	RC two-stage charging dissipation
+Physics	17	para	p-rotation	Spinning ring kinetic energy
+Physics	18	para	p-rotation	Minimum spin speed for ring
+Chemistry	19	single	c-solutions	Freezing point depression of ethanol
+Chemistry	20	single	c-redox-electro	Gibbs energy of Zn-Cu cell
+Chemistry	21	single	c-thermo	Graphite-diamond equilibrium pressure
+Chemistry	22	single	c-pblock	Reagent combination producing hydrogen
+Chemistry	23	single	c-pblock	Oxidation states of phosphorus compounds
+Chemistry	24	single	c-goc	Major product of organic reaction
+Chemistry	25	single	c-nitrogen	Basicity order of amines
+Chemistry	26	multi	c-solutions	Surface properties statements
+Chemistry	27	multi	c-equilibrium	Temperature effect on equilibrium constant
+Chemistry	28	multi	c-kinetics	Steric factor and frequency factor
+Chemistry	29	multi	c-halogens	Nucleophilic substitution mechanism comparison
+Chemistry	30	multi	c-bonding	Three-centre bonds and Lewis acidity
+Chemistry	31	multi	c-pblock	Amphoteric oxides identification
+Chemistry	32	multi	c-hydrocarbons	Ozonolysis products and tests
+Chemistry	33	para	c-pblock	Gas from KClO3 and phosphorus oxide
+Chemistry	34	para	c-pblock	Phosphorus oxide with nitric acid
+Chemistry	35	para	c-hydrocarbons	Friedel-Crafts acylation sequence product
+Chemistry	36	para	c-hydrocarbons	Reaction types in synthetic sequence
+Mathematics	37	single	m-3d	Plane perpendicular to two planes
+Mathematics	38	single	m-vectors	Triangle centre from dot products
+Mathematics	39	single	m-diffeq	Differential equation solution value
+Mathematics	40	single	m-limits	Twice differentiable derivative bounds
+Mathematics	41	single	m-matrices	Counting matrices with trace condition
+Mathematics	42	single	m-pnc	Counting subsets with odd elements
+Mathematics	43	single	m-stats-prob	Probability of even integer
+Mathematics	44	multi	m-trig	Derivative of inverse trig function
+Mathematics	45	multi	m-trig	Trigonometric relation between tangents
+Mathematics	46	multi	m-diffeq	Differential inequality monotonicity
+Mathematics	47	multi	m-limits	Limit behaviour of piecewise function
+Mathematics	48	multi	m-matrices	Determinant function derivative and extrema
+Mathematics	49	multi	m-integrals	Line dividing region into equal areas
+Mathematics	50	multi	m-integrals	Integral bounds comparison
+Mathematics	51	para	m-vectors	Magnitude of cross product
+Mathematics	52	para	m-vectors	Minimum of cosine sum
+Mathematics	53	para	m-sequences	Recurrence with irrational roots
+Mathematics	54	para	m-sequences	Sequence term value solving

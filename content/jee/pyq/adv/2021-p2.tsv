@@ -1,0 +1,58 @@
+# Source: official JEE Advanced 2021 Paper 2, https://jeeadv.ac.in/past_qps/2021_2_English.pdf (read 2026-12-08). Facts only; topics are ours.
+Physics	1	multi	p-rotation	Beam equilibrium with hinge and rope
+Physics	2	multi	p-oscillations-waves	Resonance in closed pipe
+Physics	3	multi	p-optics	Prism minimum deviation shift
+Physics	4	multi	p-units	Dimensional equivalence of field quantity
+Physics	5	multi	p-atoms-nuclei	Nuclear fission energy and momentum
+Physics	6	multi	p-magnetism	Field from concentric current loops
+Physics	7	num	p-solids-liquids	Cartesian diver pressure change
+Physics	8	num	p-solids-liquids	Cartesian diver density change
+Physics	9	num	p-rotation	Pendulum angular momentum after impulse
+Physics	10	num	p-rotation	Pendulum kinetic energy after liftoff
+Physics	11	num	p-emi-ac	RC series circuit capacitance
+Physics	12	num	p-emi-ac	RC series circuit phase angle
+Physics	13	para	p-emi-ac	Induced current in superconducting loop
+Physics	14	para	p-emi-ac	Work done moving dipole near loop
+Physics	15	para	p-thermo	Adiabatic partition temperature ratio
+Physics	16	para	p-thermo	Heat supplied to gas
+Physics	17	int	p-current	Meter bridge internal resistance
+Physics	18	int	p-gravitation	Binary star orbital period
+Physics	19	int	p-dual	Photoelectric photon energy
+Chemistry	1	multi	c-hydrocarbons	Reaction sequences giving o-xylene
+Chemistry	2	multi	c-nitrogen	Multistep sequence product identification
+Chemistry	3	multi	c-kinetics	Second-order reaction rate statements
+Chemistry	4	multi	c-redox-electro	Metal displacement with electrode potentials
+Chemistry	5	multi	c-coordination	Tetrahedral complex geometry pairs
+Chemistry	6	multi	c-pblock	Phosphorus oxoacid properties
+Chemistry	7	num	c-equilibrium	Weak acid degree of dissociation
+Chemistry	8	num	c-equilibrium	Molar conductivity after dilution
+Chemistry	9	num	c-basic	Tin and nitrobenzene salt stoichiometry
+Chemistry	10	num	c-basic	Tin salt organic product mass
+Chemistry	11	num	c-redox-electro	Permanganate titration of iron
+Chemistry	12	num	c-redox-electro	Iron percentage in sample
+Chemistry	13	para	c-bonding	Bond dissociation energy matching
+Chemistry	14	para	c-thermo	Enthalpy of radical chlorination steps
+Chemistry	15	para	c-practical	Identity of white precipitate
+Chemistry	16	para	c-coordination	Nitrosyl complex in brown ring
+Chemistry	17	int	c-thermo	Entropy ratio in ideal gas processes
+Chemistry	18	int	c-atomic	Photon recoil velocity of helium
+Chemistry	19	int	c-pblock	Average oxidation state of chlorine
+Mathematics	1	multi	m-pnc	Counting elements in product sets
+Mathematics	2	multi	m-trig	Triangle inequality statements
+Mathematics	3	multi	m-integrals	Integral condition and limits
+Mathematics	4	multi	m-diffeq	Solution family of linear ODE
+Mathematics	5	multi	m-vectors	Vector projection and parallelogram area
+Mathematics	6	multi	m-coord	Parabola tangents and focus geometry
+Mathematics	7	num	m-coord	Largest circle radius in region
+Mathematics	8	num	m-coord	Circle intersection abscissa
+Mathematics	9	num	m-limits	Local extrema count of integral function
+Mathematics	10	num	m-limits	Local extrema count of second function
+Mathematics	11	num	m-integrals	Integral of sine squared weighted
+Mathematics	12	num	m-integrals	Integral with absolute value weight
+Mathematics	13	para	m-sequences	Circles inside disk from geometric series
+Mathematics	14	para	m-sequences	Diagonal circles inside disk count
+Mathematics	15	para	m-integrals	Properties of defined integral functions
+Mathematics	16	para	m-limits	Inequalities for auxiliary functions
+Mathematics	17	int	m-stats-prob	Probability of multiples in range
+Mathematics	18	int	m-coord	Maximum distance between midpoints
+Mathematics	19	int	m-integrals	Integral of floor function

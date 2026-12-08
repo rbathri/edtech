@@ -1,0 +1,55 @@
+# Source: official JEE Advanced 2020 Paper 1, https://jeeadv.ac.in/past_qps/2020_1_English.pdf (read 2026-12-08). Facts only; topics are ours.
+Physics	1	single	p-rotation	Rolling ball on tilted plank
+Physics	2	single	p-magnetism	Eddy current disc rotation
+Physics	3	single	p-rotation	Roller and scale motion
+Physics	4	single	p-magnetism	Coil angular momentum impulse
+Physics	5	single	p-optics	Wavefront through glass piece
+Physics	6	single	p-solids-liquids	U-tube liquid height ratio
+Physics	7	single	p-atoms-nuclei	Bohr model linear potential
+Physics	8	multi	p-dual	Blackbody filament radiation statements
+Physics	9	single	p-units	Dimensional analysis alternative system
+Physics	10	multi	p-electrostatics	Charged particle hitting target
+Physics	11	multi	p-current	Semicircular strip transverse voltage
+Physics	12	multi	p-ktg	Diffusion across connecting tube
+Physics	13	num	p-laws	Friction on sliding scale
+Physics	14	num	p-solids-liquids	Surface tension water height
+Physics	15	num	p-oscillations-waves	Spring dipole oscillation frequency
+Physics	16	num	p-thermo	Isothermal adiabatic work ratio
+Physics	17	num	p-oscillations-waves	Moving tuning fork resonance
+Physics	18	num	p-electrostatics	Flux through charged disc
+Chemistry	1	single	c-basic	Gas molecular speed ratios
+Chemistry	2	single	c-pblock	Oxide hydrolysis oxygen liberation
+Chemistry	3	single	c-practical	Qualitative analysis of nitrates
+Chemistry	4	single	c-goc	Identical Newman projection molecules
+Chemistry	5	single	c-goc	IUPAC name structure matching
+Chemistry	6	single	c-biomolecules	Erythrose Fischer projection isomers
+Chemistry	7	single	c-thermo	Work equation applicability
+Chemistry	8	multi	c-goc	Acidity of compounds
+Chemistry	9	single	c-hydrocarbons	Reaction scheme major products
+Chemistry	10	multi	c-coordination	Complex geometry and isomers
+Chemistry	11	multi	c-pblock	Hypochlorite chlorate perchlorate properties
+Chemistry	12	multi	c-solutions	Cubic unit cell structure
+Chemistry	13	num	c-basic	Titration NaOH molarity
+Chemistry	14	num	c-equilibrium	Gibbs energy ratio temperatures
+Chemistry	15	num	c-redox-electro	Fuel cell work temperature change
+Chemistry	16	num	c-pblock	Aluminium sulfuric acid hydrogen volume
+Chemistry	17	int	c-kinetics	Uranium alpha particle count
+Chemistry	18	int	c-hydrocarbons	Degree of unsaturation
+Mathematics	1	single	m-complex-quad	Quadratic roots expression evaluation
+Mathematics	2	single	m-srf	Function one-one onto
+Mathematics	3	single	m-integrals	Area between exponential curves
+Mathematics	4	single	m-coord	Parabola ellipse eccentricity
+Mathematics	5	single	m-stats-prob	Probability of real equal roots
+Mathematics	6	single	m-limits	Maximum perimeter rectangle area
+Mathematics	7	multi	m-limits	Differentiability of product function
+Mathematics	8	multi	m-matrices	Invertible matrix adjugate properties
+Mathematics	9	multi	m-complex-quad	Complex set modulus statements
+Mathematics	10	multi	m-trig	Triangle half-angle relations
+Mathematics	11	multi	m-3d	Lines bisecting acute angle
+Mathematics	12	multi	m-integrals	Integral inequalities comparison
+Mathematics	13	int	m-limits	Log minimum maximum combination
+Mathematics	14	int	m-sequences	AP GP equality count
+Mathematics	15	num	m-trig	Interval where function nonnegative
+Mathematics	16	num	m-vectors	Triangle vector cross product
+Mathematics	17	int	m-limits	Polynomial minimum root count
+Mathematics	18	num	m-limits	Limit value exponent parameter

@@ -1,0 +1,55 @@
+# Source: official JEE Advanced 2020 Paper 2, https://jeeadv.ac.in/past_qps/2020_2_English.pdf (read 2026-12-08). Facts only; topics are ours.
+Physics	1	num	p-optics	Apparent wire images in water
+Physics	2	int	p-solids-liquids	Train tunnel air pressure
+Physics	3	int	p-electrostatics	Oil drop electron count
+Physics	4	int	p-solids-liquids	Balloon sandbag equilibrium height
+Physics	5	int	p-electrostatics	Dipole work on suspended charge
+Physics	6	num	p-thermo	Partition equilibrium position in cylinder
+Physics	7	multi	p-rotation	Rotating water surface curvature
+Physics	8	multi	p-laws	Skater ramp semicircular turn
+Physics	9	multi	p-rotation	Bullet embedded in rod
+Physics	10	single	p-dual	X-ray tube cut-off wavelength
+Physics	11	multi	p-electrostatics	Charged spheres in dielectric
+Physics	12	multi	p-kinematics	Particle parabolic trajectory acceleration
+Physics	13	num	p-thermo	Adiabatic bubble compression work
+Physics	14	num	p-current	Wheatstone bridge temperature voltage
+Physics	15	num	p-electrostatics	Series capacitor energy error
+Physics	16	num	p-solids-liquids	Aluminium block under ocean pressure
+Physics	17	int	p-emi-ac	Coupled LR circuits work
+Physics	18	num	p-thermo	Sunlit water Newton cooling
+Chemistry	1	single	c-periodicity	Element identity from ionization enthalpies
+Chemistry	2	int	c-bonding	Polar liquids deflected by charge
+Chemistry	3	int	c-redox-electro	Permanganate iodide stoichiometry
+Chemistry	4	int	c-dfblock	Chromium peroxo compound oxygen count
+Chemistry	5	int	c-biomolecules	Peptide net charge at pH
+Chemistry	6	int	c-goc	Isomer count for C8H10O2
+Chemistry	7	multi	c-bonding	Magnetic balance pan deflection
+Chemistry	8	multi	c-kinetics	Rate plots for reaction
+Chemistry	9	multi	c-pblock	Bauxite aluminium extraction statements
+Chemistry	10	multi	c-pblock	Tin and lead compound statements
+Chemistry	11	multi	c-nitrogen	Amine basicity order statements
+Chemistry	12	multi	c-hydrocarbons	Alkyne transformation of compound P
+Chemistry	13	num	c-equilibrium	Weak base titration pKb
+Chemistry	14	num	c-solutions	Ideal solution vapour pressure
+Chemistry	15	num	c-atomic	H2 potential energy at minimum
+Chemistry	16	num	c-goc	Product yield from liquid volume
+Chemistry	17	int	c-thermo	Cassiterite reduction minimum temperature
+Chemistry	18	num	c-equilibrium	Acid needed to prevent ZnS
+Mathematics	1	num	m-complex-quad	Minimum distance between complex solutions
+Mathematics	2	int	m-stats-prob	Missiles needed for target destruction
+Mathematics	3	num	m-coord	Circle chord circumcentre radius
+Mathematics	4	int	m-matrices	Determinant from matrix trace
+Mathematics	5	int	m-srf	Composite function discontinuity count
+Mathematics	6	num	m-limits	Trigonometric limit evaluation
+Mathematics	7	multi	m-diffeq	Differential equation function properties
+Mathematics	8	multi	m-coord	Hyperbola tangent normal triangle
+Mathematics	9	multi	m-limits	Functional equation differentiability properties
+Mathematics	10	multi	m-3d	Mirror image plane coefficients
+Mathematics	11	multi	m-vectors	Parallelogram vector projections
+Mathematics	12	multi	m-binomial	Binomial double sum identities
+Mathematics	13	int	m-pnc	Non-consecutive engineer visits
+Mathematics	14	int	m-pnc	Persons distributed among rooms
+Mathematics	15	num	m-stats-prob	Dice sum perfect square probability
+Mathematics	16	num	m-sequences	Telescoping function sum evaluation
+Mathematics	17	int	m-integrals	Integral equation for f(0)
+Mathematics	18	num	m-trig	Sum of local minimum angles

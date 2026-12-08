@@ -1,0 +1,52 @@
+# Source: official JEE Advanced 2023 Paper 2, https://jeeadv.ac.in/past_qps/2023_2_English.pdf (read 2026-12-08). Facts only; topics are ours.
+Mathematics	1	single	m-diffeq	Integral equation and derivative
+Mathematics	2	single	m-stats-prob	Coin toss stopping probability
+Mathematics	3	single	m-trig	Inverse trig equation solutions sum
+Mathematics	4	single	m-vectors	Position vectors coplanarity and division
+Mathematics	5	multi	m-matrices	Matrix invertibility and eigenvectors
+Mathematics	6	multi	m-limits	Greatest integer function continuity
+Mathematics	7	multi	m-limits	Convex functions meeting identity line
+Mathematics	8	num	m-integrals	Minimum of integral-defined function
+Mathematics	9	num	m-diffeq	Maximum of ODE solution
+Mathematics	10	int	m-pnc	Digit arrangements divisible by 20
+Mathematics	11	int	m-trig	Regular octagon distance product
+Mathematics	12	int	m-matrices	Counting invertible matrices
+Mathematics	13	int	m-coord	Common tangents of circles
+Mathematics	14	para	m-trig	Obtuse triangle area squared
+Mathematics	15	para	m-trig	Inradius of arithmetic triangle
+Mathematics	16	para	m-stats-prob	Expected value of friend counts
+Mathematics	17	para	m-stats-prob	Probability of adjacent point pairs
+Physics	1	single	p-electrostatics	Dipole potential after repositioning
+Physics	2	single	p-units	Dimensions of Young's modulus
+Physics	3	single	p-laws	Force from velocity field
+Physics	4	single	p-ktg	Degrees of freedom and gas properties
+Physics	5	multi	p-optics	Light through gradient-index slab
+Physics	6	multi	p-rotation	Annular disk rolling from impulse
+Physics	7	multi	p-em-waves	Fields of EM wave in medium
+Physics	8	int	p-rotation	Coin spin rotations after toss
+Physics	9	num	p-emi-ac	Loop speed from induced current
+Physics	10	int	p-oscillations-waves	String tension from harmonics
+Physics	11	int	p-solids-liquids	Capillary rise under compression
+Physics	12	int	p-atoms-nuclei	Activity ratio of sources
+Physics	13	int	p-thermo	Work ratio in gas cycles
+Physics	14	para	p-oscillations-waves	Doppler frequency of moving source
+Physics	15	para	p-oscillations-waves	Beat frequency from moving sources
+Physics	16	para	p-solids-liquids	Chimney mass flow rate
+Physics	17	para	p-solids-liquids	Pressure difference across chimney cap
+Chemistry	1	single	c-bonding	Molecular orbital diagram of F2
+Chemistry	2	single	c-solutions	Colloid property statements
+Chemistry	3	single	c-goc	Major products and their properties
+Chemistry	4	single	c-biomolecules	Disaccharide oxidation and hydrolysis
+Chemistry	5	multi	c-coordination	Isomerism in complexes
+Chemistry	6	multi	c-solutions	Metal unit cell packing comparison
+Chemistry	7	multi	c-biomolecules	Polymer monomers and reactions
+Chemistry	8	int	c-redox-electro	Permanganate reaction water and electrons
+Chemistry	9	int	c-bonding	Hybridisation count across species
+Chemistry	10	int	c-redox-electro	Atoms in zero oxidation state
+Chemistry	11	int	c-atomic	Photon wavelength from Bohr transition
+Chemistry	12	int	c-solutions	Osmotic pressure of mixed solutions
+Chemistry	13	int	c-hydrocarbons	Alkene addition and amine product
+Chemistry	14	para	c-thermo	Entropy change of phase transition
+Chemistry	15	para	c-thermo	Enthalpy change of phase transition
+Chemistry	16	para	c-biomolecules	Heteroatom count in product
+Chemistry	17	para	c-biomolecules	Carbon and heteroatom count in product

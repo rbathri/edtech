@@ -1,0 +1,48 @@
+# Source: official JEE Advanced 2022 Paper 1, https://jeeadv.ac.in/past_qps/2022_1_English.pdf (read 2026-12-08). Facts only; topics are ours.
+# gap: Mathematics Q9, Physics Q1-4 and Q15, Chemistry Q9-10 not read from the PDF text
+Mathematics	1	num	m-trig	Inverse trig principal value sum
+Mathematics	2	num	m-limits	Limit of composed trig function
+Mathematics	3	num	m-stats-prob	Symptom inclusion-exclusion probability
+Mathematics	4	num	m-complex-quad	Complex fraction modulus squared
+Mathematics	5	int	m-complex-quad	Distinct roots of conjugate equation
+Mathematics	6	num	m-sequences	AP rectangle area difference
+Mathematics	7	int	m-pnc	Counting digit integers in interval
+Mathematics	8	num	m-coord	Circle tangent to triangle and circumcircle
+Mathematics	10	multi	m-sequences	Telescoping sums of arithmetic terms
+Mathematics	11	multi	m-3d	Lines as tetrahedron edges
+Mathematics	12	multi	m-3d	Reflection of point across plane
+Mathematics	13	multi	m-coord	Parabola tangents and focus geometry
+Mathematics	14	multi	m-matrices	Determinant function max and min
+Mathematics	15	match	m-trig	Trig equation solution counts
+Mathematics	16	match	m-stats-prob	Dice game score probabilities
+Mathematics	17	match	m-matrices	Linear system with harmonic progression
+Mathematics	18	match	m-coord	Ellipse tangent and triangle area
+Physics	5	num	p-rotation	Rolling disk stone maximum height
+Physics	6	num	p-rotation	Rolling sphere acceleration with forces
+Physics	7	num	p-emi-ac	LC circuit maximum induced current
+Physics	8	num	p-kinematics	Projectile range in changed gravity
+Physics	9	multi	p-electrostatics	Dielectric capacitor plates displaced
+Physics	10	multi	p-current	Resistor network branch currents
+Physics	11	multi	p-thermo	Adiabatic gas flow in chimney
+Physics	12	multi	p-optics	Light ray in mirror triangle
+Physics	13	multi	p-electrostatics	Hexagon charges field and potential
+Physics	14	multi	p-atoms-nuclei	Coulomb effect on binding energy
+Physics	16	match	p-kinematics	Relative velocities in four systems
+Physics	17	match	p-thermo	Internal energy changes in processes
+Physics	18	match	p-optics	Lens combination image positions
+Chemistry	1	num	c-thermo	Enthalpy of HgO formation
+Chemistry	2	num	c-redox-electro	Standard reduction potential of permanganate
+Chemistry	3	num	c-equilibrium	PH of carbonate mixture
+Chemistry	4	num	c-dfblock	Precipitate mass from copper reaction
+Chemistry	5	num	c-pblock	Copper sulfate needed for phosphine
+Chemistry	6	num	c-purification	Bromine estimation by Carius method
+Chemistry	7	num	c-hydrocarbons	Hydrogen weight percent in product
+Chemistry	8	num	c-hydrocarbons	Acetylene sequence product yield
+Chemistry	11	multi	c-pblock	Aluminium extraction process statements
+Chemistry	12	multi	c-pblock	Galena reaction with nitric acid
+Chemistry	13	multi	c-goc	Organic reaction sequence statements
+Chemistry	14	multi	c-goc	Reaction sequence correct options
+Chemistry	15	match	c-kinetics	Rate law concentration profiles
+Chemistry	16	match	c-pblock	Compound formation reactions matching
+Chemistry	17	match	c-coordination	Metal complex properties matching
+Chemistry	18	match	c-practical	Organic compound test observations

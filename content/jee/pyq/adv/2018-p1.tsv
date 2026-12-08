@@ -1,0 +1,55 @@
+# Source: official JEE Advanced 2018 Paper 1, https://jeeadv.ac.in/past_qps/2018_1.pdf (read 2026-12-08). Facts only; topics are ours.
+Physics	1	multi	p-gravitation	Circular orbit under power-law potential
+Physics	2	multi	p-rotation	Torque and velocity from force
+Physics	3	multi	p-solids-liquids	Capillary rise in tube
+Physics	4	multi	p-emi-ac	LR circuit maximum current
+Physics	5	multi	p-magnetism	Magnetic field from wires and loop
+Physics	6	multi	p-thermo	Cyclic process of ideal gas
+Physics	7	num	p-kinematics	Vector magnitude timing condition
+Physics	8	num	p-oscillations-waves	Beats from moving whistles
+Physics	9	num	p-rotation	Rolling ring and disc race
+Physics	10	num	p-laws	Elastic collision with spring
+Physics	11	num	p-electrostatics	Capacitor network with dielectric
+Physics	12	num	p-magnetism	Charged particle in two fields
+Physics	13	num	p-optics	Sunlight focused by convex lens
+Physics	14	num	p-thermo	Series conductors junction temperature
+Physics	15	para	p-units	Dimensions of electric and magnetic fields
+Physics	16	para	p-units	Dimensions of permittivity and permeability
+Physics	17	para	p-experimental	Error propagation in ratio
+Physics	18	para	p-atoms-nuclei	Decay constant error estimation
+Chemistry	1	multi	c-pblock	Compounds giving nitrogen on heating
+Chemistry	2	multi	c-coordination	Binary metal carbonyl properties
+Chemistry	3	multi	c-pblock	Group 15 compound comparisons
+Chemistry	4	multi	c-goc	Reaction sequence structure identification
+Chemistry	5	multi	c-hydrocarbons	Synthesis of trimethylbenzene
+Chemistry	6	multi	c-thermo	Reversible cyclic process thermodynamics
+Chemistry	7	num	c-bonding	Counting diamagnetic species
+Chemistry	8	num	c-basic	Ammonia and coordination compound yield
+Chemistry	9	num	c-solutions	Modified unit cell anion-cation ratio
+Chemistry	10	num	c-redox-electro	Nernst equation concentration
+Chemistry	11	num	c-basic	Gas equilibrium after partition change
+Chemistry	12	num	c-solutions	Ideal solution vapour pressure composition
+Chemistry	13	num	c-equilibrium	Salt solubility at given pH
+Chemistry	14	num	c-solutions	Boiling point elevation and dimerization
+Chemistry	15	para	c-hydrocarbons	Identifying compound Y from synthesis
+Chemistry	16	para	c-hydrocarbons	Identifying compound Z from reduction
+Chemistry	17	para	c-goc	Identifying compound R from P
+Chemistry	18	para	c-goc	Identifying compound S from P
+Mathematics	1	multi	m-complex-quad	Principal argument properties
+Mathematics	2	multi	m-trig	Triangle side and angle facts
+Mathematics	3	multi	m-3d	Plane intersection line and distance
+Mathematics	4	multi	m-limits	Bounded differentiable function properties
+Mathematics	5	multi	m-diffeq	Differential relation between f and g
+Mathematics	6	multi	m-integrals	Integral equation and enclosed area
+Mathematics	7	num	m-srf	Logarithmic expression evaluation
+Mathematics	8	num	m-pnc	Divisible-by-four digit counting
+Mathematics	9	num	m-sequences	Union count of two progressions
+Mathematics	10	num	m-trig	Count of inverse trig solutions
+Mathematics	11	num	m-limits	Limit of geometric-type product
+Mathematics	12	num	m-vectors	Vector inclination and magnitude
+Mathematics	13	num	m-trig	Trig equation coefficient ratio
+Mathematics	14	num	m-integrals	Area under curve exponent value
+Mathematics	15	para	m-coord	Chord intersection points on curve
+Mathematics	16	para	m-coord	Tangent midpoint locus on circle
+Mathematics	17	para	m-stats-prob	Seat allotment probability
+Mathematics	18	para	m-stats-prob	Probability of no adjacent pairs
