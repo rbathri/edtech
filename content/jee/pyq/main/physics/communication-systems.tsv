@@ -1,0 +1,113 @@
+# Source: https://questions.examside.com/past-years/jee/jee-main/physics/communication-systems (read 2026-12-08). Facts only; summaries are ours.
+2023-04-15	morning	mcq	Antenna line-of-sight distance
+2023-04-13	evening	mcq	Antenna minimum size
+2023-04-13	morning	mcq	Atmosphere layer matching
+2023-04-12	morning	mcq	AM frequency components
+2023-04-11	evening	mcq	Satellite uplink band
+2023-04-11	morning	mcq	Receiving antenna height
+2023-04-10	evening	mcq	AM bandwidth
+2023-04-10	morning	mcq	AM max-to-min ratio
+2023-04-08	evening	mcq	Antenna radiated power
+2023-04-08	morning	mcq	TV tower coverage area
+2023-04-06	evening	mcq	AM maximum amplitude
+2023-04-06	morning	mcq	Tower height range change
+2023-02-01	evening	mcq	Modulation index comparison
+2023-02-01	morning	mcq	FM broadcast frequency
+2023-01-31	evening	mcq	Antenna and AM statements
+2023-01-31	morning	mcq	AM sideband frequencies
+2023-01-30	evening	mcq	Signal terms matching
+2023-01-30	morning	mcq	Sideband amplitude
+2023-01-29	evening	mcq	Modulation index from peaks
+2023-01-29	morning	mcq	Line-of-sight distance
+2023-01-25	evening	mcq	Atmosphere height matching
+2023-01-25	morning	mcq	AM bandwidth
+2023-01-24	evening	mcq	Broadcast frequency matching
+2023-01-24	morning	mcq	Square wave modulation index
+2022-07-30	evening	mcq	AM amplitude from components
+2022-07-29	morning	mcq	AM modulation index
+2022-07-28	evening	mcq	FM bandwidth
+2022-07-28	morning	mcq	Distortion-free modulation
+2022-07-27	evening	mcq	Square wave modulation index
+2022-07-27	morning	mcq	Tripling tower range
+2022-07-26	evening	mcq	Percentage modulation
+2022-07-26	morning	mcq	Radio band wavelength
+2022-07-25	evening	mcq	Modulation index
+2022-06-30	morning	mcq	AM minimum amplitude
+2022-06-29	evening	mcq	Doubling tower coverage
+2022-06-29	morning	mcq	Optical channel count
+2022-06-28	evening	mcq	AM total bandwidth
+2022-06-28	morning	mcq	Signal bandwidth matching
+2022-06-27	evening	mcq	Why not low frequency
+2022-06-26	evening	mcq	AM sideband amplitude
+2022-06-26	morning	mcq	AM statement
+2022-06-25	evening	mcq	Communication terms matching
+2022-06-25	morning	mcq	Transmission efficiency
+2022-06-24	morning	mcq	AM antenna size
+2021-08-27	evening	mcq	Effective radiating wavelength
+2021-08-26	evening	mcq	Line-of-sight range
+2021-07-25	morning	mcq	AM bandwidth
+2021-07-22	evening	mcq	Tower height population
+2021-03-18	morning	mcq	Atmosphere height matching
+2021-03-17	evening	mcq	Modulated carrier bandwidth
+2021-03-16	evening	mcq	Receiver height
+2021-03-16	morning	mcq	Antenna tower wavelength
+2021-02-25	evening	mcq	AM signal wavelength
+2021-02-25	morning	mcq	Speech signal statements
+2020-09-02	morning	mcq	AM min and max amplitude
+2019-04-12	evening	mcq	Lower sideband index
+2019-04-10	morning	mcq	Sideband difference
+2019-04-10	morning	mcq	Communication mode matching
+2019-04-09	evening	mcq	Antenna sizes
+2019-04-09	morning	mcq	AM signal form
+2019-04-08	evening	mcq	Transmitter height
+2019-04-08	morning	mcq	Optical carrier wavelength
+2019-01-12	evening	mcq	Tower height doubling
+2019-01-12	morning	mcq	Modulation index
+2019-01-11	evening	mcq	AM signal description
+2019-01-11	morning	mcq	AM sideband frequencies
+2019-01-10	evening	mcq	AM station allotment
+2019-01-10	morning	mcq	Maximum line-of-sight distance
+2019-01-09	evening	mcq	Optical channels
+2018-04-16	morning	mcq	Modulating peak voltage
+2018	offline	mcq	Telephone channel count
+2018-04-15	evening	mcq	Sideband range
+2018-04-15	morning	mcq	AM station count
+2017-04-09	morning	mcq	Antenna length and power
+2017-04-08	morning	mcq	Signal frequency statement
+2017	offline	mcq	Missing modulated frequency
+2016-04-10	morning	mcq	Carrier, message, index
+2016-04-09	morning	mcq	AM bandwidth ratio
+2016	offline	mcq	Communication statement
+2015	offline	mcq	Resultant signal frequencies
+2014-04-19	morning	mcq	Ionosphere reflection frequency
+2014-04-12	morning	mcq	Sky wave range
+2014-04-09	morning	mcq	Maximum line-of-sight distance
+2013-04-25	morning	mcq	Noise tolerance
+2013-04-23	morning	mcq	Incorrect statement
+2013-04-22	morning	mcq	Ionosphere refraction
+2013-04-09	morning	mcq	AM signal equation
+2013	offline	mcq	Diode detector frequency
+2012-05-19	online	mcq	Modulated wave frequencies
+2012-05-07	online	mcq	Broadcast antenna
+2012	offline	mcq	Radar range
+2011	offline	mcq	Sky wave statements
+2003	offline	mcq	Optical fibre statement
+2022-07-29	evening	num	Square-law filter bandwidth
+2022-07-25	morning	num	TV tower height
+2022-06-27	morning	num	Line-of-sight height
+2022-06-24	evening	num	Dielectric antenna frequency
+2021-09-01	evening	num	Carrier ratio
+2021-08-31	evening	num	AM station count
+2021-08-31	morning	num	Line-of-sight range
+2021-08-27	morning	num	Line-of-sight distance
+2021-08-26	morning	num	Modulating frequency
+2021-07-27	evening	num	Modulation index
+2021-07-27	morning	num	Sideband amplitude
+2021-07-25	evening	num	Modulation index
+2021-07-20	morning	num	Modulating peak voltage
+2021-03-18	evening	num	Antenna range increase
+2021-03-17	morning	num	VHF service area
+2021-02-26	evening	num	AM station count
+2021-02-26	morning	num	Modulation index
+2021-02-24	evening	num	Cable received power
+2021-02-24	morning	num	Percent modulation
