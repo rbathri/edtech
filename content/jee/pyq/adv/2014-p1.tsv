@@ -1,0 +1,61 @@
+# Source: official JEE Advanced 2014 Paper 1, https://jeeadv.ac.in/past_qps/2014_1.pdf (read 2026-12-08). Facts only; topics are ours.
+Physics	1	multi	p-emi-ac	RC circuit with AC source
+Physics	2	multi	p-optics	Young's double slit two wavelengths
+Physics	3	multi	p-oscillations-waves	Stationary waves on taut string
+Physics	4	multi	p-electrostatics	Partially dielectric filled capacitor
+Physics	5	multi	p-electrostatics	Field comparison point, wire, plane
+Physics	6	multi	p-oscillations-waves	Resonance column with unknown gas
+Physics	7	multi	p-current	Kettle heater wire combinations
+Physics	8	multi	p-laws	Ladder equilibrium with friction
+Physics	9	multi	p-optics	Refraction through coated spherical surface
+Physics	10	multi	p-current	Batteries and resistor network current
+Physics	11	int	p-kinematics	Relative motion of airplanes
+Physics	12	int	p-experimental	Searle's experiment Young's modulus error
+Physics	13	int	p-rotation	Disc rotation under three forces
+Physics	14	int	p-magnetism	Charge path radius between wires
+Physics	15	int	p-units	Dimensional analysis of fog visibility
+Physics	16	int	p-current	Galvanometer conversion to meter
+Physics	17	int	p-wep	Block kinetic energy on rail
+Physics	18	int	p-kinematics	Balls thrown in accelerating rocket
+Physics	19	int	p-rotation	Rotating platform after ball firing
+Physics	20	int	p-thermo	Thermodynamic paths heat ratio
+Chemistry	21	multi	c-goc	Isomeric alcohol nomenclature C4H10O
+Chemistry	22	multi	c-goc	Electrophilic halogen substitution pattern
+Chemistry	23	multi	c-goc	Organic reaction major product
+Chemistry	24	multi	c-thermo	Free expansion of ideal gas
+Chemistry	25	multi	c-bonding	Hydrogen bonding phenomena examples
+Chemistry	26	multi	c-redox-electro	Role of salt bridge
+Chemistry	27	multi	c-pblock	Reagents giving copper metal
+Chemistry	28	multi	c-pblock	Properties of orthoboric acid
+Chemistry	29	multi	c-redox-electro	Iodide chlorate redox balancing
+Chemistry	30	multi	c-pblock	Reagents yielding paramagnetic species
+Chemistry	31	int	c-goc	Ketone isomers giving racemic products
+Chemistry	32	int	c-bonding	Square planar XZ4 species count
+Chemistry	33	int	c-dfblock	Black coloured sulphides count
+Chemistry	34	int	c-goc	Stable conformers with dipole
+Chemistry	35	int	c-redox-electro	Reagents oxidising iodide count
+Chemistry	36	int	c-biomolecules	Amino acids from peptide hydrolysis
+Chemistry	37	int	c-atomic	Electrons with given quantum numbers
+Chemistry	38	int	c-basic	Significant figures in gas constant
+Chemistry	39	int	c-solutions	Molality from molarity conversion
+Chemistry	40	int	c-solutions	Freezing point depression with dissociation
+Mathematics	41	multi	m-matrices	Matrix equation properties M N
+Mathematics	42	multi	m-limits	Continuous functions equal maxima
+Mathematics	43	multi	m-limits	Monotonicity of defined function
+Mathematics	44	multi	m-limits	Real roots of cubic function
+Mathematics	45	multi	m-limits	Continuity and differentiability of integral function
+Mathematics	46	multi	m-srf	Parity and bijectivity of log function
+Mathematics	47	multi	m-3d	Perpendicular feet from point to lines
+Mathematics	48	multi	m-vectors	Perpendicular vectors with cross products
+Mathematics	49	multi	m-coord	Circle orthogonal to two circles
+Mathematics	50	multi	m-matrices	Invertibility of symmetric integer matrix
+Mathematics	51	int	m-sequences	Geometric progression with arithmetic mean
+Mathematics	52	int	m-pnc	Red and blue chord counting
+Mathematics	53	int	m-pnc	Distinct increasing integer tuples
+Mathematics	54	int	m-limits	Non-differentiable points of piecewise function
+Mathematics	55	int	m-integrals	Evaluating a definite integral
+Mathematics	56	int	m-coord	Tangent slope to curve
+Mathematics	57	int	m-limits	Limit with nonnegative integer parameter
+Mathematics	58	int	m-trig	Solutions of inverse cosine equation
+Mathematics	59	int	m-integrals	Area of region between lines
+Mathematics	60	int	m-vectors	Scalar coefficients from vector identity

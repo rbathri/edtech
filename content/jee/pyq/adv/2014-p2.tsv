@@ -1,0 +1,61 @@
+# Source: official JEE Advanced 2014 Paper 2, https://jeeadv.ac.in/past_qps/2014_2.pdf (read 2026-12-08). Facts only; topics are ours.
+Physics	1	single	p-laws	Bouncing ball kinetic energy
+Physics	2	single	p-laws	Bead sliding on wire
+Physics	3	single	p-experimental	Meter bridge error analysis
+Physics	4	single	p-electrostatics	Charged spheres electric field
+Physics	5	single	p-optics	Refraction through transparent block
+Physics	6	single	p-thermo	Blackbody radiation equilibrium temperature
+Physics	7	single	p-dual	Photoelectron speed work function
+Physics	8	single	p-atoms-nuclei	X-ray K-alpha wavelength ratio
+Physics	9	single	p-gravitation	Wire in planetary well
+Physics	10	single	p-solids-liquids	Capillary rise truncated cone
+Physics	11	para	p-thermo	Gas compartments fixed partition
+Physics	12	para	p-thermo	Work done by gases
+Physics	13	para	p-solids-liquids	Spray gun air speed
+Physics	14	para	p-solids-liquids	Spray gun liquid flow rate
+Physics	15	para	p-magnetism	Loop field with two wires
+Physics	16	para	p-magnetism	Torque on rotated current loop
+Physics	17	match	p-electrostatics	Charge signs and force direction
+Physics	18	match	p-optics	Lens combinations focal lengths
+Physics	19	match	p-laws	Friction on inclined blocks
+Physics	20	match	p-laws	Water jet in accelerating lift
+Chemistry	21	single	c-goc	Acidic hydrolysis of ether
+Chemistry	22	single	c-hydrocarbons	Hexane isomer boiling points
+Chemistry	23	single	c-goc	Organic reaction major product
+Chemistry	24	single	c-redox-electro	H2O2 redox role
+Chemistry	25	single	c-pblock	SOCl2 reaction with phosphorus
+Chemistry	26	single	c-pblock	Gases released in final step
+Chemistry	27	single	c-practical	Dye test for beta-naphthol
+Chemistry	28	single	c-kinetics	Reaction order from rate data
+Chemistry	29	single	c-thermo	Entropy change of vaporization
+Chemistry	30	single	c-bonding	Paramagnetic diatomic species
+Chemistry	31	para	c-hydrocarbons	Alkyne transformation product X
+Chemistry	32	para	c-hydrocarbons	Product Y tests and isomerism
+Chemistry	33	para	c-coordination	Metal ion complex identification
+Chemistry	34	para	c-coordination	Reagent S identification
+Chemistry	35	para	c-basic	Graham's law diffusion distance
+Chemistry	36	para	c-basic	Deviation from Graham's law
+Chemistry	37	match	c-goc	Peroxyester thermal decomposition pathways
+Chemistry	38	match	c-goc	Starting materials and reaction schemes
+Chemistry	39	match	c-coordination	Coordination compound characteristics
+Chemistry	40	match	c-bonding	Orbital overlap types
+Mathematics	41	single	m-diffeq	Differential equation integral evaluation
+Mathematics	42	single	m-integrals	Cosecant integral transformation
+Mathematics	43	single	m-binomial	Coefficient in polynomial product
+Mathematics	44	single	m-limits	Derivative of integral function
+Mathematics	45	single	m-coord	Common tangents area quadrilateral
+Mathematics	46	single	m-trig	Trigonometric equation solution count
+Mathematics	47	single	m-trig	Inradius to circumradius ratio
+Mathematics	48	single	m-pnc	Restricted card envelope arrangements
+Mathematics	49	single	m-stats-prob	Queue boys and girls probability
+Mathematics	50	single	m-complex-quad	Composite quadratic root nature
+Mathematics	51	para	m-coord	Parabola focal chord parameter
+Mathematics	52	para	m-coord	Tangent and normal intersection
+Mathematics	53	para	m-integrals	Beta-type limit function value
+Mathematics	54	para	m-integrals	Derivative of beta-type function
+Mathematics	55	para	m-stats-prob	Card sum odd probability
+Mathematics	56	para	m-stats-prob	Card arithmetic progression probability
+Mathematics	57	match	m-complex-quad	Roots of unity properties
+Mathematics	58	match	m-integrals	Polynomials and integral evaluations
+Mathematics	59	match	m-diffeq	Matching DE, trig and series
+Mathematics	60	match	m-srf	Function continuity and injectivity
