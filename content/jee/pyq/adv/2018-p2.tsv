@@ -1,0 +1,55 @@
+# Source: official JEE Advanced 2018 Paper 2, https://jeeadv.ac.in/past_qps/2018_2.pdf (read 2026-12-08). Facts only; topics are ours.
+Physics	1	multi	p-laws	Kinetic energy rate and force
+Physics	2	multi	p-solids-liquids	Viscous plate drag force
+Physics	3	multi	p-electrostatics	Flux through spherical shell
+Physics	4	multi	p-optics	Concave mirror wire image
+Physics	5	multi	p-atoms-nuclei	Radioactive decay particle counting
+Physics	6	multi	p-oscillations-waves	Resonance tube speed of sound
+Physics	7	num	p-laws	Block displacement under oil
+Physics	8	num	p-kinematics	Projectile bounce maximum height
+Physics	9	num	p-electrostatics	Maximum speed in electric field
+Physics	10	num	p-magnetism	Galvanometer shunt resistance
+Physics	11	num	p-solids-liquids	Vernier scale wire elongation
+Physics	12	num	p-thermo	Adiabatic expansion internal energy
+Physics	13	num	p-dual	Photoelectric current force on anode
+Physics	14	num	p-atoms-nuclei	Hydrogen-like ion atomic number
+Physics	15	match	p-electrostatics	Electric field charge distributions
+Physics	16	match	p-gravitation	Satellite orbit ratios
+Physics	17	match	p-thermo	Thermodynamic process properties
+Physics	18	match	p-laws	Conserved quantities for paths
+Chemistry	1	multi	c-coordination	Geometrical isomers cobalt complex
+Chemistry	2	multi	c-practical	Distinguishing Mn and Cu salts
+Chemistry	3	multi	c-nitrogen	Nitration products of aniline
+Chemistry	4	multi	c-biomolecules	Fischer projection beta-L-glucopyranose
+Chemistry	5	multi	c-kinetics	First order gas phase reaction
+Chemistry	6	multi	c-equilibrium	Thermodynamic signs from plots
+Chemistry	7	num	c-pblock	Oxygen bridges in compounds
+Chemistry	8	num	c-pblock	Galena self-reduction lead yield
+Chemistry	9	num	c-redox-electro	Permanganate titration MnCl2 mass
+Chemistry	10	num	c-goc	Optically active stereoisomers count
+Chemistry	11	num	c-goc	Multistep synthesis product yield
+Chemistry	12	num	c-thermo	Copper oxidation hydrogen partial pressure
+Chemistry	13	num	c-kinetics	Activation energy Gibbs energy
+Chemistry	14	num	c-redox-electro	Cell thermodynamics entropy change
+Chemistry	15	match	c-coordination	Hybridisation of complexes
+Chemistry	16	match	c-goc	Organic reactions migratory aptitude
+Chemistry	17	match	c-goc	Reaction products matching
+Chemistry	18	match	c-equilibrium	Dilution effect on pH
+Mathematics	1	multi	m-trig	Sum of inverse tangent functions
+Mathematics	2	multi	m-coord	Tangent circles locus and midpoints
+Mathematics	3	multi	m-matrices	Consistency of linear systems
+Mathematics	4	multi	m-coord	Common tangents ellipse properties
+Mathematics	5	multi	m-complex-quad	Complex solutions of equation
+Mathematics	6	multi	m-limits	Functional limit differential condition
+Mathematics	7	num	m-integrals	Definite integral evaluation
+Mathematics	8	num	m-matrices	Maximum determinant of matrix
+Mathematics	9	num	m-pnc	One-one and onto functions
+Mathematics	10	num	m-diffeq	Differential equation limit value
+Mathematics	11	num	m-diffeq	Functional equation logarithm value
+Mathematics	12	num	m-3d	Reflection of point distance
+Mathematics	13	num	m-vectors	Cube vectors triple product
+Mathematics	14	num	m-binomial	Binomial coefficient squared sum
+Mathematics	15	match	m-srf	Domain and range matching
+Mathematics	16	match	m-pnc	Committee formation counting
+Mathematics	17	match	m-coord	Hyperbola conjugate axis properties
+Mathematics	18	match	m-limits	Continuity and differentiability classification

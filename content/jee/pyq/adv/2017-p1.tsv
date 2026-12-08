@@ -1,0 +1,55 @@
+# Source: official JEE Advanced 2017 Paper 1, https://jeeadv.ac.in/past_qps/2017_1.pdf (read 2026-12-08). Facts only; topics are ours.
+Physics	1	multi	p-ktg	Gas drag on moving plate
+Physics	2	multi	p-laws	Block with circular cut
+Physics	3	multi	p-oscillations-waves	Transverse pulse speed on rope
+Physics	4	multi	p-thermo	Body radiation and heat loss
+Physics	5	multi	p-emi-ac	Induced emf in twisted loop
+Physics	6	multi	p-emi-ac	Series LCR resonance conditions
+Physics	7	multi	p-optics	Isosceles prism minimum deviation
+Physics	8	int	p-solids-liquids	Surface energy of droplet splitting
+Physics	9	int	p-atoms-nuclei	Hydrogen energy ratio transition
+Physics	10	int	p-optics	Refraction through graded glass layers
+Physics	11	int	p-oscillations-waves	Beat frequency from moving reflector
+Physics	12	int	p-atoms-nuclei	Blood volume from radioactive tracer
+Physics	13	match	p-magnetism	Charged particle in E and B fields
+Physics	14	match	p-magnetism	Helical path in combined fields
+Physics	15	match	p-magnetism	Straight line motion direction
+Physics	16	match	p-thermo	Process matching for internal energy
+Physics	17	match	p-thermo	Process combination on PV diagrams
+Physics	18	match	p-thermo	Process used in sound speed correction
+Chemistry	19	multi	c-thermo	Ideal gas expansion statements
+Chemistry	20	multi	c-solutions	Vapour pressure and Raoult's law
+Chemistry	21	multi	c-pblock	Properties of HClO4 and HClO
+Chemistry	22	multi	c-pblock	Colour change of halogen molecules
+Chemistry	23	multi	c-coordination	Cobalt complexes and magnetic moments
+Chemistry	24	multi	c-goc	IUPAC naming of aromatic compound
+Chemistry	25	multi	c-hydrocarbons	Stereochemistry of bromine addition
+Chemistry	26	int	c-solutions	FCC crystal atom count
+Chemistry	27	int	c-redox-electro	Conductance and limiting molar conductivity
+Chemistry	28	int	c-bonding	Lone pairs on central atoms
+Chemistry	29	int	c-bonding	Diamagnetic diatomic species count
+Chemistry	30	int	c-goc	Count of aromatic compounds
+Chemistry	31	match	c-atomic	Hydrogen-like orbital properties matching
+Chemistry	32	match	c-atomic	Hydrogen atom orbital combinations
+Chemistry	33	match	c-atomic	Orbital pairing for He+
+Chemistry	34	match	c-oxygen	Benzoic acid synthesis matching
+Chemistry	35	match	c-goc	Reactions giving two acids
+Chemistry	36	match	c-goc	Radical mechanism reaction matching
+Mathematics	37	multi	m-coord	Tangent to hyperbola right triangle
+Mathematics	38	multi	m-coord	Parabola chord midpoint possibilities
+Mathematics	39	multi	m-limits	Discontinuity points of floor function
+Mathematics	40	multi	m-integrals	Continuous function zero on interval
+Mathematics	41	multi	m-matrices	Real matrix squares identification
+Mathematics	42	multi	m-complex-quad	Complex number possible values
+Mathematics	43	multi	m-stats-prob	Conditional probability event statements
+Mathematics	44	int	m-coord	Circle intersecting axes count
+Mathematics	45	int	m-limits	Limit involving integral function
+Mathematics	46	int	m-matrices	Linear system infinite solutions
+Mathematics	47	int	m-pnc	Counting words with repetition
+Mathematics	48	int	m-sequences	Right triangle sides in progression
+Mathematics	49	match	m-coord	Conic tangent equation matching
+Mathematics	50	match	m-coord	Tangent and contact point matching
+Mathematics	51	match	m-coord	Tangent to conic matching
+Mathematics	52	match	m-limits	Function zeros and monotonicity matching
+Mathematics	53	match	m-limits	Function behaviour at infinity
+Mathematics	54	match	m-limits	Function property combination
