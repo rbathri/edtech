@@ -1,0 +1,66 @@
+# Copies main from the org repo (root-access-edu/edtech, the source of truth)
+# to the public mirror rbathri/edtech, which Vercel deploys from.
+# Runs every day at 7:00 AM Singapore time (23:00 UTC), or by hand from the Actions tab.
+#
+# Setup (once, by a person):
+#   1. Create a fine-grained token at https://github.com/settings/personal-access-tokens/new
+#      Resource owner: rbathri. Repository access: only rbathri/edtech.
+#      Permissions: Contents = Read and write, Workflows = Read and write.
+#   2. In root-access-edu/edtech > Settings > Secrets and variables > Actions,
+#      add it as a repository secret named MIRROR_TOKEN.
+#   3. Make sure Actions are allowed in the org (Org settings > Actions > General).
+#
+# The job only runs in the org repo, so this file is harmless in the mirror.
+name: Sync to Vercel mirror
+
+on:
+  schedule:
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Overwrite the mirror even if it has commits the org repo lacks"
+        type: boolean
+        default: false
+
+concurrency:
+  group: sync-mirror
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'root-access-edu/edtech'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Check out org main with full history
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Push org main to rbathri/edtech main
+        env:
+          MIRROR_TOKEN: ${{ secrets.MIRROR_TOKEN }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          if [ -z "$MIRROR_TOKEN" ]; then
+            echo "::error::Secret MIRROR_TOKEN is missing. See the setup notes at the top of this file."
+            exit 1
+          fi
+          mirror="https://x-access-token:${MIRROR_TOKEN}@github.com/rbathri/edtech.git"
+          git fetch --quiet "$mirror" main:mirror-main
+          if git merge-base --is-ancestor mirror-main HEAD; then
+            echo "Mirror is behind or equal; fast-forwarding."
+          elif [ "$FORCE" = "true" ]; then
+            echo "::warning::Mirror has commits not in the org repo; overwriting because force was chosen."
+          else
+            echo "::error::rbathri/edtech main has commits that are not in root-access-edu/edtech main:"
+            git log --oneline HEAD..mirror-main
+            echo "Merge them into the org repo first, or re-run this workflow by hand with force on."
+            exit 1
+          fi
+          git push --force "$mirror" HEAD:refs/heads/main
+          echo "Mirror now at $(git rev-parse --short HEAD)."
